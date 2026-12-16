@@ -1,0 +1,4202 @@
+[
+  {
+    "word_id": 1,
+    "korean": "나/저",
+    "target": "yo",
+    "spanish": "yo",
+    "pronunciation": "요",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "Yo acabo de llegar.",
+      "es": "Yo acabo de llegar.",
+      "kr": "나 방금 도착했어."
+    }
+  },
+  {
+    "word_id": 2,
+    "korean": "너/당신",
+    "target": "tú / usted",
+    "spanish": "tú / usted",
+    "pronunciation": "뚜 / 우스뗃",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "¿A dónde vas tú?",
+      "es": "¿A dónde vas tú?",
+      "kr": "너 어디 가?"
+    }
+  },
+  {
+    "word_id": 3,
+    "korean": "우리",
+    "target": "nosotros / nosotras",
+    "spanish": "nosotros / nosotras",
+    "pronunciation": "노소뜨로스 / 노소뜨라스",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "¡Vamos a salir nosotros!",
+      "es": "¡Vamos a salir nosotros!",
+      "kr": "우리 놀러 가자!"
+    }
+  },
+  {
+    "word_id": 4,
+    "korean": "그/그녀",
+    "target": "él / ella",
+    "spanish": "él / ella",
+    "pronunciation": "엘 / 에야",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "Él es muy manso, de verdad.",
+      "es": "Él es muy manso, de verdad.",
+      "kr": "그 형(오빠) 엄청 순해, 알았지?"
+    }
+  },
+  {
+    "word_id": 5,
+    "korean": "형/오빠",
+    "target": "hermano mayor",
+    "spanish": "hermano mayor",
+    "pronunciation": "에르마노 마요르",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "¿Mi hermano mayor quiere tomar café?",
+      "es": "¿Mi hermano mayor quiere tomar café?",
+      "kr": "큰오빠 커피 마실래?"
+    }
+  },
+  {
+    "word_id": 6,
+    "korean": "누나/언니",
+    "target": "hermana mayor",
+    "spanish": "hermana mayor",
+    "pronunciation": "에르마나 마요르",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "¿A dónde va mi hermana mayor tan rápido?",
+      "es": "¿A dónde va mi hermana mayor tan rápido?",
+      "kr": "셋째 언니 어디를 그렇게 빨리 가?"
+    }
+  },
+  {
+    "word_id": 7,
+    "korean": "동생",
+    "target": "hermano menor / hermana menor",
+    "spanish": "hermano menor / hermana menor",
+    "pronunciation": "에르마노 메노르 / 에르마나 메노르",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "Hermana, prueba un poco de esto.",
+      "es": "Hermana, prueba un poco de esto.",
+      "kr": "동생아, 이것 좀 먹어봐."
+    }
+  },
+  {
+    "word_id": 8,
+    "korean": "아저씨/삼촌",
+    "target": "tío / señor",
+    "spanish": "tío / señor",
+    "pronunciation": "띠오 / 세뇨르",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "Hola tío, ¿cómo está usted?",
+      "es": "Hola tío, ¿cómo está usted?",
+      "kr": "다섯째 아저씨, 잘 지내세요?"
+    }
+  },
+  {
+    "word_id": 9,
+    "korean": "아줌마/이모",
+    "target": "tía / señora",
+    "spanish": "tía / señora",
+    "pronunciation": "띠아 / 세뇨라",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "Tía, por favor véndame un postre.",
+      "es": "Tía, por favor véndame un postre.",
+      "kr": "막내 이모, 저한테 디저트 한 잔만 파세요."
+    }
+  },
+  {
+    "word_id": 10,
+    "korean": "할아버지",
+    "target": "abuelo",
+    "spanish": "abuelo",
+    "pronunciation": "아부엘로",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "Mi abuelo está sentado tomando té.",
+      "es": "Mi abuelo está sentado tomando té.",
+      "kr": "친할아버지는 앉아서 차를 드시고 계셔."
+    }
+  },
+  {
+    "word_id": 11,
+    "korean": "할머니",
+    "target": "abuela",
+    "spanish": "abuela",
+    "pronunciation": "아부엘라",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "Las historias que cuenta mi abuela son muy divertidas.",
+      "es": "Las historias que cuenta mi abuela son muy divertidas.",
+      "kr": "외할머니가 이야기해 주시는 건 진짜 재밌어."
+    }
+  },
+  {
+    "word_id": 12,
+    "korean": "부모님",
+    "target": "padres",
+    "spanish": "padres",
+    "pronunciation": "빠드레스",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "Mis padres están en el campo.",
+      "es": "Mis padres están en el campo.",
+      "kr": "우리 부모님은 시골에 계셔."
+    }
+  },
+  {
+    "word_id": 13,
+    "korean": "선생님",
+    "target": "profesor / profesora",
+    "spanish": "profesor / profesora",
+    "pronunciation": "프로페소르 / 프로페소라",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "¡Buenos días, profesor!",
+      "es": "¡Buenos días, profesor!",
+      "kr": "선생님(남) 안녕하세요!"
+    }
+  },
+  {
+    "word_id": 14,
+    "korean": "그들",
+    "target": "ellos / ellas",
+    "spanish": "ellos / ellas",
+    "pronunciation": "에요스 / 에야스",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "Ellos se fueron todos a nadar al mar.",
+      "es": "Ellos se fueron todos a nadar al mar.",
+      "kr": "걔네들 전부 바다에 수영하러 갔어."
+    }
+  },
+  {
+    "word_id": 15,
+    "korean": "누구",
+    "target": "quién",
+    "spanish": "quién",
+    "pronunciation": "끼엔",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "¿Quién me llamó?",
+      "es": "¿Quién me llamó?",
+      "kr": "누가 나 불렀어?"
+    }
+  },
+  {
+    "word_id": 16,
+    "korean": "모두",
+    "target": "todos / todo",
+    "spanish": "todos / todo",
+    "pronunciation": "도돝 / 도도",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "Me comí toda la comida.",
+      "es": "Me comí toda la comida.",
+      "kr": "나 음식 싹 다 먹어버렸어."
+    }
+  },
+  {
+    "word_id": 17,
+    "korean": "이 사람",
+    "target": "esta persona",
+    "spanish": "esta persona",
+    "pronunciation": "에스따 뻬르소나",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "Esta persona tiene muy buen corazón, ¿lo sabes?",
+      "es": "Esta persona tiene muy buen corazón, ¿lo sabes?",
+      "kr": "이 사람 진짜 마음씨가 좋아, 알았지?"
+    }
+  },
+  {
+    "word_id": 18,
+    "korean": "저 사람",
+    "target": "aquella persona",
+    "spanish": "aquella persona",
+    "pronunciation": "아께야 뻬르소나",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "Aquel hombre parece que no tiene modales.",
+      "es": "Aquel hombre parece que no tiene modales.",
+      "kr": "저 사람 보면 참 예의가 없네."
+    }
+  },
+  {
+    "word_id": 19,
+    "korean": "이름",
+    "target": "nombre",
+    "spanish": "nombre",
+    "pronunciation": "놈브레",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "¿Cómo te llamas? Dime.",
+      "es": "¿Cómo te llamas? Dime.",
+      "kr": "너 이름이 뭔지 나한테 말해봐."
+    }
+  },
+  {
+    "word_id": 20,
+    "korean": "성",
+    "target": "apellido",
+    "spanish": "apellido",
+    "pronunciation": "아뻬지도",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "¿Tu apellido es García?",
+      "es": "¿Tu apellido es García?",
+      "kr": "너 성이 가르시아 씨야?"
+    }
+  },
+  {
+    "word_id": 21,
+    "korean": "하다",
+    "target": "hacer",
+    "spanish": "hacer",
+    "pronunciation": "아쎄르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "¿Qué haces tú hoy?",
+      "es": "¿Qué haces tú hoy?",
+      "kr": "너 오늘 뭐 해?"
+    }
+  },
+  {
+    "word_id": 22,
+    "korean": "가다",
+    "target": "ir",
+    "spanish": "ir",
+    "pronunciation": "이르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "¡Vamos rápido, que vamos a llegar tarde!",
+      "es": "¡Vamos rápido, que vamos a llegar tarde!",
+      "kr": "빨리 가자, 지금 늦겠어!"
+    }
+  },
+  {
+    "word_id": 23,
+    "korean": "오다",
+    "target": "venir / llegar",
+    "spanish": "venir / llegar",
+    "pronunciation": "베니르 / 예가르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "Ven a mi casa a pasar el rato.",
+      "es": "Ven a mi casa a pasar el rato.",
+      "kr": "우리 집에 놀러 와."
+    }
+  },
+  {
+    "word_id": 24,
+    "korean": "먹다",
+    "target": "comer",
+    "spanish": "comer",
+    "pronunciation": "꼬메르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "¡Amigo, vamos a comer!",
+      "es": "¡Amigo, vamos a comer!",
+      "kr": "친구야 밥 먹자!"
+    }
+  },
+  {
+    "word_id": 25,
+    "korean": "마시다",
+    "target": "beber / tomar",
+    "spanish": "beber / tomar",
+    "pronunciation": "베베르 / 또마르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "¿Quieres tomar zumo? Yo invito.",
+      "es": "¿Quieres tomar zumo? Yo invito.",
+      "kr": "주스 마실래? 내가 쏠게."
+    }
+  },
+  {
+    "word_id": 26,
+    "korean": "말하다",
+    "target": "hablar / decir",
+    "spanish": "hablar / decir",
+    "pronunciation": "아블라르 / 데씨르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "Solo dices mentiras, no te creo.",
+      "es": "Solo dices mentiras, no te creo.",
+      "kr": "거짓말만 하네, 안 믿어."
+    }
+  },
+  {
+    "word_id": 27,
+    "korean": "듣다",
+    "target": "escuchar / oír",
+    "spanish": "escuchar / oír",
+    "pronunciation": "에스꾸챠르 / 오이르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "¿Quieres escuchar música de flamenco?",
+      "es": "¿Quieres escuchar música de flamenco?",
+      "kr": "플라멩코 음악 들을래?"
+    }
+  },
+  {
+    "word_id": 28,
+    "korean": "보다",
+    "target": "ver / mirar",
+    "spanish": "ver / mirar",
+    "pronunciation": "베르 / 미라르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "Si ves esta película, te divertirás mucho, ¿vale?",
+      "es": "Si ves esta película, te divertirás mucho, ¿vale?",
+      "kr": "이 영화 보면 엄청 재밌어, 알았지?"
+    }
+  },
+  {
+    "word_id": 29,
+    "korean": "읽다",
+    "target": "leer",
+    "spanish": "leer",
+    "pronunciation": "레에르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "Leer este libro es pan comido.",
+      "es": "Leer este libro es pan comido.",
+      "kr": "이 책 읽는 건 완전 식은 죽 먹기야."
+    }
+  },
+  {
+    "word_id": 30,
+    "korean": "쓰다",
+    "target": "escribir",
+    "spanish": "escribir",
+    "pronunciation": "에스끄리비르",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "Por favor escribe el nombre aquí, ¿sí?",
+      "es": "Por favor escribe el nombre aquí, ¿sí?",
+      "kr": "여기 이름 좀 써줘, 알았지?"
+    }
+  },
+  {
+    "word_id": 31,
+    "korean": "배우다",
+    "target": "aprender / estudiar",
+    "spanish": "aprender / estudiar",
+    "pronunciation": "아쁘렌데르 / 에스뚜디아르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "Estoy aprendiendo español ahora.",
+      "es": "Estoy aprendiendo español ahora.",
+      "kr": "나 지금 스페인어 배우고 있어."
+    }
+  },
+  {
+    "word_id": 32,
+    "korean": "알다",
+    "target": "saber / conocer",
+    "spanish": "saber / conocer",
+    "pronunciation": "사베르 / 꼬노쎄르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "Yo ya sé sobre ese asunto.",
+      "es": "Yo ya sé sobre ese asunto.",
+      "kr": "나 그 일 벌써 알고 있어."
+    }
+  },
+  {
+    "word_id": 33,
+    "korean": "모르다",
+    "target": "no saber",
+    "spanish": "no saber",
+    "pronunciation": "노 사베르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "No sé absolutamente nada de nada.",
+      "es": "No sé absolutamente nada de nada.",
+      "kr": "나 진짜 아무것도 전혀 몰라."
+    }
+  },
+  {
+    "word_id": 34,
+    "korean": "원하다",
+    "target": "querer",
+    "spanish": "querer",
+    "pronunciation": "께레르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "De verdad tengo muchas ganas de comer paella.",
+      "es": "De verdad tengo muchas ganas de comer paella.",
+      "kr": "나 파에야 진짜 먹고 싶다."
+    }
+  },
+  {
+    "word_id": 35,
+    "korean": "사랑하다",
+    "target": "amar / querer",
+    "spanish": "amar / querer",
+    "pronunciation": "아마르 / 께레르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "Te amo realmente con todo mi corazón.",
+      "es": "Te amo realmente con todo mi corazón.",
+      "kr": "나 너 진짜 엄청나게 사랑해."
+    }
+  },
+  {
+    "word_id": 36,
+    "korean": "좋아하다",
+    "target": "gustar / encantar",
+    "spanish": "gustar / encantar",
+    "pronunciation": "구스따르 / 엔깐따르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "Me encanta comer las frutas de España.",
+      "es": "Me encanta comer las frutas de España.",
+      "kr": "나 스페인 과일 먹는 거 정말 좋아해."
+    }
+  },
+  {
+    "word_id": 37,
+    "korean": "살다",
+    "target": "vivir",
+    "spanish": "vivir",
+    "pronunciation": "비비르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "He vivido en Madrid por mucho tiempo.",
+      "es": "He vivido en Madrid por mucho tiempo.",
+      "kr": "나 마드리드에 산 지 오래됐어."
+    }
+  },
+  {
+    "word_id": 38,
+    "korean": "있다 (존재)",
+    "target": "haber / tener / estar",
+    "spanish": "haber / tener / estar",
+    "pronunciation": "아베르 / 떼네르 / 에스따르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "¿Aquí venden tapas?",
+      "es": "¿Aquí venden tapas?",
+      "kr": "여기 타파스 팔아요?"
+    }
+  },
+  {
+    "word_id": 39,
+    "korean": "없다",
+    "target": "no haber / no tener",
+    "spanish": "no haber / no tener",
+    "pronunciation": "노 아베르 / 노 떼네르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "No es nada, amigo.",
+      "es": "No es nada, amigo.",
+      "kr": "별거 아냐 친구야 (천만에)."
+    }
+  },
+  {
+    "word_id": 40,
+    "korean": "자다",
+    "target": "dormir",
+    "spanish": "dormir",
+    "pronunciation": "도르미르",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "Vamos a dormir, ya es muy tarde por la noche.",
+      "es": "Vamos a dormir, ya es muy tarde por la noche.",
+      "kr": "잠이나 자자, 진짜 늦은 밤이다."
+    }
+  },
+  {
+    "word_id": 41,
+    "korean": "일어나다",
+    "target": "levantarse",
+    "spanish": "levantarse",
+    "pronunciation": "레반따르쎄",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "¡Levántate rápido, que ya salió el sol!",
+      "es": "¡Levántate rápido, que ya salió el sol!",
+      "kr": "얼른 일어나, 해 떴다!"
+    }
+  },
+  {
+    "word_id": 42,
+    "korean": "일하다",
+    "target": "trabajar",
+    "spanish": "trabajar",
+    "pronunciation": "트라바하르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Ahora estoy ocupado haciendo los quehaceres de la casa.",
+      "es": "Ahora estoy ocupado haciendo los quehaceres de la casa.",
+      "kr": "나 지금 집안일 하느라 바빠."
+    }
+  },
+  {
+    "word_id": 43,
+    "korean": "사다",
+    "target": "comprar",
+    "spanish": "comprar",
+    "pronunciation": "콤쁘라르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Compra este pan por mí, ¿sí?",
+      "es": "Compra este pan por mí, ¿sí?",
+      "kr": "나 대신 이 빵 좀 사줘, 알았지?"
+    }
+  },
+  {
+    "word_id": 44,
+    "korean": "팔다",
+    "target": "vender",
+    "spanish": "vender",
+    "pronunciation": "벤데르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Esta tienda vende comida bastante sabrosa.",
+      "es": "Esta tienda vende comida bastante sabrosa.",
+      "kr": "이 가게 음식 꽤 맛있게 파네."
+    }
+  },
+  {
+    "word_id": 45,
+    "korean": "묻다",
+    "target": "preguntar",
+    "spanish": "preguntar",
+    "pronunciation": "프레군따르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Te voy a preguntar una cosa rápido, ¿sí?",
+      "es": "Te voy a preguntar una cosa rápido, ¿sí?",
+      "kr": "나 이거 하나만 잠깐 물어볼게, 응?"
+    }
+  },
+  {
+    "word_id": 46,
+    "korean": "대답하다",
+    "target": "responder / contestar",
+    "spanish": "responder / contestar",
+    "pronunciation": "레스뽄데르 / 꼰뗴스따르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "¿Por qué no me respondes?",
+      "es": "¿Por qué no me respondes?",
+      "kr": "너 왜 내 말에 대답을 안 해?"
+    }
+  },
+  {
+    "word_id": 47,
+    "korean": "걷다",
+    "target": "caminar / andar",
+    "spanish": "caminar / andar",
+    "pronunciation": "까미나르 / 안다르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Caminemos juntos hasta el mercado, ¿vale?",
+      "es": "Caminemos juntos hasta el mercado, ¿vale?",
+      "kr": "우리 같이 시장까지 걸어가자, 오케이?"
+    }
+  },
+  {
+    "word_id": 48,
+    "korean": "뛰다",
+    "target": "correr",
+    "spanish": "correr",
+    "pronunciation": "꼬레르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "¡Corre rápido, que va a llover ya mismo!",
+      "es": "¡Corre rápido, que va a llover ya mismo!",
+      "kr": "야 빨리 뛰어, 곧 비 오겠다!"
+    }
+  },
+  {
+    "word_id": 49,
+    "korean": "기다리다",
+    "target": "esperar",
+    "spanish": "esperar",
+    "pronunciation": "에스뻬라르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Espérame solo un poquito, ¿sí?",
+      "es": "Espérame solo un poquito, ¿sí?",
+      "kr": "나 진짜 조금만 기다려줘, 알았지?"
+    }
+  },
+  {
+    "word_id": 50,
+    "korean": "주다",
+    "target": "dar",
+    "spanish": "dar",
+    "pronunciation": "다르",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "Por favor dame un vaso de agua con hielo.",
+      "es": "Por favor dame un vaso de agua con hielo.",
+      "kr": "나 얼음물 한 잔만 좀 주세요."
+    }
+  },
+  {
+    "word_id": 51,
+    "korean": "받다",
+    "target": "recibir",
+    "spanish": "recibir",
+    "pronunciation": "레찌비르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "¿Recibiste el regalo que te envié?",
+      "es": "¿Recibiste el regalo que te envié?",
+      "kr": "너 내가 보낸 선물 받았어?"
+    }
+  },
+  {
+    "word_id": 52,
+    "korean": "오르다",
+    "target": "subir / montar",
+    "spanish": "subir / montar",
+    "pronunciation": "쑤비르 / 몬따르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Sube al auto, vamos a Madrid.",
+      "es": "Sube al auto, vamos a Madrid.",
+      "kr": "차에 타, 우리 마드리드 가게."
+    }
+  },
+  {
+    "word_id": 53,
+    "korean": "내려오다",
+    "target": "bajar",
+    "spanish": "bajar",
+    "pronunciation": "바하르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Baja al bote, te enseñaré cómo remo.",
+      "es": "Baja al bote, te enseñaré cómo remo.",
+      "kr": "나룻배로 내려와 봐, 내가 젓는 거 보여줄게."
+    }
+  },
+  {
+    "word_id": 54,
+    "korean": "씻다",
+    "target": "lavar",
+    "spanish": "lavar",
+    "pronunciation": "라바르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Lávate bien las manos antes de comer.",
+      "es": "Lávate bien las manos antes de comer.",
+      "kr": "손 깨끗이 씻고 밥 먹자."
+    }
+  },
+  {
+    "word_id": 55,
+    "korean": "입다/신다",
+    "target": "ponerse / vestir",
+    "spanish": "ponerse / vestir",
+    "pronunciation": "뽀네르쎄 / 베스띠르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Llevar puesto el traje flamenco se ve muy hermoso.",
+      "es": "Llevar puesto el traje flamenco se ve muy hermoso.",
+      "kr": "플라멩코 의상 입고 사진 찍으면 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 56,
+    "korean": "열다",
+    "target": "abrir",
+    "spanish": "abrir",
+    "pronunciation": "아브리르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Abre la puerta por favor, hace demasiado calor.",
+      "es": "Abre la puerta por favor, hace demasiado calor.",
+      "kr": "문 좀 열어봐, 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 57,
+    "korean": "닫다",
+    "target": "cerrar",
+    "spanish": "cerrar",
+    "pronunciation": "쎄라르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Cierra la puerta, que el viento es muy fuerte.",
+      "es": "Cierra la puerta, que el viento es muy fuerte.",
+      "kr": "문 좀 닫아줘, 바람 장난 아니다."
+    }
+  },
+  {
+    "word_id": 58,
+    "korean": "시작하다",
+    "target": "empezar / comenzar",
+    "spanish": "empezar / comenzar",
+    "pronunciation": "엠뻬싸르 / 꼬멘싸르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Empecemos a estudiar ya, hermana.",
+      "es": "Empecemos a estudiar ya, hermana.",
+      "kr": "동생아 이제 공부 시작하자."
+    }
+  },
+  {
+    "word_id": 59,
+    "korean": "끝나다",
+    "target": "terminar / acabar",
+    "spanish": "terminar / acabar",
+    "pronunciation": "뗴르미나르 / 아까바르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Este asunto termina aquí, ¿entendido?",
+      "es": "Este asunto termina aquí, ¿entendido?",
+      "kr": "이 일은 여기서 끝내는 거다, 알았지?"
+    }
+  },
+  {
+    "word_id": 60,
+    "korean": "쉬다",
+    "target": "descansar",
+    "spanish": "descansar",
+    "pronunciation": "데스깐싸르",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "Estoy muy cansado, sentémonos a descansar un poco.",
+      "es": "Estoy muy cansado, sentémonos a descansar un poco.",
+      "kr": "너무 피곤해, 앉아서 잠깐 쉬자."
+    }
+  },
+  {
+    "word_id": 61,
+    "korean": "운전하다",
+    "target": "conducir / manejar",
+    "spanish": "conducir / manejar",
+    "pronunciation": "꼰두씨르 / 마네하르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Él maneja el coche realmente muy rápido.",
+      "es": "Él maneja el coche realmente muy rápido.",
+      "kr": "그 형 자동차를 정말 빨리 모네."
+    }
+  },
+  {
+    "word_id": 62,
+    "korean": "요리하다",
+    "target": "cocinar",
+    "spanish": "cocinar",
+    "pronunciation": "꼬씨나르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Mi madre cocina realmente muy bien.",
+      "es": "Mi madre cocina realmente muy bien.",
+      "kr": "우리 엄마 요리 진짜 완전 잘하셔."
+    }
+  },
+  {
+    "word_id": 63,
+    "korean": "방문하다",
+    "target": "visitar",
+    "spanish": "visitar",
+    "pronunciation": "비시따르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Voy a bajar al campo a visitar a mis abuelos.",
+      "es": "Voy a bajar al campo a visitar a mis abuelos.",
+      "kr": "나 시골 내려가서 조부모님 뵈려고."
+    }
+  },
+  {
+    "word_id": 64,
+    "korean": "잊다",
+    "target": "olvidar",
+    "spanish": "olvidar",
+    "pronunciation": "올비다르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Olvidé por completo el nombre.",
+      "es": "Olvidé por completo el nombre.",
+      "kr": "나 이름을 까맣게 잊어버렸어."
+    }
+  },
+  {
+    "word_id": 65,
+    "korean": "기억하다",
+    "target": "recordar",
+    "spanish": "recordar",
+    "pronunciation": "레꼬르다르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Recuerdo que el hospital está justo aquí al lado.",
+      "es": "Recuerdo que el hospital está justo aquí al lado.",
+      "kr": "나 병원이 여기 바로 가까이에 있는 거 기억해."
+    }
+  },
+  {
+    "word_id": 66,
+    "korean": "찾다",
+    "target": "buscar / encontrar",
+    "spanish": "buscar / encontrar",
+    "pronunciation": "버스까르 / 엔깐뜨라르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Estoy buscando la llave de mi casa ahora.",
+      "es": "Estoy buscando la llave de mi casa ahora.",
+      "kr": "나 지금 집 열쇠 찾고 있어."
+    }
+  },
+  {
+    "word_id": 67,
+    "korean": "필요하다",
+    "target": "necesitar",
+    "spanish": "necesitar",
+    "pronunciation": "네쎄시따르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Necesito un poco de dinero para ir al mercado.",
+      "es": "Necesito un poco de dinero para ir al mercado.",
+      "kr": "나 시장 가게 돈 조금만 필요해."
+    }
+  },
+  {
+    "word_id": 68,
+    "korean": "사용할 수 있다",
+    "target": "servir / poder usar",
+    "spanish": "servir / poder usar",
+    "pronunciation": "쎄르비르 / 뽀데르 우사르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Esto sirve bastante bien.",
+      "es": "Esto sirve bastante bien.",
+      "kr": "이거 쓰기 아주 괜찮네."
+    }
+  },
+  {
+    "word_id": 69,
+    "korean": "~해야 한다",
+    "target": "tener que / deber",
+    "spanish": "tener que / deber",
+    "pronunciation": "떼네르 께 / 데베르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Tengo que ir al campo de inmediato ahora.",
+      "es": "Tengo que ir al campo de inmediato ahora.",
+      "kr": "나 지금 당장 시골 가야 해."
+    }
+  },
+  {
+    "word_id": 70,
+    "korean": "초대하다",
+    "target": "invitar",
+    "spanish": "invitar",
+    "pronunciation": "인비따르",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "Les invito a tomar sangría.",
+      "es": "Les invito a tomar sangría.",
+      "kr": "형, 누나 코코넛 물(상그리아) 드세요."
+    }
+  },
+  {
+    "word_id": 71,
+    "korean": "가져오다",
+    "target": "traer",
+    "spanish": "traer",
+    "pronunciation": "트라에르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Por favor tráigame un café con leche helado aquí.",
+      "es": "Por favor tráigame un café con leche helado aquí.",
+      "kr": "여기 아이스 밀크커피 한 잔만 가져다주세요."
+    }
+  },
+  {
+    "word_id": 72,
+    "korean": "가져가다",
+    "target": "llevar",
+    "spanish": "llevar",
+    "pronunciation": "예바르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "¿A dónde llevas esto, hermano?",
+      "es": "¿A dónde llevas esto, hermano?",
+      "kr": "동생아 이거 어디로 가져가는 거야?"
+    }
+  },
+  {
+    "word_id": 73,
+    "korean": "바꾸다",
+    "target": "cambiar",
+    "spanish": "cambiar",
+    "pronunciation": "깜비아르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Déjame cambiar esta camisa, ¿sí?",
+      "es": "Déjame cambiar esta camisa, ¿sí?",
+      "kr": "나 이 옷 좀 바꾸게 해줘, 응?"
+    }
+  },
+  {
+    "word_id": 74,
+    "korean": "빌리다",
+    "target": "pedir prestado / prestar",
+    "spanish": "pedir prestado / prestar",
+    "pronunciation": "뻬디르 프레스따도 / 프레스따르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Préstame un poco de dinero suelto un momento.",
+      "es": "Préstame un poco de dinero suelto un momento.",
+      "kr": "쓸 돈 좀 잠깐만 빌려줘봐."
+    }
+  },
+  {
+    "word_id": 75,
+    "korean": "돌려주다",
+    "target": "devolver",
+    "spanish": "devolver",
+    "pronunciation": "데볼베르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Te devolveré el dinero más adelante, ¿sí?",
+      "es": "Te devolveré el dinero más adelante, ¿sí?",
+      "kr": "나중에 돈 꼭 돌려줄게, 알았지?"
+    }
+  },
+  {
+    "word_id": 76,
+    "korean": "머무르다",
+    "target": "quedarse / hospedarse",
+    "spanish": "quedarse / hospedarse",
+    "pronunciation": "께다르쎄 / 오스뻬다르쎄",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Quédate a comer con nosotros, amigo.",
+      "es": "Quédate a comer con nosotros, amigo.",
+      "kr": "친구야 자고 가라, 밥도 먹고."
+    }
+  },
+  {
+    "word_id": 77,
+    "korean": "싸우다",
+    "target": "pelear / discutir",
+    "spanish": "pelear / discutir",
+    "pronunciation": "뻬레아르 / 디스꾸띠르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Ellos están peleando de forma muy ruidosa.",
+      "es": "Ellos están peleando de forma muy ruidosa.",
+      "kr": "걔네들 소란스럽게 크게 싸우네."
+    }
+  },
+  {
+    "word_id": 78,
+    "korean": "돕다",
+    "target": "ayudar",
+    "spanish": "ayudar",
+    "pronunciation": "아주다르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Por favor ayúdame a buscar a mi gato.",
+      "es": "Por favor ayúdame a buscar a mi gato.",
+      "kr": "나 고양이 찾는 것 좀 도와줘요."
+    }
+  },
+  {
+    "word_id": 79,
+    "korean": "축하하다",
+    "target": "felicitar",
+    "spanish": "felicitar",
+    "pronunciation": "펠리시따르",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "¡Felicidades por su boda, hermano, hermana!",
+      "es": "¡Felicidades por su boda, hermano, hermana!",
+      "kr": "형, 누나 결혼 축하해!"
+    }
+  },
+  {
+    "word_id": 80,
+    "korean": "감사하다",
+    "target": "agradecer / gracias",
+    "spanish": "agradecer / gracias",
+    "pronunciation": "아그라데쎄르 / 그라시아스",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "Te lo agradezco mucho, amigo.",
+      "es": "Te lo agradezco mucho, amigo.",
+      "kr": "친구야 진짜 엄청 고마워, 알지?"
+    }
+  },
+  {
+    "word_id": 81,
+    "korean": "웃다",
+    "target": "sonreír / reír",
+    "spanish": "sonreír / reír",
+    "pronunciation": "손레이르 / 레이르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Sonríe un poco, la foto va a salir muy bien.",
+      "es": "Sonríe un poco, la foto va a salir muy bien.",
+      "kr": "좀 웃어봐, 사진 되게 잘 나온다."
+    }
+  },
+  {
+    "word_id": 82,
+    "korean": "울다",
+    "target": "llorar",
+    "spanish": "llorar",
+    "pronunciation": "요라르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "¿Por qué lloras de esa manera tan triste?",
+      "es": "¿Por qué lloras de esa manera tan triste?",
+      "kr": "너 왜 그렇게 쓸쓸하게 울고 있어?"
+    }
+  },
+  {
+    "word_id": 83,
+    "korean": "생각하다",
+    "target": "pensar / creer",
+    "spanish": "pensar / creer",
+    "pronunciation": "펜사르 / 끄레에르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "En mi opinión, creo que este asunto es correcto.",
+      "es": "En mi opinión, creo que este asunto es correcto.",
+      "kr": "내 생각에 이 일은 맞는 것 같아."
+    }
+  },
+  {
+    "word_id": 84,
+    "korean": "믿다",
+    "target": "creer / confiar",
+    "spanish": "creer / confiar",
+    "pronunciation": "끄레에르 / 꼰피아르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Confío en que lograrás hacer un buen trabajo.",
+      "es": "Confío en que lograrás hacer un buen trabajo.",
+      "kr": "난 네가 좋은 일 해낼 거라 믿어."
+    }
+  },
+  {
+    "word_id": 85,
+    "korean": "꿈꾸다",
+    "target": "soñar",
+    "spanish": "soñar",
+    "pronunciation": "소냐르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Anoche soñé un sueño muy grande.",
+      "es": "Anoche soñé un sueño muy grande.",
+      "kr": "어젯밤에 엄청 큰 꿈을 꿨어."
+    }
+  },
+  {
+    "word_id": 86,
+    "korean": "걱정하다",
+    "target": "preocuparse",
+    "spanish": "preocuparse",
+    "pronunciation": "프레오꾸파르쎄",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "No te preocupes tanto, aquí estoy yo.",
+      "es": "No te preocupes tanto, aquí estoy yo.",
+      "kr": "너무 걱정하지 마, 내가 있잖아."
+    }
+  },
+  {
+    "word_id": 87,
+    "korean": "약속하다",
+    "target": "prometer",
+    "spanish": "prometer",
+    "pronunciation": "프로메뗴르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Si lo prometiste, debes hacerlo de inmediato, ¿sí?",
+      "es": "Si lo prometiste, debes hacerlo de inmediato, ¿sí?",
+      "kr": "약속했으면 당장 지켜야 한다, 알았지?"
+    }
+  },
+  {
+    "word_id": 88,
+    "korean": "후회하다",
+    "target": "arrepentirse / lamentar",
+    "spanish": "arrepentirse / lamentar",
+    "pronunciation": "아레뻰띠르쎄 / 라멘따르",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Me arrepiento de verdad mucho por lo de ayer.",
+      "es": "Me arrepiento de verdad mucho por lo de ayer.",
+      "kr": "나 어제 일 진짜 많이 후회해."
+    }
+  },
+  {
+    "word_id": 89,
+    "korean": "놀라다",
+    "target": "asustarse / sorprenderse",
+    "spanish": "asustarse / sorprenderse",
+    "pronunciation": "아수스따르쎄 / 소르쁘렌데르쎄",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Me pegaste un buen susto, ¿qué es esto?",
+      "es": "Me pegaste un buen susto, ¿qué es esto?",
+      "kr": "나 깜짝 놀랐잖아, 이게 대체 무슨 일이야?"
+    }
+  },
+  {
+    "word_id": 90,
+    "korean": "행복하다",
+    "target": "ser feliz / estar alegre",
+    "spanish": "ser feliz / estar alegre",
+    "pronunciation": "쎄르 펠리스 / 에스따르 알레그레",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "Nuestra familia vive realmente muy feliz.",
+      "es": "Nuestra familia vive realmente muy feliz.",
+      "kr": "우리 가족은 진짜 행복하게 잘 살아."
+    }
+  },
+  {
+    "word_id": 91,
+    "korean": "피곤하다",
+    "target": "estar cansado",
+    "spanish": "estar cansado",
+    "pronunciation": "에스따르 깐사도",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Hoy estoy tan cansado que no tengo fuerzas en el cuerpo.",
+      "es": "Hoy estoy tan cansado que no tengo fuerzas en el cuerpo.",
+      "kr": "나 오늘 온몸이 너무 피곤해."
+    }
+  },
+  {
+    "word_id": 92,
+    "korean": "아프다",
+    "target": "doler",
+    "spanish": "doler",
+    "pronunciation": "돌레르",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Me duele el estómago de tanta hambre.",
+      "es": "Me duele el estómago de tanta hambre.",
+      "kr": "나 배고파서 배가 다 아프네."
+    }
+  },
+  {
+    "word_id": 93,
+    "korean": "결혼하다",
+    "target": "casarse",
+    "spanish": "casarse",
+    "pronunciation": "까사르쎄",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "El próximo mes nos vamos a casar.",
+      "es": "El próximo mes nos vamos a casar.",
+      "kr": "우리 다음 달에 결혼해."
+    }
+  },
+  {
+    "word_id": 94,
+    "korean": "이혼하다",
+    "target": "divorciarse",
+    "spanish": "divorciarse",
+    "pronunciation": "디보르시아르쎄",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Es un hecho muy triste que ellos dos se hayan divorciado.",
+      "es": "Es un hecho muy triste que ellos dos se hayan divorciado.",
+      "kr": "그 두 사람 갈라선 건 참 슬픈 일이야."
+    }
+  },
+  {
+    "word_id": 95,
+    "korean": "태어나다",
+    "target": "nacer",
+    "spanish": "nacer",
+    "pronunciation": "나쎄르",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Yo nací en la ciudad de Madrid.",
+      "es": "Yo nací en la ciudad de Madrid.",
+      "kr": "나 마드리드에서 태어났어(마드리드 토박이야)."
+    }
+  },
+  {
+    "word_id": 96,
+    "korean": "죽다",
+    "target": "morir",
+    "spanish": "morir",
+    "pronunciation": "모리르",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "El perro de la casa de al lado murió.",
+      "es": "El perro de la casa de al lado murió.",
+      "kr": "옆집 개 죽었더라."
+    }
+  },
+  {
+    "word_id": 97,
+    "korean": "잃어버리다",
+    "target": "perder",
+    "spanish": "perder",
+    "pronunciation": "뻬르데르",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Perdí mi bolso.",
+      "es": "Perdí mi bolso.",
+      "kr": "나 가방 잃어버렸어."
+    }
+  },
+  {
+    "word_id": 98,
+    "korean": "이기다",
+    "target": "ganar",
+    "spanish": "ganar",
+    "pronunciation": "가나르",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "¡En este partido nuestro equipo gana con seguridad!",
+      "es": "¡En este partido nuestro equipo gana con seguridad!",
+      "kr": "이번 경기는 우리 팀이 확실히 이겨!"
+    }
+  },
+  {
+    "word_id": 99,
+    "korean": "지다",
+    "target": "perder",
+    "spanish": "perder",
+    "pronunciation": "뻬르데르",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Perdí todo mi dinero jugando a las cartas.",
+      "es": "Perdí todo mi dinero jugando a las cartas.",
+      "kr": "카드 치다가 돈을 싹 다 잃었어."
+    }
+  },
+  {
+    "word_id": 100,
+    "korean": "미안하다",
+    "target": "lo siento / perdón",
+    "spanish": "lo siento / perdón",
+    "pronunciation": "로 씨엔또 / 뻬르돈",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "Lo siento amigo, me retrasé.",
+      "es": "Lo siento amigo, me retrasé.",
+      "kr": "미안해 친구야, 내가 늦었네."
+    }
+  },
+  {
+    "word_id": 101,
+    "korean": "집",
+    "target": "casa",
+    "spanish": "casa",
+    "pronunciation": "까사",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "Nuestra casa está cerca del río, por eso es súper fresca.",
+      "es": "Nuestra casa está cerca del río, por eso es súper fresca.",
+      "kr": "우리 집은 강 근처라 완전 시원해."
+    }
+  },
+  {
+    "word_id": 102,
+    "korean": "학교",
+    "target": "escuela",
+    "spanish": "escuela",
+    "pronunciation": "에스꾸엘라",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "La escuela de ustedes es realmente gigantesca.",
+      "es": "La escuela de ustedes es realmente gigantesca.",
+      "kr": "너네 학교 진짜 엄청나게 크다."
+    }
+  },
+  {
+    "word_id": 103,
+    "korean": "시장",
+    "target": "mercado",
+    "spanish": "mercado",
+    "pronunciation": "메르까도",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "Ir al mercado central es verdaderamente muy divertido.",
+      "es": "Ir al mercado central es verdaderamente muy divertido.",
+      "kr": "중앙시장(수상시장 매칭) 가면 진짜 아주 재밌어."
+    }
+  },
+  {
+    "word_id": 104,
+    "korean": "식당",
+    "target": "restaurante",
+    "spanish": "restaurante",
+    "pronunciation": "레스따우란뗴",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "Este restaurante sirve una sopa de fideos bastante rica.",
+      "es": "Este restaurante sirve una sopa de fideos bastante rica.",
+      "kr": "이 식당 국수 꽤 맛있게 파네."
+    }
+  },
+  {
+    "word_id": 105,
+    "korean": "음식",
+    "target": "comida",
+    "spanish": "comida",
+    "pronunciation": "꼬미다",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "La comida española es sabrosa y fácil de comer.",
+      "es": "La comida española es sabrosa y fácil de comer.",
+      "kr": "스페인(남부) 음식은 입에 맞아 먹기 좋아."
+    }
+  },
+  {
+    "word_id": 106,
+    "korean": "물",
+    "target": "agua",
+    "spanish": "agua",
+    "pronunciation": "아구아",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "Dame un vaso de agua bien fría.",
+      "es": "Dame un vaso de agua bien fría.",
+      "kr": "시원한 얼음물 한 잔 줘봐."
+    }
+  },
+  {
+    "word_id": 107,
+    "korean": "돈",
+    "target": "dinero",
+    "spanish": "dinero",
+    "pronunciation": "디네로",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "Me quedé completamente sin dinero, ni un centavo.",
+      "es": "Me quedé completamente sin dinero, ni un centavo.",
+      "kr": "나 용돈 진짜 다 떨어지고 한 푼도 없어."
+    }
+  },
+  {
+    "word_id": 108,
+    "korean": "시간",
+    "target": "tiempo",
+    "spanish": "tiempo",
+    "pronunciation": "뗴ㅁ뽀",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "No hay tiempo para estar perdiéndolo vagando.",
+      "es": "No hay tiempo para estar perdiéndolo vagando.",
+      "kr": "빈둥거리며 시간 보낼 틈 없어."
+    }
+  },
+  {
+    "word_id": 109,
+    "korean": "나라",
+    "target": "país",
+    "spanish": "país",
+    "pronunciation": "빠이스",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "España es verdaderamente hermosa, ¿sabes?",
+      "es": "España es verdaderamente hermosa, ¿sabes?",
+      "kr": "스페인 진짜 엄청 아름답다, 알지?"
+    }
+  },
+  {
+    "word_id": 110,
+    "korean": "도시",
+    "target": "ciudad",
+    "spanish": "ciudad",
+    "pronunciation": "씨우다드",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "La ciudad de Madrid es sumamente divertida.",
+      "es": "La ciudad de Madrid es sumamente divertida.",
+      "kr": "마드리드시 진짜 엄청 재밌어."
+    }
+  },
+  {
+    "word_id": 111,
+    "korean": "방",
+    "target": "habitación",
+    "spanish": "habitación",
+    "pronunciation": "아비따시온",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Mi habitación está realmente limpísima y fresca.",
+      "es": "Mi habitación está realmente limpísima y fresca.",
+      "kr": "내 방 진짜 엄청 깨끗하고 시원해."
+    }
+  },
+  {
+    "word_id": 112,
+    "korean": "테이블",
+    "target": "mesa",
+    "spanish": "mesa",
+    "pronunciation": "메사",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Por favor limpia esta mesa bien.",
+      "es": "Por favor limpia esta mesa bien.",
+      "kr": "이 테이블 좀 깨끗하게 닦아줘요."
+    }
+  },
+  {
+    "word_id": 113,
+    "korean": "의자",
+    "target": "silla",
+    "spanish": "silla",
+    "pronunciation": "씨야",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Trae una silla grande para que se siente el tío.",
+      "es": "Trae una silla grande para que se siente el tío.",
+      "kr": "다섯째 삼촌 앉으시게 큰 의자 좀 가져와."
+    }
+  },
+  {
+    "word_id": 114,
+    "korean": "책",
+    "target": "libro",
+    "spanish": "libro",
+    "pronunciation": "리브로",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Aprender español con este libro es facilísimo.",
+      "es": "Aprender español con este libro es facilísimo.",
+      "kr": "이 책 스페인어 가르쳐주는 거 완전 쉬워."
+    }
+  },
+  {
+    "word_id": 115,
+    "korean": "공책",
+    "target": "cuaderno",
+    "spanish": "cuaderno",
+    "pronunciation": "꾸아데르노",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Escribe bien en el cuaderno, ¿sí?",
+      "es": "Escribe bien en el cuaderno, ¿sí?",
+      "kr": "공책에다 똑바로 글 써라, 알았지?"
+    }
+  },
+  {
+    "word_id": 116,
+    "korean": "전화",
+    "target": "celular / teléfono",
+    "spanish": "celular / teléfono",
+    "pronunciation": "쎄룰라르 / 뗄레포노",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Abre el celular para ver las fotos sonrientes.",
+      "es": "Abre el celular para ver las fotos sonrientes.",
+      "kr": "폰 열어서 웃는 사진 좀 봐봐."
+    }
+  },
+  {
+    "word_id": 117,
+    "korean": "길/도로",
+    "target": "camino / calle",
+    "spanish": "camino / calle",
+    "pronunciation": "까미노 / 까예",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "¿Por este camino se llega a la plaza?",
+      "es": "¿Por este camino se llega a la plaza?",
+      "kr": "이 길로 가면 광장(수상시장 매칭) 나와요?"
+    }
+  },
+  {
+    "word_id": 118,
+    "korean": "공항",
+    "target": "aeropuerto",
+    "spanish": "aeropuerto",
+    "pronunciation": "아에로뿌에르또",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Voy al aeropuerto a recibir a un conocido.",
+      "es": "Voy al aeropuerto a recibir a un conocido.",
+      "kr": "나 아는 사람 마중하러 공항 나가."
+    }
+  },
+  {
+    "word_id": 119,
+    "korean": "커피",
+    "target": "café",
+    "spanish": "café",
+    "pronunciation": "까페",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Prepara rápido un café con leche helado.",
+      "es": "Prepara rápido un café con leche helado.",
+      "kr": "아이스 밀크커피 얼른 타봐라."
+    }
+  },
+  {
+    "word_id": 120,
+    "korean": "맥주",
+    "target": "cerveza",
+    "spanish": "cerveza",
+    "pronunciation": "쎄르베싸",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "Tomemos unas botellas de cerveza bien frías, ¿sí?",
+      "es": "Tomemos unas botellas de cerveza bien frías, ¿sí?",
+      "kr": "맥주 몇 병 시원하게 마시자, 오케이?"
+    }
+  },
+  {
+    "word_id": 121,
+    "korean": "술",
+    "target": "licor / vino",
+    "spanish": "licor / vino",
+    "pronunciation": "리꼬르 / 비노",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "El vino tradicional de España te calienta el cuerpo al tomarlo.",
+      "es": "El vino tradicional de España te calienta el cuerpo al tomarlo.",
+      "kr": "전통 와인(소주)은 마시면 몸이 확 달아올라."
+    }
+  },
+  {
+    "word_id": 122,
+    "korean": "쌀/밥",
+    "target": "arroz",
+    "spanish": "arroz",
+    "pronunciation": "아로스",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "Los campos de arroz de Valencia parecen infinitos.",
+      "es": "Los campos de arroz de Valencia parecen infinitos.",
+      "kr": "발렌시아(남부) 논밭은 진짜 끝도 없이 머네."
+    }
+  },
+  {
+    "word_id": 123,
+    "korean": "국수",
+    "target": "fideos",
+    "spanish": "fideos",
+    "pronunciation": "피데오스",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "Comer sopa de fideos al estilo del sur le dio justo a mi gusto.",
+      "es": "Comer sopa de fideos al estilo del sur le dio justo a mi gusto.",
+      "kr": "남방식 국수 먹으니까 제대로 입맛에 맞네."
+    }
+  },
+  {
+    "word_id": 124,
+    "korean": "고기",
+    "target": "carne",
+    "spanish": "carne",
+    "pronunciation": "카르네",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "La carne de cerdo guisada es una delicia total.",
+      "es": "La carne de cerdo guisada es una delicia total.",
+      "kr": "돼지고기 조림 진짜 완전 맛있어."
+    }
+  },
+  {
+    "word_id": 125,
+    "korean": "채소",
+    "target": "verdura",
+    "spanish": "verdura",
+    "pronunciation": "베르두라",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "Las verduras hervidas con salsa española saben genial.",
+      "es": "Las verduras hervidas con salsa española saben genial.",
+      "kr": "데친 야채를 소스에 찍어 먹으면 진짜 맛있어."
+    }
+  },
+  {
+    "word_id": 126,
+    "korean": "과일",
+    "target": "fruta",
+    "spanish": "fruta",
+    "pronunciation": "프루따",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "La fruta aquí abunda y es sumamente dulce.",
+      "es": "La fruta aquí abunda y es sumamente dulce.",
+      "kr": "여기 과일은 진짜 한가득이고 아주 달콤해."
+    }
+  },
+  {
+    "word_id": 127,
+    "korean": "옷",
+    "target": "ropa",
+    "spanish": "ropa",
+    "pronunciation": "로파",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "La ropa que llevas hoy es preciosa, ¿verdad?",
+      "es": "La ropa que llevas hoy es preciosa, ¿verdad?",
+      "kr": "오늘 입은 옷 정말 예쁘다, 그치?"
+    }
+  },
+  {
+    "word_id": 128,
+    "korean": "신발",
+    "target": "zapatos",
+    "spanish": "zapatos",
+    "pronunciation": "싸빠또스",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "Ponte los zapatos para caminar hacia el mercado.",
+      "es": "Ponte los zapatos para caminar hacia el mercado.",
+      "kr": "신발 신고 시장까지 걸어가자."
+    }
+  },
+  {
+    "word_id": 129,
+    "korean": "차 (자동차)",
+    "target": "coche / auto",
+    "spanish": "coche / auto",
+    "pronunciation": "꼬체 / 아우또",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "Ese hermano maneja un auto muy elegante y enorme.",
+      "es": "Ese hermano maneja un auto muy elegante y enorme.",
+      "kr": "그 형 멋지고 엄청 큰 자동차 몰아."
+    }
+  },
+  {
+    "word_id": 130,
+    "korean": "오토바이",
+    "target": "moto",
+    "spanish": "moto",
+    "pronunciation": "모또",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "La moto se quedó sin gasolina y avanza muy despacio.",
+      "es": "La moto se quedó sin gasolina y avanza muy despacio.",
+      "kr": "오토바이 기름 떨어져서 기어 가네."
+    }
+  },
+  {
+    "word_id": 131,
+    "korean": "버스",
+    "target": "autobús",
+    "spanish": "autobús",
+    "pronunciation": "아우또부스",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Ir en autobús ahorra dinero y es rápido.",
+      "es": "Ir en autobús ahorra dinero y es rápido.",
+      "kr": "버스 타고 가는 게 돈도 아끼고 빨라."
+    }
+  },
+  {
+    "word_id": 132,
+    "korean": "기차",
+    "target": "tren",
+    "spanish": "tren",
+    "pronunciation": "트렌",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Viajar en tren viendo los paisajes de montañas y ríos es bastante lindo.",
+      "es": "Viajar en tren viendo los paisajes de montañas y ríos es bastante lindo.",
+      "kr": "기차 타고 산이랑 강 구경하면 꽤 재밌어."
+    }
+  },
+  {
+    "word_id": 133,
+    "korean": "비행기",
+    "target": "avión",
+    "spanish": "avión",
+    "pronunciation": "아비온",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "El avión que vuela en el cielo es verdaderamente inmenso.",
+      "es": "El avión que vuela en el cielo es verdaderamente inmenso.",
+      "kr": "하늘 나는 비행기가 진짜 엄청나게 크다."
+    }
+  },
+  {
+    "word_id": 134,
+    "korean": "병원",
+    "target": "hospital",
+    "spanish": "hospital",
+    "pronunciation": "오스뻬딸",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "A ese hermano le dolía el estómago y se fue al hospital.",
+      "es": "A ese hermano le dolía el estómago y se fue al hospital.",
+      "kr": "그 형 배 아파서 병원 가버렸어."
+    }
+  },
+  {
+    "word_id": 135,
+    "korean": "약국",
+    "target": "farmacia",
+    "spanish": "farmacia",
+    "pronunciation": "파르마시아",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Ve a la farmacia a comprarme algo para el dolor de estómago.",
+      "es": "Ve a la farmacia a comprarme algo para el dolor de estómago.",
+      "kr": "약국 가서 소화제 좀 사다 줘."
+    }
+  },
+  {
+    "word_id": 136,
+    "korean": "경찰",
+    "target": "policía",
+    "spanish": "policía",
+    "pronunciation": "뽈리시아",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Cuando veas a la policía, saluda con educación.",
+      "es": "Cuando veas a la policía, saluda con educación.",
+      "kr": "경찰 보면 공손하게 똑바로 인사해라."
+    }
+  },
+  {
+    "word_id": 137,
+    "korean": "의사",
+    "target": "médico / doctor",
+    "spanish": "médico / doctor",
+    "pronunciation": "메디꼬 / 독또르",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "El médico atiende las consultas con mucha amabilidad.",
+      "es": "El médico atiende las consultas con mucha amabilidad.",
+      "kr": "의사 선생님 진료 되게 친절하게 잘 보셔."
+    }
+  },
+  {
+    "word_id": 138,
+    "korean": "가게",
+    "target": "tienda",
+    "spanish": "tienda",
+    "pronunciation": "뗴인다",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Esta tienda vende ropa de una forma muy ágil.",
+      "es": "Esta tienda vende ropa de una forma muy ágil.",
+      "kr": "이 가게 옷 진짜 빨리빨리 파네."
+    }
+  },
+  {
+    "word_id": 139,
+    "korean": "공원",
+    "target": "parque",
+    "spanish": "parque",
+    "pronunciation": "빠르께",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Salir a caminar al parque es muy refrescante.",
+      "es": "Salir a caminar al parque es muy refrescante.",
+      "kr": "공원 나가서 걸으니까 아주 시원해."
+    }
+  },
+  {
+    "word_id": 140,
+    "korean": "호텔",
+    "target": "hotel",
+    "spanish": "hotel",
+    "pronunciation": "오뗼",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "Este hotel es realmente muy silencioso y limpio.",
+      "es": "Este hotel es realmente muy silencioso y limpio.",
+      "kr": "이 호텔 진짜 조용하고 엄청 깨끗해."
+    }
+  },
+  {
+    "word_id": 141,
+    "korean": "아침",
+    "target": "mañana",
+    "spanish": "mañana",
+    "pronunciation": "마냐나",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Al levantarte por la mañana, tómate un café.",
+      "es": "Al levantarte por la mañana, tómate un café.",
+      "kr": "아침에 일어나서 커피 한잔해."
+    }
+  },
+  {
+    "word_id": 142,
+    "korean": "점심",
+    "target": "mediodía",
+    "spanish": "mediodía",
+    "pronunciation": "메디오디아",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "El mediodía es caluroso a más no poder.",
+      "es": "El mediodía es caluroso a más no poder.",
+      "kr": "낮 시간은 진짜 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 143,
+    "korean": "저녁",
+    "target": "noche / tarde",
+    "spanish": "noche / tarde",
+    "pronunciation": "노체 / 따르데",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Pasear por el parque por la tarde-noche se siente muy fresco.",
+      "es": "Pasear por el parque por la tarde-noche se siente muy fresco.",
+      "kr": "저녁에 공원 산책하니까 되게 시원해."
+    }
+  },
+  {
+    "word_id": 144,
+    "korean": "밤",
+    "target": "noche",
+    "spanish": "noche",
+    "pronunciation": "노체",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Anoche tuve un sueño verdaderamente extraño.",
+      "es": "Anoche tuve un sueño verdaderamente extraño.",
+      "kr": "어젯밤 꿈에 진짜 신기한 꿈 꿨어 정말."
+    }
+  },
+  {
+    "word_id": 145,
+    "korean": "오늘",
+    "target": "hoy",
+    "spanish": "hoy",
+    "pronunciation": "오이",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "¿Tú qué quehaceres tienes hoy?",
+      "es": "¿Tú qué quehaceres tienes hoy?",
+      "kr": "너 오늘 무슨 일 해?"
+    }
+  },
+  {
+    "word_id": 146,
+    "korean": "어제",
+    "target": "ayer",
+    "spanish": "ayer",
+    "pronunciation": "아예르",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Ayer perdí a las cartas y me quedé sin dinero.",
+      "es": "Ayer perdí a las cartas y me quedé sin dinero.",
+      "kr": "어제 카드 져서 용돈 다 날리고 운이 없었어."
+    }
+  },
+  {
+    "word_id": 147,
+    "korean": "내일",
+    "target": "mañana",
+    "spanish": "mañana",
+    "pronunciation": "마냐나",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Nosotros vamos a Madrid mañana, ¿de acuerdo?",
+      "es": "Nosotros vamos a Madrid mañana, ¿de acuerdo?",
+      "kr": "우리 내일 마드리드 간다, 알았지?"
+    }
+  },
+  {
+    "word_id": 148,
+    "korean": "주(Week)",
+    "target": "semana",
+    "spanish": "semana",
+    "pronunciation": "쎄마나",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Me voy de viaje la próxima semana.",
+      "es": "Me voy de viaje la próxima semana.",
+      "kr": "나 다음 주에 여행 가."
+    }
+  },
+  {
+    "word_id": 149,
+    "korean": "월(Month)",
+    "target": "mes",
+    "spanish": "mes",
+    "pronunciation": "메스",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "Este mes está haciendo un calor insoportable, ¿no?",
+      "es": "Este mes está haciendo un calor insoportable, ¿no?",
+      "kr": "이번 달 진짜 엄청나게 덥다, 그치?"
+    }
+  },
+  {
+    "word_id": 150,
+    "korean": "년(Year)",
+    "target": "año",
+    "spanish": "año",
+    "pronunciation": "안뇨",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "La cosecha de este año fue magnífica, me alegra mucho.",
+      "es": "La cosecha de este año fue magnífica, me alegra mucho.",
+      "kr": "올해 농사 대박 나서 기분 최고야."
+    }
+  },
+  {
+    "word_id": 151,
+    "korean": "날짜",
+    "target": "fecha / días",
+    "spanish": "fecha / días",
+    "pronunciation": "페챠 / 디아스",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "Estos días no ha dejado de llover ni un momento.",
+      "es": "Estos días no ha dejado de llover ni un momento.",
+      "kr": "요 며칠 비가 쉬지도 않고 계속 오네."
+    }
+  },
+  {
+    "word_id": 152,
+    "korean": "문제",
+    "target": "asunto / problema",
+    "spanish": "asunto / problema",
+    "pronunciation": "아순또 / 프로블레마",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "Este asunto es pan comido, ¿por qué te preocupas?",
+      "es": "Este asunto es pan comido, ¿por qué te preocupas?",
+      "kr": "이 일 완전 식은 죽 먹기인데 뭘 걱정해."
+    }
+  },
+  {
+    "word_id": 153,
+    "korean": "아이디어",
+    "target": "idea / opinión",
+    "spanish": "idea / opinión",
+    "pronunciation": "이데아 / 오삐니온",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "Esta idea encaja perfectamente con lo que quería.",
+      "es": "Esta idea encaja perfectamente con lo que quería.",
+      "kr": "이 생각 내 마음에 진짜 완전 쏙 든다."
+    }
+  },
+  {
+    "word_id": 154,
+    "korean": "이유",
+    "target": "razón",
+    "spanish": "razón",
+    "pronunciation": "라손",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "¿Cuál es la razón por la que ignoras mis palabras y no respondes?",
+      "es": "¿Cuál es la razón por la que ignoras mis palabras y no respondes?",
+      "kr": "너 왜 내 말에 대답 안 하는 이유가 뭐야?"
+    }
+  },
+  {
+    "word_id": 155,
+    "korean": "결과",
+    "target": "resultado",
+    "spanish": "resultado",
+    "pronunciation": "레스울따도",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "El resultado de las calificaciones salió sumamente bueno.",
+      "es": "El resultado de las calificaciones salió sumamente bueno.",
+      "kr": "성적 나온 거 진짜 아주 잘 나왔다."
+    }
+  },
+  {
+    "word_id": 156,
+    "korean": "행복",
+    "target": "felicidad",
+    "spanish": "felicidad",
+    "pronunciation": "펠리시닫",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "Nuestra familia es verdaderamente muy feliz.",
+      "es": "Nuestra familia es verdaderamente muy feliz.",
+      "kr": "우리 가족 진짜 엄청나게 행복해."
+    }
+  },
+  {
+    "word_id": 157,
+    "korean": "슬픔",
+    "target": "tristeza",
+    "spanish": "tristeza",
+    "pronunciation": "뜨리스떼싸",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "Con el corazón melancólico, miro fijamente el fluir del río.",
+      "es": "Con el corazón melancólico, miro fijamente el fluir del río.",
+      "kr": "마음이 쓸쓸해서 가만히 강물 구경하네."
+    }
+  },
+  {
+    "word_id": 158,
+    "korean": "웃음",
+    "target": "sonrisa",
+    "spanish": "sonrisa",
+    "pronunciation": "손리사",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "La sonrisa de ella es verdaderamente preciosa.",
+      "es": "La sonrisa de ella es verdaderamente preciosa.",
+      "kr": "그 그녀 웃는 미소 진짜 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 159,
+    "korean": "눈물",
+    "target": "lágrimas",
+    "spanish": "lágrimas",
+    "pronunciation": "라그리마스",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "Las lágrimas caen sin parar y me duele el pecho.",
+      "es": "Las lágrimas caen sin parar y me duele el pecho.",
+      "kr": "눈물이 하염없이 뚝뚝 흘러서 가슴 아프네."
+    }
+  },
+  {
+    "word_id": 160,
+    "korean": "꿈",
+    "target": "sueño",
+    "spanish": "sueño",
+    "pronunciation": "쑤에뇨",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "El sueño de anoche fue verdaderamente enorme.",
+      "es": "El sueño de anoche fue verdaderamente enorme.",
+      "kr": "어젯밤 꿈 진짜 엄청나게 커다란 꿈이었어."
+    }
+  },
+  {
+    "word_id": 161,
+    "korean": "휴가",
+    "target": "vacaciones",
+    "spanish": "vacaciones",
+    "pronunciation": "바까시오네스",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "Durante estos días libres, me voy a pasear al sur.",
+      "es": "Durante estos días libres, me voy a pasear al sur.",
+      "kr": "이번 연휴 동안 나 남부 서부로 놀러 가."
+    }
+  },
+  {
+    "word_id": 162,
+    "korean": "기념일",
+    "target": "aniversario",
+    "spanish": "aniversario",
+    "pronunciation": "아니베르사리오",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "Que pases un muy feliz aniversario de bodas.",
+      "es": "Que pases un muy feliz aniversario de bodas.",
+      "kr": "결혼기념일 행복하게 잘 보내."
+    }
+  },
+  {
+    "word_id": 163,
+    "korean": "선물",
+    "target": "regalo",
+    "spanish": "regalo",
+    "pronunciation": "레갈로",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "Preparé un pequeño regalo para ti.",
+      "es": "Preparé un pequeño regalo para ti.",
+      "kr": "내가 너 주려고 조그마한 선물 준비했어."
+    }
+  },
+  {
+    "word_id": 164,
+    "korean": "편지",
+    "target": "carta",
+    "spanish": "carta",
+    "pronunciation": "까르따",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "Escribiste una carta a mano sumamente romántica.",
+      "es": "Escribiste una carta a mano sumamente romántica.",
+      "kr": "손편지 한 장 정말 로맨틱하게 썼네."
+    }
+  },
+  {
+    "word_id": 165,
+    "korean": "사진",
+    "target": "foto",
+    "spanish": "foto",
+    "pronunciation": "포또",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "La foto que nos tomamos juntos salió excelente de verdad.",
+      "es": "La foto que nos tomamos juntos salió excelente de verdad.",
+      "kr": "우리 같이 찍은 사진 진짜 아주 잘 나왔다."
+    }
+  },
+  {
+    "word_id": 166,
+    "korean": "컴퓨터",
+    "target": "computadora / ordenador",
+    "spanish": "computadora / ordenador",
+    "pronunciation": "콤뿌따도라 / 오르데나도르",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "Estoy cansadísimo por estar trabajando con la computadora.",
+      "es": "Estoy cansadísimo por estar trabajando con la computadora.",
+      "kr": "컴퓨터로 일하느라 완전 정신없네."
+    }
+  },
+  {
+    "word_id": 167,
+    "korean": "인터넷",
+    "target": "internet",
+    "spanish": "internet",
+    "pronunciation": "인뗴르넫",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "El internet de este local es increíblemente veloz.",
+      "es": "El internet de este local es increíblemente veloz.",
+      "kr": "이 가게 인터넷 속도 진짜 엄청나다."
+    }
+  },
+  {
+    "word_id": 168,
+    "korean": "이메일",
+    "target": "correo electrónico / email",
+    "spanish": "correo electrónico / email",
+    "pronunciation": "꼬레오 엘렉뜨로니꼬",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "¿Ya le enviaste el correo electrónico al profesor, hermana?",
+      "es": "¿Ya le enviaste el correo electrónico al profesor, hermana?",
+      "kr": "동생아 선생님께 메일 보냈어?"
+    }
+  },
+  {
+    "word_id": 169,
+    "korean": "뉴스",
+    "target": "noticias",
+    "spanish": "noticias",
+    "pronunciation": "노띠시아스",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "¿Hay alguna novedad interesante hoy en las noticias?",
+      "es": "¿Hay alguna novedad interesante hoy en las noticias?",
+      "kr": "오늘 뉴스 보니까 뭐 재밌는 소식 있대?"
+    }
+  },
+  {
+    "word_id": 170,
+    "korean": "날씨",
+    "target": "clima / tiempo",
+    "spanish": "clima / tiempo",
+    "pronunciation": "클리마 / 뗴ㅁ뽀",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "El clima de hoy está caluroso a más no poder.",
+      "es": "El clima de hoy está caluroso a más no poder.",
+      "kr": "오늘 날씨는 진짜 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 171,
+    "korean": "바람",
+    "target": "viento",
+    "spanish": "viento",
+    "pronunciation": "비엔또",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "Se siente genial porque sopla un viento fresco.",
+      "es": "Se siente genial porque sopla un viento fresco.",
+      "kr": "바람 불어오니까 시원해서 살 맛 난다."
+    }
+  },
+  {
+    "word_id": 172,
+    "korean": "비",
+    "target": "lluvia",
+    "spanish": "lluvia",
+    "pronunciation": "유비아",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "Llovió y al pisar el lodo me ensucié por completo.",
+      "es": "Llovió y al pisar el lodo me ensucié por completo.",
+      "kr": "비 와서 진흙밭 밟으니 꼬질꼬질 다 버렸네."
+    }
+  },
+  {
+    "word_id": 173,
+    "korean": "태양",
+    "target": "sol",
+    "spanish": "sol",
+    "pronunciation": "솔",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "El sol está en lo alto del cielo y hace muchísimo calor.",
+      "es": "El sol está en lo alto del cielo y hace muchísimo calor.",
+      "kr": "해가 중천에 떠서 진짜 너무 덥다."
+    }
+  },
+  {
+    "word_id": 174,
+    "korean": "달",
+    "target": "luna",
+    "spanish": "luna",
+    "pronunciation": "루나",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "La luna llena brilla de forma muy hermosa en el cielo.",
+      "es": "La luna llena brilla de forma muy hermosa en el cielo.",
+      "kr": "보름달이 하늘에 아주 환하게 떠서 예쁘다."
+    }
+  },
+  {
+    "word_id": 175,
+    "korean": "별",
+    "target": "estrella",
+    "spanish": "estrella",
+    "pronunciation": "에스뜨레야",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "El cielo nocturno tiene muchísimas estrellas, se ve precioso.",
+      "es": "El cielo nocturno tiene muchísimas estrellas, se ve precioso.",
+      "kr": "밤하늘에 별이 쏟아질 듯 많아서 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 176,
+    "korean": "나무",
+    "target": "árbol",
+    "spanish": "árbol",
+    "pronunciation": "아르볼",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "El árbol de olivo de España es increíblemente alto.",
+      "es": "El árbol de olivo de España es increíblemente alto.",
+      "kr": "스페인의 올리브(야자수) 나무 진짜 엄청 크네."
+    }
+  },
+  {
+    "word_id": 177,
+    "korean": "꽃",
+    "target": "flor",
+    "spanish": "flor",
+    "pronunciation": "플로르",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "Las flores florecen de color amarillo y se ven preciosas.",
+      "es": "Las flores florecen de color amarillo y se ven preciosas.",
+      "kr": "꽃 노랗게 피니까 진짜 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 178,
+    "korean": "동물",
+    "target": "animal",
+    "spanish": "animal",
+    "pronunciation": "아니말",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "Me gusta mucho ir al parque a ver los animales.",
+      "es": "Me gusta mucho ir al parque a ver los animales.",
+      "kr": "나 공원 가서 동물 구경하는 거 아주 좋아해."
+    }
+  },
+  {
+    "word_id": 179,
+    "korean": "강아지",
+    "target": "perro",
+    "spanish": "perro",
+    "pronunciation": "뻬로",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "El perro grande ladra ruidosamente por todo el vecindario.",
+      "es": "El perro grande ladra ruidosamente por todo el vecindario.",
+      "kr": "커다란 개가 아주 동네 떠나가라 시끄럽게 짖네."
+    }
+  },
+  {
+    "word_id": 180,
+    "korean": "고양이",
+    "target": "gato",
+    "spanish": "gato",
+    "pronunciation": "가또",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "El pequeño gato duerme plácidamente en silencio.",
+      "es": "El pequeño gato duerme plácidamente en silencio.",
+      "kr": "아기 고양이가 가만히 조용히 자고 있어."
+    }
+  },
+  {
+    "word_id": 181,
+    "korean": "바다",
+    "target": "mar / playa",
+    "spanish": "mar / playa",
+    "pronunciation": "마르 / 쁠라하",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Ir a la playa de Barcelona es increíblemente divertido.",
+      "es": "Ir a la playa de Barcelona es increíblemente divertido.",
+      "kr": "바르셀로나 해수욕장 가면 진짜 엄청 재밌어."
+    }
+  },
+  {
+    "word_id": 182,
+    "korean": "강",
+    "target": "río",
+    "spanish": "río",
+    "pronunciation": "리오",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "El río Tajo es sumamente ancho y fresco.",
+      "es": "El río Tajo es sumamente ancho y fresco.",
+      "kr": "타호(하우)강 진짜 엄청나게 넓고 시원해."
+    }
+  },
+  {
+    "word_id": 183,
+    "korean": "산",
+    "target": "montaña",
+    "spanish": "montaña",
+    "pronunciation": "몬따냐",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Ir a pasear a la montaña de Montserrat es de lo mejor.",
+      "es": "Ir a pasear a la montaña de Montserrat es de lo mejor.",
+      "kr": "몬세라트(깜)산 놀러 가면 진짜 엄청 재밌어."
+    }
+  },
+  {
+    "word_id": 184,
+    "korean": "표",
+    "target": "billete / boleto",
+    "spanish": "billete / boleto",
+    "pronunciation": "비예뗴 / 볼레또",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Sacar un pasaje de avión cuesta demasiado dinero.",
+      "es": "Sacar un pasaje de avión cuesta demasiado dinero.",
+      "kr": "비행기 표 끊는 거 돈 너무 많이 든다."
+    }
+  },
+  {
+    "word_id": 185,
+    "korean": "여권",
+    "target": "pasaporte",
+    "spanish": "pasaporte",
+    "pronunciation": "빠사뽀르뗴",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Saqué un pasaporte nuevo para viajar al extranjero.",
+      "es": "Saqué un pasaporte nuevo para viajar al extranjero.",
+      "kr": "해외여행 가려고 여권 새로 만들었어."
+    }
+  },
+  {
+    "word_id": 186,
+    "korean": "가방",
+    "target": "bolso / cartera",
+    "spanish": "bolso / cartera",
+    "pronunciation": "볼소 / 까르떼라",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "La cartera nueva que compraste es preciosa, ¿no?",
+      "es": "La cartera nueva que compraste es preciosa, ¿no?",
+      "kr": "새로 산 핸드백 정말 예쁘다, 그치?"
+    }
+  },
+  {
+    "word_id": 187,
+    "korean": "열쇠",
+    "target": "llave",
+    "spanish": "llave",
+    "pronunciation": "야베",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Me pegué un buen susto al notar que la llave de la casa no estaba.",
+      "es": "Me pegué un buen susto al notar que la llave de la casa no estaba.",
+      "kr": "집 열쇠 없어져서 깜짝 놀랐잖아."
+    }
+  },
+  {
+    "word_id": 188,
+    "korean": "장소",
+    "target": "lugar / sitio",
+    "spanish": "lugar / sitio",
+    "pronunciation": "루가르 / 시띠오",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Este sitio es genial, hay un montón de cosas para comer.",
+      "es": "Este sitio es genial, hay un montón de cosas para comer.",
+      "kr": "여기 엄청 재밌다, 먹을 것도 완전 한가득이야."
+    }
+  },
+  {
+    "word_id": 189,
+    "korean": "공기",
+    "target": "aire",
+    "spanish": "aire",
+    "pronunciation": "아이레",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "El aire aquí es verdaderamente fresco y puro.",
+      "es": "El aire aquí es verdaderamente fresco y puro.",
+      "kr": "여기 공기는 진짜 신선하고 상쾌해."
+    }
+  },
+  {
+    "word_id": 190,
+    "korean": "음악",
+    "target": "música",
+    "spanish": "música",
+    "pronunciation": "무시까",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "Escuchar la guitarra española alegra mucho el oído.",
+      "es": "Escuchar la guitarra española alegra mucho el oído.",
+      "kr": "전통 소리(스페인 기타 연주) 들으니까 귀가 아주 즐겁네."
+    }
+  },
+  {
+    "word_id": 191,
+    "korean": "영화",
+    "target": "película",
+    "spanish": "película",
+    "pronunciation": "뻴리꾸라",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "La trama de esta película es aburrida, no vale la pena verla.",
+      "es": "La trama de esta película es aburrida, no vale la pena verla.",
+      "kr": "이 영화 정말 어이없어서(지루해서) 볼 가치 없다."
+    }
+  },
+  {
+    "word_id": 192,
+    "korean": "스포츠",
+    "target": "deporte",
+    "spanish": "deporte",
+    "pronunciation": "데뽀르뗴",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "Hacer deporte con constancia te da salud y mejor complexión.",
+      "es": "Hacer deporte con constancia te da salud y mejor complexión.",
+      "kr": "운동 열심히 하니까 건강하고 덩치도 커지네."
+    }
+  },
+  {
+    "word_id": 193,
+    "korean": "취미",
+    "target": "pasatiempo / hobby",
+    "spanish": "pasatiempo / hobby",
+    "pronunciation": "빠사뗴ㅁ뽀 / 오비",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "Mi pasatiempo es andar en bote y nadar en el río.",
+      "es": "Mi pasatiempo es andar en bote y nadar en el río.",
+      "kr": "내 취미는 배 타고 강가에서 수영하는 거야."
+    }
+  },
+  {
+    "word_id": 194,
+    "korean": "문화",
+    "target": "cultura",
+    "spanish": "cultura",
+    "pronunciation": "꿀뚜라",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "La cultura del flamenco en España es sumamente particular.",
+      "es": "La cultura del flamenco en España es sumamente particular.",
+      "kr": "여기 물길(플라멩코) 문화는 진짜 독특해."
+    }
+  },
+  {
+    "word_id": 195,
+    "korean": "역사",
+    "target": "historia",
+    "spanish": "historia",
+    "pronunciation": "이스또리아",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "La historia de nuestro país es verdaderamente muy profunda.",
+      "es": "La historia de nuestro país es verdaderamente muy profunda.",
+      "kr": "우리나라 역사는 진짜 정말 깊어."
+    }
+  },
+  {
+    "word_id": 196,
+    "korean": "수학",
+    "target": "matemáticas",
+    "spanish": "matemáticas",
+    "pronunciation": "마뗴마띠까스",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "Saca la cuenta rápido para ver si el dinero cuadra o está mal.",
+      "es": "Saca la cuenta rápido para ver si el dinero cuadra o está mal.",
+      "kr": "돈 계산 맞았나 틀렸나 빨리 셈해봐."
+    }
+  },
+  {
+    "word_id": 197,
+    "korean": "언어",
+    "target": "idioma / lengua",
+    "spanish": "idioma / lengua",
+    "pronunciation": "이디오마 / 렝구아",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "El acento del español suena verdaderamente dulce.",
+      "es": "El acento del español suena verdaderamente dulce.",
+      "kr": "스페인어(남부 베트남어)는 말소리가 참 달달하네."
+    }
+  },
+  {
+    "word_id": 198,
+    "korean": "전쟁",
+    "target": "pelea / guerra",
+    "spanish": "pelea / guerra",
+    "pronunciation": "뻬레아 / 게라",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "Es terrible ver cómo se armó semejante conflicto.",
+      "es": "Es terrible ver cómo se armó semejante conflicto.",
+      "kr": "크게 싸움 난 거 보니까 진짜 끔찍하네."
+    }
+  },
+  {
+    "word_id": 199,
+    "korean": "평화",
+    "target": "paz",
+    "spanish": "paz",
+    "pronunciation": "빠스",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "Cuando el mundo está en paz, la vida sabe mejor.",
+      "es": "Cuando el mundo está en paz, la vida sabe mejor.",
+      "kr": "세상이 평화로우니까 진짜 인생 살맛 난다."
+    }
+  },
+  {
+    "word_id": 200,
+    "korean": "미래",
+    "target": "futuro",
+    "spanish": "futuro",
+    "pronunciation": "후뚜로",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "En el futuro se usarán muchísimo las computadoras inteligentes.",
+      "es": "En el futuro se usarán muchísimo las computadoras inteligentes.",
+      "kr": "앞으로는 스마트 컴퓨터를 엄청 많이 쓰겠지."
+    }
+  },
+  {
+    "word_id": 201,
+    "korean": "좋다",
+    "target": "bueno / rico",
+    "spanish": "bueno / rico",
+    "pronunciation": "부에노 / 리꼬",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "Un plato de esta sopa está riquísimo, ¿verdad?",
+      "es": "Un plato de esta sopa está riquísimo, ¿verdad?",
+      "kr": "이 국수 한 그릇 정말 맛있다, 그치?"
+    }
+  },
+  {
+    "word_id": 202,
+    "korean": "나쁘다",
+    "target": "malo / fatal",
+    "spanish": "malo / fatal",
+    "pronunciation": "마로 / 파탈",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "La sazón de este lugar es completamente fatal.",
+      "es": "La sazón de este lugar es completamente fatal.",
+      "kr": "이 집 음식 솜씨 진짜 완전 별로야."
+    }
+  },
+  {
+    "word_id": 203,
+    "korean": "크다",
+    "target": "grande",
+    "spanish": "grande",
+    "pronunciation": "그란데",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "El perro de tu casa es verdaderamente inmenso, da miedo.",
+      "es": "El perro de tu casa es verdaderamente inmenso, da miedo.",
+      "kr": "너네 집 개 진짜 엄청나게 크다 무섭게."
+    }
+  },
+  {
+    "word_id": 204,
+    "korean": "작다",
+    "target": "pequeño",
+    "spanish": "pequeño",
+    "pronunciation": "뻬께뇨",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "El gatito bebé es diminuto y precioso de verdad.",
+      "es": "El gatito bebé es diminuto y precioso de verdad.",
+      "kr": "아기 고양이 진짜 쪼끄만 게 정말 귀여워."
+    }
+  },
+  {
+    "word_id": 205,
+    "korean": "덥다",
+    "target": "hacer calor",
+    "spanish": "hacer calor",
+    "pronunciation": "아쎄르 깔로르",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "Por la tarde se suda un montón y hace un calor de muerte.",
+      "es": "Por la tarde se suda un montón y hace un calor de muerte.",
+      "kr": "낮에는 땀 뻘뻘 나고 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 206,
+    "korean": "춥다",
+    "target": "frío",
+    "spanish": "frío",
+    "pronunciation": "프리오",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "Tomar agua bien fría te refresca todo el cuerpo.",
+      "es": "Tomar agua bien fría te refresca todo el cuerpo.",
+      "kr": "물 차갑게 해서 마시니 속이 다 시원하다."
+    }
+  },
+  {
+    "word_id": 207,
+    "korean": "아름답다",
+    "target": "hermoso",
+    "spanish": "hermoso",
+    "pronunciation": "에르모소",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "Ella se ve realmente hermosa llevando el traje tradicional.",
+      "es": "Ella se ve realmente hermosa llevando el traje tradicional.",
+      "kr": "그 그녀 전통의상 입은 거 진짜 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 208,
+    "korean": "못생기다",
+    "target": "feo",
+    "spanish": "feo",
+    "pronunciation": "페오",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "La foto se tomó a destiempo y salí fatal de verdad.",
+      "es": "La foto se tomó a destiempo y salí fatal de verdad.",
+      "kr": "사진 타이밍 안 맞게 찍혀서 진짜 이상하게 나왔다."
+    }
+  },
+  {
+    "word_id": 209,
+    "korean": "빠르다",
+    "target": "rápido",
+    "spanish": "rápido",
+    "pronunciation": "라삐도",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "Buen amigo, vamos a movernos más rápido.",
+      "es": "Buen amigo, vamos a movernos más rápido.",
+      "kr": "좋은 친구야, 얼른얼른 좀 빨리 움직이자."
+    }
+  },
+  {
+    "word_id": 210,
+    "korean": "느리다",
+    "target": "lento",
+    "spanish": "lento",
+    "pronunciation": "렌또",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "Si haces el trabajo tan lento, se nos va a hacer tarde.",
+      "es": "Si haces el trabajo tan lento, se nos va a hacer tarde.",
+      "kr": "일 그렇게 거북이처럼 하다가 늦겠다."
+    }
+  },
+  {
+    "word_id": 211,
+    "korean": "비싸다",
+    "target": "caro",
+    "spanish": "caro",
+    "pronunciation": "까로",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "La fruta de este puesto es carísima, no compro.",
+      "es": "La fruta de este puesto es carísima, no compro.",
+      "kr": "이 집 과일 과하게 비싸네 안 사."
+    }
+  },
+  {
+    "word_id": 212,
+    "korean": "싸다",
+    "target": "barato",
+    "spanish": "barato",
+    "pronunciation": "바라또",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "La comida del mercado es barata y pasa bien.",
+      "es": "La comida del mercado es barata y pasa bien.",
+      "kr": "시장 밥이 값도 싸고 먹기도 좋아."
+    }
+  },
+  {
+    "word_id": 213,
+    "korean": "쉽다",
+    "target": "fácil",
+    "spanish": "fácil",
+    "pronunciation": "파실",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "Estudiar el español es pan comido de verdad.",
+      "es": "Estudiar el español es pan comido de verdad.",
+      "kr": "스페인어(남부 베트남어) 공부하는 거 진짜 완전 누워서 떡 먹기야."
+    }
+  },
+  {
+    "word_id": 214,
+    "korean": "어려움/어렵다",
+    "target": "difícil",
+    "spanish": "difícil",
+    "pronunciation": "디피실",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "Este problema matemático da dolor de cabeza, es complicadísimo.",
+      "es": "Este problema matemático da dolor de cabeza, es complicadísimo.",
+      "kr": "이 수학 문제 진짜 너무 머리 아파 엄청 어려워."
+    }
+  },
+  {
+    "word_id": 215,
+    "korean": "똑똑하다",
+    "target": "inteligente / listo",
+    "spanish": "inteligente / listo",
+    "pronunciation": "인뗼리헨뗴 / 리스또",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "Este niño es muy listo y verdaderamente inteligente.",
+      "es": "Este niño es muy listo y verdaderamente inteligente.",
+      "kr": "이 아이 눈치 빠르고 정말 똑똑하네."
+    }
+  },
+  {
+    "word_id": 216,
+    "korean": "바보 같은",
+    "target": "ingenuo / tonto",
+    "spanish": "ingenuo / tonto",
+    "pronunciation": "인헤누오 / 똔또",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "Ese señor es tan ingenuo que es facilísimo engañarlo, ¿sabes?",
+      "es": "Ese señor es tan ingenuo que es facilísimo engañarlo, ¿sabes?",
+      "kr": "그 아저씨 어수룩해서 속이기 딱 좋아, 알지?"
+    }
+  },
+  {
+    "word_id": 217,
+    "korean": "깨끗한",
+    "target": "limpio",
+    "spanish": "limpio",
+    "pronunciation": "림ぴ오",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "Dejar la casa bien limpia se siente fresco y agradable.",
+      "es": "Dejar la casa bien limpia se siente fresco y agradable.",
+      "kr": "집안 청소 싹 해두니까 시원하고 좋네."
+    }
+  },
+  {
+    "word_id": 218,
+    "korean": "더러운",
+    "target": "sucio",
+    "spanish": "sucio",
+    "pronunciation": "쑤시오",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "La calle por la lluvia está llena de lodo y hecha un desastre.",
+      "es": "La calle por la lluvia está llena de lodo y hecha un desastre.",
+      "kr": "비 와서 길바닥 진흙투성이 엉망이다."
+    }
+  },
+  {
+    "word_id": 219,
+    "korean": "새로운",
+    "target": "nuevo",
+    "spanish": "nuevo",
+    "pronunciation": "누에보",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "Cambié a un celular moderno y la velocidad es increíble.",
+      "es": "Cambié a un celular moderno y la velocidad es increíble.",
+      "kr": "나 신상 폰 바꿨는데 속도 장난 아니다."
+    }
+  },
+  {
+    "word_id": 220,
+    "korean": "오래된",
+    "target": "viejo",
+    "spanish": "viejo",
+    "pronunciation": "비에호",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "El sombrero español está viejísimo y todo roto.",
+      "es": "El sombrero español está viejísimo y todo roto.",
+      "kr": "모자(논라)가 다 낡아서 다 찢어졌네."
+    }
+  },
+  {
+    "word_id": 221,
+    "korean": "짧은",
+    "target": "corto",
+    "spanish": "corto",
+    "pronunciation": "꼬르또",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "El pantalón te queda cortísimo, da mucha risa.",
+      "es": "El pantalón te queda cortísimo, da mucha risa.",
+      "kr": "바지 기장이 너무 짧아서 정말 웃기네."
+    }
+  },
+  {
+    "word_id": 222,
+    "korean": "긴",
+    "target": "largo",
+    "spanish": "largo",
+    "pronunciation": "라르고",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "El cauce del río es tan largo que no se le ve el final.",
+      "es": "El cauce del río es tan largo que no se le ve el final.",
+      "kr": "강줄기가 길게 뻗어 끝이 안 보이네."
+    }
+  },
+  {
+    "word_id": 223,
+    "korean": "가까운",
+    "target": "cercano / al lado",
+    "spanish": "cercano / al lado",
+    "pronunciation": "쎄르까노",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "El hospital está al lado mismo de la terminal.",
+      "es": "El hospital está al lado mismo de la terminal.",
+      "kr": "병원이 터미널 바로 코앞이네."
+    }
+  },
+  {
+    "word_id": 224,
+    "korean": "먼",
+    "target": "lejos",
+    "spanish": "lejos",
+    "pronunciation": "레호스",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "El camino de regreso al pueblo es realmente lejísimos.",
+      "es": "El camino de regreso al pueblo es realmente lejísimos.",
+      "kr": "고향 내려가는 길 진짜 아득히 멀다 멀어."
+    }
+  },
+  {
+    "word_id": 225,
+    "korean": "높은",
+    "target": "alto",
+    "spanish": "alto",
+    "pronunciation": "알또",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "El hermano mayor es muy alto y de gran complexión.",
+      "es": "El hermano mayor es muy alto y de gran complexión.",
+      "kr": "큰오빠 키 진짜 엄청 크다, 등빨 장난 아님!"
+    }
+  },
+  {
+    "word_id": 226,
+    "korean": "낮은",
+    "target": "bajo",
+    "spanish": "bajo",
+    "pronunciation": "바호",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "La mesa es muy baja, me duelen las piernas.",
+      "es": "La mesa es muy baja, me duelen las piernas.",
+      "kr": "테이블이 너무 낮아서 다리 아프다."
+    }
+  },
+  {
+    "word_id": 227,
+    "korean": "많은",
+    "target": "mucho",
+    "spanish": "mucho",
+    "pronunciation": "무쵸",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "La fruta en este huerto abunda de verdad y está riquísima.",
+      "es": "La fruta en este huerto abunda de verdad y está riquísima.",
+      "kr": "여기 과수원 과일은 진짜 널려있어 꿀맛이야."
+    }
+  },
+  {
+    "word_id": 228,
+    "korean": "적은",
+    "target": "poco",
+    "spanish": "poco",
+    "pronunciation": "뽀꼬",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "Me diste poquísimo acompañamiento para la comida.",
+      "es": "Me diste poquísimo acompañamiento para la comida.",
+      "kr": "반찬 간에 기별도 안 가게 이것밖에 안 주냐."
+    }
+  },
+  {
+    "word_id": 229,
+    "korean": "옳은/맞는",
+    "target": "correcto",
+    "spanish": "correcto",
+    "pronunciation": "꼬렉또",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "Tus palabras son correctas, coinciden con lo que pensaba.",
+      "es": "Tus palabras son correctas, coinciden con lo que pensaba.",
+      "kr": "네 말이 내 생각과 딱 맞아 정답이야."
+    }
+  },
+  {
+    "word_id": 230,
+    "korean": "틀린/잘못된",
+    "target": "equivocado",
+    "spanish": "equivocado",
+    "pronunciation": "에끼보까도",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "Te equivocaste por completo en el enfoque, lo siento mucho.",
+      "es": "Te equivocaste por completo en el enfoque, lo siento mucho.",
+      "kr": "완전 잘못 짚고 망쳐놨네, 진짜 미안."
+    }
+  },
+  {
+    "word_id": 231,
+    "korean": "배고픈",
+    "target": "tener hambre",
+    "spanish": "tener hambre",
+    "pronunciation": "떼네르 암브레",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "Tengo hambre, tengo hambre, vayamos por unos fideos.",
+      "es": "Tengo hambre, tengo hambre, vayamos por unos fideos.",
+      "kr": "배고프다 배고파, 국수 먹으러 가자."
+    }
+  },
+  {
+    "word_id": 232,
+    "korean": "배부른",
+    "target": "estar lleno",
+    "spanish": "estar lleno",
+    "pronunciation": "에스따르 예노",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "Comer hasta estar lleno y dormir plácidamente es lo mejor.",
+      "es": "Comer hasta estar lleno y dormir plácidamente es lo mejor.",
+      "kr": "배 터지게 먹고 푹 자니까 세상 좋다."
+    }
+  },
+  {
+    "word_id": 233,
+    "korean": "목마른",
+    "target": "tener sed",
+    "spanish": "tener sed",
+    "pronunciation": "떼네르 세드",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "Tengo mucha sed, tomemos rápido zumo.",
+      "es": "Tengo mucha sed, tomemos rápido zumo.",
+      "kr": "목 타들어 간다, 코코넛 물(주스) 빨리 마시자."
+    }
+  },
+  {
+    "word_id": 234,
+    "korean": "시끄러운",
+    "target": "ruidoso",
+    "spanish": "ruidoso",
+    "pronunciation": "루이도소",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "Ellos están armando un desorden muy ruidoso, un gran alboroto.",
+      "es": "Ellos están armando un desorden muy ruidoso, un gran alboroto.",
+      "kr": "걔네들 소란 피우며 어수선하게 시끄럽네 웅성웅성."
+    }
+  },
+  {
+    "word_id": 235,
+    "korean": "조용한",
+    "target": "silencioso",
+    "spanish": "silencioso",
+    "pronunciation": "시렌시오소",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "La brisa nocturna del campo es serena y muy silenciosa.",
+      "es": "La brisa nocturna del campo es serena y muy silenciosa.",
+      "kr": "시골 밤바람 고요하니 아주 조용하네."
+    }
+  },
+  {
+    "word_id": 236,
+    "korean": "재미있는",
+    "target": "divertido",
+    "spanish": "divertido",
+    "pronunciation": "디베르띠도",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "El recorrido por la ciudad es divertidísimo, ve.",
+      "es": "El recorrido por la ciudad es divertidísimo, ve.",
+      "kr": "수상시장 구경(시티 투어) 엄청 꿀잼이야, 가봐."
+    }
+  },
+  {
+    "word_id": 237,
+    "korean": "지루한",
+    "target": "aburrido",
+    "spanish": "aburrido",
+    "pronunciation": "아부리도",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "La trama de la película es aburrida, perdimos el tiempo.",
+      "es": "La trama de la película es aburrida, perdimos el tiempo.",
+      "kr": "영화 스토리 지루해서 아까운 시간 버렸네."
+    }
+  },
+  {
+    "word_id": 238,
+    "korean": "강한",
+    "target": "fuerte",
+    "spanish": "fuerte",
+    "pronunciation": "푸에르뗴",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "El hermano mayor tiene un físico tremendo y es fuertísimo.",
+      "es": "El hermano mayor tiene un físico tremendo y es fuertísimo.",
+      "kr": "큰오빠 피지컬 장난 아니고 힘 정말 세."
+    }
+  },
+  {
+    "word_id": 239,
+    "korean": "약한",
+    "target": "débil",
+    "spanish": "débil",
+    "pronunciation": "데빌",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "Está postrado por la enfermedad, así que se encuentra muy débil.",
+      "es": "Está postrado por la enfermedad, así que se encuentra muy débil.",
+      "kr": "골골대고 앓아누워서 몸가누기도 힘드네 골골."
+    }
+  },
+  {
+    "word_id": 240,
+    "korean": "부유한",
+    "target": "rico / adinerado",
+    "spanish": "rico / adinerado",
+    "pronunciation": "리꼬 / 아디네라도",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "La casa de ese señor es de ricos, enorme y lujosa.",
+      "es": "La casa de ese señor es de ricos, enorme y lujosa.",
+      "kr": "저 양반 집 부자라 대궐 같이 크고 고급스러워."
+    }
+  },
+  {
+    "word_id": 241,
+    "korean": "가난한",
+    "target": "pobre",
+    "spanish": "pobre",
+    "pronunciation": "뽀브레",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Es sumamente pobre, tiene la cartera vacía.",
+      "es": "Es sumamente pobre, tiene la cartera vacía.",
+      "kr": "찢어지게 가난해서 진짜 지갑 얄팍하다 파산이야."
+    }
+  },
+  {
+    "word_id": 242,
+    "korean": "친절한",
+    "target": "amable / bondadoso",
+    "spanish": "amable / bondadoso",
+    "pronunciation": "아마블레 / 본다도소",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "La gente de este pueblo es realmente bondadosa y atenta.",
+      "es": "La gente de este pueblo es realmente bondadosa y atenta.",
+      "kr": "여기 시골 동네 분들 진짜 인정 넘치고 싹싹해."
+    }
+  },
+  {
+    "word_id": 243,
+    "korean": "무례한",
+    "target": "grosero / maleducado",
+    "spanish": "grosero / maleducado",
+    "pronunciation": "그로쎄로 / 말레두까도",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Hablas de una forma muy maleducada y desagradable, amigo.",
+      "es": "Hablas de una forma muy maleducada y desagradable, amigo.",
+      "kr": "말 진짜 싸가지 없게 밉상으로 골라 하네 친구야."
+    }
+  },
+  {
+    "word_id": 244,
+    "korean": "행복한",
+    "target": "feliz / a gusto",
+    "spanish": "feliz / a gusto",
+    "pronunciation": "펠리스 / 아 구스또",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Comer sabroso y dormir bien se siente muy a gusto.",
+      "es": "Comer sabroso y dormir bien se siente muy a gusto.",
+      "kr": "잘 먹고 잘 자니 진짜 살맛 난다 많이."
+    }
+  },
+  {
+    "word_id": 245,
+    "korean": "슬픈",
+    "target": "triste",
+    "spanish": "triste",
+    "pronunciation": "뜨리스뗴",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Se queda sentado solo, con un semblante muy triste.",
+      "es": "Se queda sentado solo, con un semblante muy triste.",
+      "kr": "혼자 멍하니 쓸쓸하게 가만히 앉아 있네."
+    }
+  },
+  {
+    "word_id": 246,
+    "korean": "건강한",
+    "target": "sano / saludable",
+    "spanish": "sano / saludable",
+    "pronunciation": "사노 / 사루다블레",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Abuelos, tengan una larga vida con mucha salud, ¿sí?",
+      "es": "Abuelos, tengan una larga vida con mucha salud, ¿sí?",
+      "kr": "조부모님 무병장수하시고 건강하세요 알았죠?"
+    }
+  },
+  {
+    "word_id": 247,
+    "korean": "위험한",
+    "target": "peligroso",
+    "spanish": "peligroso",
+    "pronunciation": "뻴리그로소",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Maneja pisando el acelerador a fondo, da un miedo aterrador.",
+      "es": "Maneja pisando el acelerador a fondo, da un miedo aterrador.",
+      "kr": "속도 엄청 밟아대는데 진짜 오싹하다 소름 끼치게."
+    }
+  },
+  {
+    "word_id": 248,
+    "korean": "안전한",
+    "target": "seguro",
+    "spanish": "seguro",
+    "pronunciation": "쎄구로",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "El asunto tan molesto se resolvió de forma segura y sin problemas.",
+      "es": "El asunto tan molesto se resolvió de forma segura y sin problemas.",
+      "kr": "골치 아픈 일 잡음 없이 무사히 싹 풀렸어."
+    }
+  },
+  {
+    "word_id": 249,
+    "korean": "부끄러운",
+    "target": "tímido",
+    "spanish": "tímido",
+    "pronunciation": "띠미도",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "En cuanto la vi, me puse tímido de una forma tonta.",
+      "es": "En cuanto la vi, me puse tímido de una forma tonta.",
+      "kr": "그 그녀 마주치자마자 나 바보같이 낯가리고 수줍어했네."
+    }
+  },
+  {
+    "word_id": 250,
+    "korean": "기쁜",
+    "target": "alegre / entusiasmado",
+    "spanish": "alegre / entusiasmado",
+    "pronunciation": "알레그레 / 엔뚜시아스마도",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "Estoy súper entusiasmado con la noticia de la lotería.",
+      "es": "Estoy súper entusiasmado con la noticia de la lotería.",
+      "kr": "복권 당첨 소식에 정말 흥분돼 최고야."
+    }
+  },
+  {
+    "word_id": 251,
+    "korean": "안녕하세요",
+    "target": "hola / buenos días",
+    "spanish": "hola / buenos días",
+    "pronunciation": "올라 / 부에노스 디아스",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Hola hermano, qué bueno que llegó, ¿está bien?",
+      "es": "Hola hermano, qué bueno que llegó, ¿está bien?",
+      "kr": "큰오빠 새로 오셨네요 반가워요 알았죠?"
+    }
+  },
+  {
+    "word_id": 252,
+    "korean": "안녕히 계세요",
+    "target": "adiós / me retiro",
+    "spanish": "adiós / me retiro",
+    "pronunciation": "아디옷 / 메 레띠로",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Ya es tarde, me retiro, nos vemos mañana.",
+      "es": "Ya es tarde, me retiro, nos vemos mañana.",
+      "kr": "시간 늦었으니 나 먼저 갈게 안녕, 내일 봐."
+    }
+  },
+  {
+    "word_id": 253,
+    "korean": "네/예",
+    "target": "sí",
+    "spanish": "sí",
+    "pronunciation": "시",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Sí, estoy escuchando su explicación, profesor.",
+      "es": "Sí, estoy escuchando su explicación, profesor.",
+      "kr": "네, 선생님 말씀 듣고 있어요 여기요."
+    }
+  },
+  {
+    "word_id": 254,
+    "korean": "아니요",
+    "target": "no",
+    "spanish": "no",
+    "pronunciation": "노",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "No es así en absoluto, lo digo muy en serio, ¿sí?",
+      "es": "No es así en absoluto, lo digo muy en serio, ¿sí?",
+      "kr": "진짜 절대 아니라니까, 나 진짜 진지해 알았지?"
+    }
+  },
+  {
+    "word_id": 255,
+    "korean": "감사합니다",
+    "target": "gracias",
+    "spanish": "gracias",
+    "pronunciation": "그라시아스",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Gracias, el regalo está precioso de verdad, ¿viste?",
+      "es": "Gracias, el regalo está precioso de verdad, ¿viste?",
+      "kr": "고마워, 선물 진짜 정말 예쁘다 알았지?"
+    }
+  },
+  {
+    "word_id": 256,
+    "korean": "죄송합니다",
+    "target": "lo siento / perdón",
+    "spanish": "lo siento / perdón",
+    "pronunciation": "로 시엔또 / 뻬르돈",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Tomé un camino equivocado y lo arruiné, lo siento mucho.",
+      "es": "Tomé un camino equivocado y lo arruiné, lo siento mucho.",
+      "kr": "길 잘못 들어서 엉망 쳐놨네, 진짜 미안 알았지?"
+    }
+  },
+  {
+    "word_id": 257,
+    "korean": "괜찮아요",
+    "target": "de nada / no pasa nada",
+    "spanish": "de nada / no pasa nada",
+    "pronunciation": "데 나다 / 노 빠사 나다",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Es una cosa mínima, no pasa nada, descuida.",
+      "es": "Es una cosa mínima, no pasa nada, descuida.",
+      "kr": "사소한 일인데 신경 꺼 괜찮아."
+    }
+  },
+  {
+    "word_id": 258,
+    "korean": "무엇",
+    "target": "qué",
+    "spanish": "qué",
+    "pronunciation": "케",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "¿Qué está sucediendo, por qué tanto alboroto?",
+      "es": "¿Qué está sucediendo, por qué tanto alboroto?",
+      "kr": "대체 무슨 일이야 시끄러워 죽겠네?"
+    }
+  },
+  {
+    "word_id": 259,
+    "korean": "어디",
+    "target": "dónde",
+    "spanish": "dónde",
+    "pronunciation": "돈데",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "Tío, ¿dónde queda exactamente el hospital?",
+      "es": "Tío, ¿dónde queda exactamente el hospital?",
+      "kr": "삼촌 병원이 정확히 어디에 있어요?"
+    }
+  },
+  {
+    "word_id": 260,
+    "korean": "언제",
+    "target": "cuándo",
+    "spanish": "cuándo",
+    "pronunciation": "꾸안도",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "¿Cuándo llegaste? No me di cuenta en absoluto.",
+      "es": "¿Cuándo llegaste? No me di cuenta en absoluto.",
+      "kr": "너 언제 도착했냐? 나 전혀 몰랐네?"
+    }
+  },
+  {
+    "word_id": 261,
+    "korean": "왜",
+    "target": "por qué",
+    "spanish": "por qué",
+    "pronunciation": "뽀르 케",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "¿Por qué estás así, te duele el estómago, amigo?",
+      "es": "¿Por qué estás así, te duele el estómago, amigo?",
+      "kr": "왜 그래 무슨 일이야 친구야, 배탈 났어?"
+    }
+  },
+  {
+    "word_id": 262,
+    "korean": "어떻게",
+    "target": "cómo",
+    "spanish": "cómo",
+    "pronunciation": "꼬모",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "¿Cómo concluyó la gestión, hermano?",
+      "es": "¿Cómo concluyó la gestión, hermano?",
+      "kr": "일이 어떻게 마무리 되었나요 형?"
+    }
+  },
+  {
+    "word_id": 263,
+    "korean": "얼마",
+    "target": "cuánto",
+    "spanish": "cuánto",
+    "pronunciation": "꾸안또",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Señora, ¿cuánto cuesta este café con leche helado?",
+      "es": "Señora, ¿cuánto cuesta este café con leche helado?",
+      "kr": "이모, 아이스 밀크커피 이거 얼마예요?"
+    }
+  },
+  {
+    "word_id": 264,
+    "korean": "1",
+    "target": "uno / un",
+    "spanish": "uno / un",
+    "pronunciation": "우노 / 운",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Por favor dame solo un vaso de agua de zumo helado, ¿sí?",
+      "es": "Por favor dame solo un vaso de agua de zumo helado, ¿sí?",
+      "kr": "주스(코코넛 물) 아이스로 딱 한 잔만 주세요 알았죠?"
+    }
+  },
+  {
+    "word_id": 265,
+    "korean": "2",
+    "target": "dos",
+    "spanish": "dos",
+    "pronunciation": "도스",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Compremos dos sombreros nuevecitos, ¿sí?",
+      "es": "Compremos dos sombreros nuevecitos, ¿sí?",
+      "kr": "완전 새 모자(논라) 두 개 사자 알았지?"
+    }
+  },
+  {
+    "word_id": 266,
+    "korean": "3",
+    "target": "tres",
+    "spanish": "tres",
+    "pronunciation": "트레스",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Me comí tres tazones enteros de fideos, quedé re lleno.",
+      "es": "Me comí tres tazones enteros de fideos, quedé re lleno.",
+      "kr": "국수 연거푸 세 그릇 뚝딱 비우니 배 터지겠다."
+    }
+  },
+  {
+    "word_id": 267,
+    "korean": "4",
+    "target": "cuatro",
+    "spanish": "cuatro",
+    "pronunciation": "꾸아뜨로",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "La gata acaba de dar a luz a cuatro crías pequeñitas.",
+      "es": "La gata acaba de dar a luz a cuatro crías pequeñitas.",
+      "kr": "고양이가 조그만 새끼 네 마리 방금 낳았어."
+    }
+  },
+  {
+    "word_id": 268,
+    "korean": "5",
+    "target": "cinco",
+    "spanish": "cinco",
+    "pronunciation": "씽꼬",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Compremos cinco frutas del campo que están riquísimas.",
+      "es": "Compremos cinco frutas del campo que están riquísimas.",
+      "kr": "맛있는 시골 과일 다섯 개만 사자."
+    }
+  },
+  {
+    "word_id": 269,
+    "korean": "6",
+    "target": "seis",
+    "spanish": "seis",
+    "pronunciation": "쎄이스",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Despertarse a las seis de la mañana se siente muy fresco.",
+      "es": "Despertarse a las seis de la mañana se siente muy fresco.",
+      "kr": "새벽 아침 여섯 시 눈 뜨니 공기 선선하고 좋다."
+    }
+  },
+  {
+    "word_id": 270,
+    "korean": "7",
+    "target": "siete",
+    "spanish": "siete",
+    "pronunciation": "씨에뗴",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "Llevo estudiando español los siete días de la semana.",
+      "es": "Llevo estudiando español los siete días de la semana.",
+      "kr": "일주일 내내 일곱 날을 스페인어(베트남어) 열공 중이야."
+    }
+  },
+  {
+    "word_id": 271,
+    "korean": "8",
+    "target": "ocho",
+    "spanish": "ocho",
+    "pronunciation": "오쵸",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "¿Cómo pretendes que me coma ocho tazones de fideos yo solo?",
+      "es": "¿Cómo pretendes que me coma ocho tazones de fideos yo solo?",
+      "kr": "국수 여덟 그릇을 혼자 무슨 수로 다 먹냐?"
+    }
+  },
+  {
+    "word_id": 272,
+    "korean": "9",
+    "target": "nueve",
+    "spanish": "nueve",
+    "pronunciation": "누에베",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "Ganar un gran premio en la lotería te cambia la vida de verdad.",
+      "es": "Ganar un gran premio en la lotería te cambia la vida de verdad.",
+      "kr": "복권 큰 금액 당첨되니 인생 진짜 살맛 난다."
+    }
+  },
+  {
+    "word_id": 273,
+    "korean": "10",
+    "target": "diez",
+    "spanish": "diez",
+    "pronunciation": "디에스",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "Obtener un diez en ese problema tan sencillo da mucha alegría.",
+      "es": "Obtener un diez en ese problema tan sencillo da mucha alegría.",
+      "kr": "쉬운 문제 백 점(10점 만점) 맞으니 정말 신난다."
+    }
+  },
+  {
+    "word_id": 274,
+    "korean": "100",
+    "target": "cien",
+    "spanish": "cien",
+    "pronunciation": "씨엔",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "Cien euros por un café es exageradamente caro.",
+      "es": "Cien euros por un café es exageradamente caro.",
+      "kr": "커피 한 잔에 100유로(십만 동)는 진짜 너무 비싸."
+    }
+  },
+  {
+    "word_id": 275,
+    "korean": "1000",
+    "target": "mil",
+    "spanish": "mil",
+    "pronunciation": "밀",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "Dame un euro suelto para comprar dulces.",
+      "es": "Dame un euro suelto para comprar dulces.",
+      "kr": "1유로(천 동)만 줘봐라 군것질하게."
+    }
+  },
+  {
+    "word_id": 276,
+    "korean": "10000",
+    "target": "diez mil",
+    "spanish": "diez mil",
+    "pronunciation": "디에스 밀",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "El zumo a diez euros es económico y delicioso.",
+      "es": "El zumo a diez euros es económico y delicioso.",
+      "kr": "10유로(만 동)짜리 주스 값도 싸고 정말 맛나."
+    }
+  },
+  {
+    "word_id": 277,
+    "korean": "그리고",
+    "target": "además",
+    "spanish": "además",
+    "pronunciation": "아데마스",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "Voy a comprar fideos, y además un vaso de zumo.",
+      "es": "Voy a comprar fideos, y además un vaso de zumo.",
+      "kr": "나 국수 사고 게다가 주스(코코넛 물)도 같이 살래."
+    }
+  },
+  {
+    "word_id": 278,
+    "korean": "그러나",
+    "target": "pero",
+    "spanish": "pero",
+    "pronunciation": "뻬로",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "La comida está sabrosa, pero la venden demasiado cara, no compro.",
+      "es": "La comida está sabrosa, pero la venden demasiado cara, no compro.",
+      "kr": "음식 맛은 괜찮은데 가격 엄청나게 비싸네 안 사."
+    }
+  },
+  {
+    "word_id": 279,
+    "korean": "또는",
+    "target": "o",
+    "spanish": "o",
+    "pronunciation": "오",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "¿Tomas café o bien prefieres zumo?",
+      "es": "¿Tomas café o bien prefieres zumo?",
+      "kr": "커피 마실래 아니면 주스 마실래?"
+    }
+  },
+  {
+    "word_id": 280,
+    "korean": "~에/~에서",
+    "target": "en",
+    "spanish": "en",
+    "pronunciation": "엔",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "Estoy en el hospital de Madrid ahora, ¿no lo sabías?",
+      "es": "Estoy en el hospital de Madrid ahora, ¿no lo sabías?",
+      "kr": "나 지금 마드리드(껀터) 병원에 있잖아."
+    }
+  },
+  {
+    "word_id": 281,
+    "korean": "~와/과",
+    "target": "con",
+    "spanish": "con",
+    "pronunciation": "꼰",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "¿Quieres ir a la zona del río conmigo, amigo?",
+      "es": "¿Quieres ir a la zona del río conmigo, amigo?",
+      "kr": "나랑 같이 강가 놀러 갈래 친구야?"
+    }
+  },
+  {
+    "word_id": 282,
+    "korean": "~부터",
+    "target": "desde",
+    "spanish": "desde",
+    "pronunciation": "데스데",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Caminar desde la casa hasta la plaza nos deja al lado.",
+      "es": "Caminar desde la casa hasta la plaza nos deja al lado.",
+      "kr": "집에서 광장(수상시장)까지 걸어가면 바로 코앞이야."
+    }
+  },
+  {
+    "word_id": 283,
+    "korean": "~까지",
+    "target": "hasta",
+    "spanish": "hasta",
+    "pronunciation": "아스따",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Por favor vaya rápido hasta la terminal.",
+      "es": "Por favor vaya rápido hasta la terminal.",
+      "kr": "터미널까지 좀 빨리빨리 가주세요."
+    }
+  },
+  {
+    "word_id": 284,
+    "korean": "~전에",
+    "target": "antes / en el pasado",
+    "spanish": "antes / en el pasado",
+    "pronunciation": "안뗴스",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "En el pasado, nuestra casa quedaba justo al lado del río.",
+      "es": "En el pasado, nuestra casa quedaba justo al lado del río.",
+      "kr": "예전에 우리 집 강 바로 옆집이었어 코앞에."
+    }
+  },
+  {
+    "word_id": 285,
+    "korean": "~후에",
+    "target": "después",
+    "spanish": "después",
+    "pronunciation": "데스뿌에스",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Un momento después, la lluvia cayó a cántaros.",
+      "es": "Un momento después, la lluvia cayó a cántaros.",
+      "kr": "잠시 잠깐 뒤에 비 진짜 엄청나게 퍼붓네."
+    }
+  },
+  {
+    "word_id": 286,
+    "korean": "지금",
+    "target": "ahora",
+    "spanish": "ahora",
+    "pronunciation": "아오라",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Ahora es el momento ideal para ir a la plaza, ¿sí?",
+      "es": "Ahora es el momento ideal para ir a la plaza, ¿sí?",
+      "kr": "지금 광장(수상시장) 놀러 가기 딱 좋은 타이밍이야, 알았지?"
+    }
+  },
+  {
+    "word_id": 287,
+    "korean": "나중에",
+    "target": "más adelante / luego",
+    "spanish": "más adelante / luego",
+    "pronunciation": "마스 아델란뗴",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Si tengo mucho dinero más adelante, compraré un auto inmenso.",
+      "es": "Si tengo mucho dinero más adelante, compraré un auto inmenso.",
+      "kr": "나중에 돈 많이 벌면 으리으리한 차 뽑는다."
+    }
+  },
+  {
+    "word_id": 288,
+    "korean": "항상",
+    "target": "siempre / a diario",
+    "spanish": "siempre / a diario",
+    "pronunciation": "시엠쁘레",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Mientes a diario, por eso nadie te va a creer.",
+      "es": "Mientes a diario, por eso nadie te va a creer.",
+      "kr": "맨날 거짓말만 하니까 아무도 안 믿어."
+    }
+  },
+  {
+    "word_id": 289,
+    "korean": "자주",
+    "target": "a menudo / con frecuencia",
+    "spanish": "a menudo / con frecuencia",
+    "pronunciation": "아 메누도",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Voy con frecuencia al hospital a cuidar de mis abuelos.",
+      "es": "Voy con frecuencia al hospital a cuidar de mis abuelos.",
+      "kr": "나 주기적으로 병원 가서 조부모님 간호해드려."
+    }
+  },
+  {
+    "word_id": 290,
+    "korean": "때때로",
+    "target": "a veces / de vez en cuando",
+    "spanish": "a veces / de vez en cuando",
+    "pronunciation": "아 베쎄스",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "Comer fideos de vez en cuando sabe realmente delicioso.",
+      "es": "Comer fideos de vez en cuando sabe realmente delicioso.",
+      "kr": "어쩌다 한 번 가끔 국수 말아 먹으면 정말 맛있어."
+    }
+  },
+  {
+    "word_id": 291,
+    "korean": "전혀",
+    "target": "nunca / jamás",
+    "spanish": "nunca / jamás",
+    "pronunciation": "눈까 / 하마스",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Jamás te diría una mentira en tu cara, mejor amigo.",
+      "es": "Jamás te diría una mentira en tu cara, mejor amigo.",
+      "kr": "나 네 면전에 대고 거짓말 절대 안 해 베프야."
+    }
+  },
+  {
+    "word_id": 292,
+    "korean": "매우",
+    "target": "muy / realmente",
+    "spanish": "muy / realmente",
+    "pronunciation": "무이",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Este asunto es realmente muy fácil, así que no te agobies.",
+      "es": "Este asunto es realmente muy fácil, así que no te agobies.",
+      "kr": "이 일 진짜 완전 쉬우니까 걱정 마."
+    }
+  },
+  {
+    "word_id": 293,
+    "korean": "조금",
+    "target": "un poco",
+    "spanish": "un poco",
+    "pronunciation": "운 뽀꼬",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Ando algo corto de fondos, préstame un poco de dinero suelto.",
+      "es": "Ando algo corto de fondos, préstame un poco de dinero suelto.",
+      "kr": "나 돈이 좀 부족하니 조금만 빌려줘봐라."
+    }
+  },
+  {
+    "word_id": 294,
+    "korean": "너무",
+    "target": "demasiado",
+    "spanish": "demasiado",
+    "pronunciation": "데마시아도",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Hoy está lloviendo muchísimo de verdad.",
+      "es": "Hoy está lloviendo muchísimo de verdad.",
+      "kr": "오늘 비 진짜 엄청나게 많이 오네."
+    }
+  },
+  {
+    "word_id": 295,
+    "korean": "~처럼",
+    "target": "como / igual que",
+    "spanish": "como / igual que",
+    "pronunciation": "꼬모",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Tú actúas exactamente como lo que tenía en mente.",
+      "es": "Tú actúas exactamente como lo que tenía en mente.",
+      "kr": "너 진짜 내 생각과 똑같이 행동하네."
+    }
+  },
+  {
+    "word_id": 296,
+    "korean": "~보다 더",
+    "target": "más ... que",
+    "spanish": "más ... que",
+    "pronunciation": "마스 ... 께",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "El café con leche helado de este sitio está más rico, ¿sí?",
+      "es": "El café con leche helado de este sitio está más rico, ¿sí?",
+      "kr": "이 집 아이스 밀크커피가 훨씬 더 맛있어 알았지?"
+    }
+  },
+  {
+    "word_id": 297,
+    "korean": "~이다 (be 동사 역할)",
+    "target": "ser",
+    "spanish": "ser",
+    "pronunciation": "쎄르",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Yo soy tu buen amigo, después de todo.",
+      "es": "Yo soy tu buen amigo, después de todo.",
+      "kr": "내가 바로 네 좋은 친구잖아."
+    }
+  },
+  {
+    "word_id": 298,
+    "korean": "~가 아니다",
+    "target": "no ser",
+    "spanish": "no ser",
+    "pronunciation": "노 쎄르",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Yo no soy una persona tonta a la que engañan fácil.",
+      "es": "Yo no soy una persona tonta a la que engañan fácil.",
+      "kr": "나 쉽게 속는 바보 같은 사람 아니야."
+    }
+  },
+  {
+    "word_id": 299,
+    "korean": "~에게",
+    "target": "para",
+    "spanish": "para",
+    "pronunciation": "빠라",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Preparemos esto con esmero para que mis padres se alegren, ¿sí?",
+      "es": "Preparemos esto con esmero para que mis padres se alegren, ¿sí?",
+      "kr": "부모님 기분 좋으시게 이거 정성껏 준비하자, 오케이?"
+    }
+  },
+  {
+    "word_id": 300,
+    "korean": "~ 때문에",
+    "target": "por / a causa de",
+    "spanish": "por / a causa de",
+    "pronunciation": "뽀르",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "Llegué tarde a la terminal por la lluvia tan intensa.",
+      "es": "Llegué tarde a la terminal por la lluvia tan intensa.",
+      "kr": "비가 너무 많이 오는 바람에 터미널에 늦었잖아 짜증 나게."
+    }
+  }
+]

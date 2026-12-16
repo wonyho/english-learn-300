@@ -1,0 +1,1562 @@
+[
+  {
+    "episodeId": "E01",
+    "titleKo": "공항 도착",
+    "locationKo": "중국 국제공항 도착층",
+    "learningObjectiveKo": "출구와 수하물 찾기",
+    "label": "E01 · 공항 도착",
+    "duration": 117.458,
+    "allVideoStart": 0.0,
+    "allVideoEnd": 117.458,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.891,
+        "duration": 6.891,
+        "allVideoStart": 0.0,
+        "allVideoEnd": 6.891
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.891,
+        "end": 20.634,
+        "duration": 13.743,
+        "allVideoStart": 6.891,
+        "allVideoEnd": 20.634
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 20.634,
+        "end": 91.751,
+        "duration": 71.117,
+        "allVideoStart": 20.634,
+        "allVideoEnd": 91.751
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 91.751,
+        "end": 103.878,
+        "duration": 12.127,
+        "allVideoStart": 91.751,
+        "allVideoEnd": 103.878
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 103.878,
+        "end": 117.458,
+        "duration": 13.58,
+        "allVideoStart": 103.878,
+        "allVideoEnd": 117.458
+      }
+    }
+  },
+  {
+    "episodeId": "E02",
+    "titleKo": "공항에서 유심/인터넷",
+    "locationKo": "중국 공항 통신/SIM 카운터",
+    "learningObjectiveKo": "SIM과 인터넷 구매",
+    "label": "E02 · 공항에서 유심/인터넷",
+    "duration": 112.624,
+    "allVideoStart": 117.458,
+    "allVideoEnd": 230.082,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.902,
+        "duration": 7.902,
+        "allVideoStart": 117.458,
+        "allVideoEnd": 125.36
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.902,
+        "end": 20.809,
+        "duration": 12.907,
+        "allVideoStart": 125.36,
+        "allVideoEnd": 138.267
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 20.809,
+        "end": 88.586,
+        "duration": 67.777,
+        "allVideoStart": 138.267,
+        "allVideoEnd": 206.044
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 88.586,
+        "end": 99.879,
+        "duration": 11.293,
+        "allVideoStart": 206.044,
+        "allVideoEnd": 217.337
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 99.879,
+        "end": 112.624,
+        "duration": 12.745,
+        "allVideoStart": 217.337,
+        "allVideoEnd": 230.082
+      }
+    }
+  },
+  {
+    "episodeId": "E03",
+    "titleKo": "택시 타기",
+    "locationKo": "중국 공항 택시 승강장",
+    "learningObjectiveKo": "호텔 목적지를 말하고 이동",
+    "label": "E03 · 택시 타기",
+    "duration": 105.874,
+    "allVideoStart": 230.082,
+    "allVideoEnd": 335.956,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.202,
+        "duration": 7.202,
+        "allVideoStart": 230.082,
+        "allVideoEnd": 237.284
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.202,
+        "end": 19.191,
+        "duration": 11.989,
+        "allVideoStart": 237.284,
+        "allVideoEnd": 249.273
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.191,
+        "end": 83.674,
+        "duration": 64.483,
+        "allVideoStart": 249.273,
+        "allVideoEnd": 313.756
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 83.674,
+        "end": 94.048,
+        "duration": 10.374,
+        "allVideoStart": 313.756,
+        "allVideoEnd": 324.13
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 94.048,
+        "end": 105.874,
+        "duration": 11.826,
+        "allVideoStart": 324.13,
+        "allVideoEnd": 335.956
+      }
+    }
+  },
+  {
+    "episodeId": "E04",
+    "titleKo": "택시 기사와 대화",
+    "locationKo": "중국 택시 내부",
+    "learningObjectiveKo": "소요 시간과 하차 위치 확인",
+    "label": "E04 · 택시 기사와 대화",
+    "duration": 103.791,
+    "allVideoStart": 335.956,
+    "allVideoEnd": 439.747,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.522,
+        "duration": 7.522,
+        "allVideoStart": 335.956,
+        "allVideoEnd": 343.478
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.522,
+        "end": 19.014,
+        "duration": 11.492,
+        "allVideoStart": 343.478,
+        "allVideoEnd": 354.97
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.014,
+        "end": 82.585,
+        "duration": 63.571,
+        "allVideoStart": 354.97,
+        "allVideoEnd": 418.541
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 82.585,
+        "end": 92.462,
+        "duration": 9.877,
+        "allVideoStart": 418.541,
+        "allVideoEnd": 428.418
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 92.462,
+        "end": 103.791,
+        "duration": 11.329,
+        "allVideoStart": 428.418,
+        "allVideoEnd": 439.747
+      }
+    }
+  },
+  {
+    "episodeId": "E05",
+    "titleKo": "호텔 체크인",
+    "locationKo": "중국 호텔 프런트",
+    "learningObjectiveKo": "예약과 여권 확인",
+    "label": "E05 · 호텔 체크인",
+    "duration": 110.666,
+    "allVideoStart": 439.747,
+    "allVideoEnd": 550.413,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.368,
+        "duration": 6.368,
+        "allVideoStart": 439.747,
+        "allVideoEnd": 446.116
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.368,
+        "end": 19.111,
+        "duration": 12.743,
+        "allVideoStart": 446.116,
+        "allVideoEnd": 458.859
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.111,
+        "end": 86.959,
+        "duration": 67.848,
+        "allVideoStart": 458.859,
+        "allVideoEnd": 526.706
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 86.959,
+        "end": 98.086,
+        "duration": 11.127,
+        "allVideoStart": 526.706,
+        "allVideoEnd": 537.834
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 98.086,
+        "end": 110.666,
+        "duration": 12.58,
+        "allVideoStart": 537.834,
+        "allVideoEnd": 550.413
+      }
+    }
+  },
+  {
+    "episodeId": "E06",
+    "titleKo": "호텔 방 문의",
+    "locationKo": "중국 호텔 프런트",
+    "learningObjectiveKo": "Wi-Fi와 조식 시간 문의",
+    "label": "E06 · 호텔 방 문의",
+    "duration": 102.27,
+    "allVideoStart": 550.413,
+    "allVideoEnd": 652.684,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.81,
+        "duration": 6.81,
+        "allVideoStart": 550.413,
+        "allVideoEnd": 557.224
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.81,
+        "end": 18.259,
+        "duration": 11.449,
+        "allVideoStart": 557.224,
+        "allVideoEnd": 568.673
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.259,
+        "end": 81.151,
+        "duration": 62.892,
+        "allVideoStart": 568.673,
+        "allVideoEnd": 631.564
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 81.151,
+        "end": 90.984,
+        "duration": 9.833,
+        "allVideoStart": 631.564,
+        "allVideoEnd": 641.398
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 90.984,
+        "end": 102.27,
+        "duration": 11.286,
+        "allVideoStart": 641.398,
+        "allVideoEnd": 652.684
+      }
+    }
+  },
+  {
+    "episodeId": "E07",
+    "titleKo": "아침식사 주문",
+    "locationKo": "중국 카페/아침식당",
+    "learningObjectiveKo": "간단한 아침과 커피 주문",
+    "label": "E07 · 아침식사 주문",
+    "duration": 109.333,
+    "allVideoStart": 652.684,
+    "allVideoEnd": 762.016,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.391,
+        "duration": 7.391,
+        "allVideoStart": 652.684,
+        "allVideoEnd": 660.074
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.391,
+        "end": 19.84,
+        "duration": 12.449,
+        "allVideoStart": 660.074,
+        "allVideoEnd": 672.524
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.84,
+        "end": 86.212,
+        "duration": 66.372,
+        "allVideoStart": 672.524,
+        "allVideoEnd": 738.896
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 86.212,
+        "end": 97.046,
+        "duration": 10.834,
+        "allVideoStart": 738.896,
+        "allVideoEnd": 749.73
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 97.046,
+        "end": 109.333,
+        "duration": 12.287,
+        "allVideoStart": 749.73,
+        "allVideoEnd": 762.016
+      }
+    }
+  },
+  {
+    "episodeId": "E08",
+    "titleKo": "현지 식당 주문",
+    "locationKo": "중국 현지 식당",
+    "learningObjectiveKo": "추천 메뉴를 묻고 주문",
+    "label": "E08 · 현지 식당 주문",
+    "duration": 106.333,
+    "allVideoStart": 762.016,
+    "allVideoEnd": 868.349,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.773,
+        "duration": 6.773,
+        "allVideoStart": 762.016,
+        "allVideoEnd": 768.789
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.773,
+        "end": 18.765,
+        "duration": 11.992,
+        "allVideoStart": 768.789,
+        "allVideoEnd": 780.782
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.765,
+        "end": 84.126,
+        "duration": 65.361,
+        "allVideoStart": 780.782,
+        "allVideoEnd": 846.142
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 84.126,
+        "end": 94.503,
+        "duration": 10.377,
+        "allVideoStart": 846.142,
+        "allVideoEnd": 856.519
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 94.503,
+        "end": 106.333,
+        "duration": 11.83,
+        "allVideoStart": 856.519,
+        "allVideoEnd": 868.349
+      }
+    }
+  },
+  {
+    "episodeId": "E09",
+    "titleKo": "주문 변경",
+    "locationKo": "중국 식당",
+    "learningObjectiveKo": "맵기나 요청사항 전달",
+    "label": "E09 · 주문 변경",
+    "duration": 103.335,
+    "allVideoStart": 868.349,
+    "allVideoEnd": 971.684,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.272,
+        "duration": 6.272,
+        "allVideoStart": 868.349,
+        "allVideoEnd": 874.621
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.272,
+        "end": 17.888,
+        "duration": 11.616,
+        "allVideoStart": 874.621,
+        "allVideoEnd": 886.237
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 17.888,
+        "end": 81.882,
+        "duration": 63.994,
+        "allVideoStart": 886.237,
+        "allVideoEnd": 950.231
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 81.882,
+        "end": 91.882,
+        "duration": 10.0,
+        "allVideoStart": 950.231,
+        "allVideoEnd": 960.231
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 91.882,
+        "end": 103.335,
+        "duration": 11.453,
+        "allVideoStart": 960.231,
+        "allVideoEnd": 971.684
+      }
+    }
+  },
+  {
+    "episodeId": "E10",
+    "titleKo": "계산하기",
+    "locationKo": "중국 식당 계산대",
+    "learningObjectiveKo": "가격과 결제수단 확인",
+    "label": "E10 · 계산하기",
+    "duration": 98.208,
+    "allVideoStart": 971.684,
+    "allVideoEnd": 1069.892,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.581,
+        "duration": 6.581,
+        "allVideoStart": 971.684,
+        "allVideoEnd": 978.266
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.581,
+        "end": 17.407,
+        "duration": 10.826,
+        "allVideoStart": 978.266,
+        "allVideoEnd": 989.091
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 17.407,
+        "end": 78.335,
+        "duration": 60.928,
+        "allVideoStart": 989.091,
+        "allVideoEnd": 1050.019
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 78.335,
+        "end": 87.545,
+        "duration": 9.21,
+        "allVideoStart": 1050.019,
+        "allVideoEnd": 1059.229
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 87.545,
+        "end": 98.208,
+        "duration": 10.663,
+        "allVideoStart": 1059.229,
+        "allVideoEnd": 1069.892
+      }
+    }
+  },
+  {
+    "episodeId": "E11",
+    "titleKo": "길 묻기",
+    "locationKo": "중국 도심 거리",
+    "learningObjectiveKo": "시장/목적지 위치 문의",
+    "label": "E11 · 길 묻기",
+    "duration": 100.208,
+    "allVideoStart": 1069.892,
+    "allVideoEnd": 1170.099,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.174,
+        "duration": 6.174,
+        "allVideoStart": 1069.892,
+        "allVideoEnd": 1076.065
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.174,
+        "end": 17.33,
+        "duration": 11.156,
+        "allVideoStart": 1076.065,
+        "allVideoEnd": 1087.221
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 17.33,
+        "end": 79.674,
+        "duration": 62.345,
+        "allVideoStart": 1087.221,
+        "allVideoEnd": 1149.566
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 79.674,
+        "end": 89.215,
+        "duration": 9.541,
+        "allVideoStart": 1149.566,
+        "allVideoEnd": 1159.107
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 89.215,
+        "end": 100.208,
+        "duration": 10.992,
+        "allVideoStart": 1159.107,
+        "allVideoEnd": 1170.099
+      }
+    }
+  },
+  {
+    "episodeId": "E12",
+    "titleKo": "대중교통 이용",
+    "locationKo": "중국 버스/지하철역",
+    "learningObjectiveKo": "시내 교통편 확인",
+    "label": "E12 · 대중교통 이용",
+    "duration": 107.999,
+    "allVideoStart": 1170.099,
+    "allVideoEnd": 1278.099,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.878,
+        "duration": 6.878,
+        "allVideoStart": 1170.099,
+        "allVideoEnd": 1176.978
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.878,
+        "end": 19.286,
+        "duration": 12.408,
+        "allVideoStart": 1176.978,
+        "allVideoEnd": 1189.386
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.286,
+        "end": 84.962,
+        "duration": 65.676,
+        "allVideoStart": 1189.386,
+        "allVideoEnd": 1255.062
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 84.962,
+        "end": 95.755,
+        "duration": 10.793,
+        "allVideoStart": 1255.062,
+        "allVideoEnd": 1265.854
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 95.755,
+        "end": 107.999,
+        "duration": 12.245,
+        "allVideoStart": 1265.854,
+        "allVideoEnd": 1278.099
+      }
+    }
+  },
+  {
+    "episodeId": "E13",
+    "titleKo": "표 사기",
+    "locationKo": "중국 역 매표소",
+    "learningObjectiveKo": "표 한 장 구매",
+    "label": "E13 · 표 사기",
+    "duration": 103.541,
+    "allVideoStart": 1278.099,
+    "allVideoEnd": 1381.64,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 5.363,
+        "duration": 5.363,
+        "allVideoStart": 1278.099,
+        "allVideoEnd": 1283.462
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 5.363,
+        "end": 17.314,
+        "duration": 11.951,
+        "allVideoStart": 1283.462,
+        "allVideoEnd": 1295.413
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 17.314,
+        "end": 81.418,
+        "duration": 64.104,
+        "allVideoStart": 1295.413,
+        "allVideoEnd": 1359.517
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 81.418,
+        "end": 91.753,
+        "duration": 10.335,
+        "allVideoStart": 1359.517,
+        "allVideoEnd": 1369.852
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 91.753,
+        "end": 103.541,
+        "duration": 11.788,
+        "allVideoStart": 1369.852,
+        "allVideoEnd": 1381.64
+      }
+    }
+  },
+  {
+    "episodeId": "E14",
+    "titleKo": "길을 잃음",
+    "locationKo": "중국 거리/역",
+    "learningObjectiveKo": "호텔 위치 도움 요청",
+    "label": "E14 · 길을 잃음",
+    "duration": 108.469,
+    "allVideoStart": 1381.64,
+    "allVideoEnd": 1490.109,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.009,
+        "duration": 6.009,
+        "allVideoStart": 1381.64,
+        "allVideoEnd": 1387.649
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.009,
+        "end": 18.583,
+        "duration": 12.574,
+        "allVideoStart": 1387.649,
+        "allVideoEnd": 1400.223
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.583,
+        "end": 85.1,
+        "duration": 66.516,
+        "allVideoStart": 1400.223,
+        "allVideoEnd": 1466.739
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 85.1,
+        "end": 96.058,
+        "duration": 10.958,
+        "allVideoStart": 1466.739,
+        "allVideoEnd": 1477.698
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 96.058,
+        "end": 108.469,
+        "duration": 12.411,
+        "allVideoStart": 1477.698,
+        "allVideoEnd": 1490.109
+      }
+    }
+  },
+  {
+    "episodeId": "E15",
+    "titleKo": "가격 묻기",
+    "locationKo": "중국 시장/상점",
+    "learningObjectiveKo": "가격 비교",
+    "label": "E15 · 가격 묻기",
+    "duration": 98.374,
+    "allVideoStart": 1490.109,
+    "allVideoEnd": 1588.484,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 5.487,
+        "duration": 5.487,
+        "allVideoStart": 1490.109,
+        "allVideoEnd": 1495.596
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 5.487,
+        "end": 16.436,
+        "duration": 10.949,
+        "allVideoStart": 1495.596,
+        "allVideoEnd": 1506.545
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 16.436,
+        "end": 78.255,
+        "duration": 61.819,
+        "allVideoStart": 1506.545,
+        "allVideoEnd": 1568.364
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 78.255,
+        "end": 87.588,
+        "duration": 9.333,
+        "allVideoStart": 1568.364,
+        "allVideoEnd": 1577.698
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 87.588,
+        "end": 98.374,
+        "duration": 10.786,
+        "allVideoStart": 1577.698,
+        "allVideoEnd": 1588.484
+      }
+    }
+  },
+  {
+    "episodeId": "E16",
+    "titleKo": "크기/색상 바꾸기",
+    "locationKo": "중국 의류점",
+    "learningObjectiveKo": "다른 크기로 교환",
+    "label": "E16 · 크기/색상 바꾸기",
+    "duration": 110.833,
+    "allVideoStart": 1588.484,
+    "allVideoEnd": 1699.316,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.456,
+        "duration": 6.456,
+        "allVideoStart": 1588.484,
+        "allVideoEnd": 1594.939
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.456,
+        "end": 19.24,
+        "duration": 12.784,
+        "allVideoStart": 1594.939,
+        "allVideoEnd": 1607.723
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.24,
+        "end": 87.044,
+        "duration": 67.804,
+        "allVideoStart": 1607.723,
+        "allVideoEnd": 1675.527
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 87.044,
+        "end": 98.212,
+        "duration": 11.168,
+        "allVideoStart": 1675.527,
+        "allVideoEnd": 1686.696
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 98.212,
+        "end": 110.833,
+        "duration": 12.621,
+        "allVideoStart": 1686.696,
+        "allVideoEnd": 1699.316
+      }
+    }
+  },
+  {
+    "episodeId": "E17",
+    "titleKo": "기념품 사기",
+    "locationKo": "중국 기념품점",
+    "learningObjectiveKo": "선물용 물건 구매",
+    "label": "E17 · 기념품 사기",
+    "duration": 112.749,
+    "allVideoStart": 1699.316,
+    "allVideoEnd": 1812.066,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.353,
+        "duration": 6.353,
+        "allVideoStart": 1699.316,
+        "allVideoEnd": 1705.669
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.353,
+        "end": 19.72,
+        "duration": 13.367,
+        "allVideoStart": 1705.669,
+        "allVideoEnd": 1719.036
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.72,
+        "end": 87.794,
+        "duration": 68.074,
+        "allVideoStart": 1719.036,
+        "allVideoEnd": 1787.11
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 87.794,
+        "end": 99.545,
+        "duration": 11.751,
+        "allVideoStart": 1787.11,
+        "allVideoEnd": 1798.862
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 99.545,
+        "end": 112.749,
+        "duration": 13.204,
+        "allVideoStart": 1798.862,
+        "allVideoEnd": 1812.066
+      }
+    }
+  },
+  {
+    "episodeId": "E18",
+    "titleKo": "현금/카드 결제",
+    "locationKo": "중국 상점 계산대",
+    "learningObjectiveKo": "결제수단 확인",
+    "label": "E18 · 현금/카드 결제",
+    "duration": 104.333,
+    "allVideoStart": 1812.066,
+    "allVideoEnd": 1916.398,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.687,
+        "duration": 6.687,
+        "allVideoStart": 1812.066,
+        "allVideoEnd": 1818.752
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.687,
+        "end": 18.552,
+        "duration": 11.865,
+        "allVideoStart": 1818.752,
+        "allVideoEnd": 1830.617
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.552,
+        "end": 82.381,
+        "duration": 63.829,
+        "allVideoStart": 1830.617,
+        "allVideoEnd": 1894.447
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 82.381,
+        "end": 92.631,
+        "duration": 10.25,
+        "allVideoStart": 1894.447,
+        "allVideoEnd": 1904.696
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 92.631,
+        "end": 104.333,
+        "duration": 11.702,
+        "allVideoStart": 1904.696,
+        "allVideoEnd": 1916.398
+      }
+    }
+  },
+  {
+    "episodeId": "E19",
+    "titleKo": "현지인과 인사",
+    "locationKo": "중국 카페/광장",
+    "learningObjectiveKo": "이름과 출신 소개",
+    "label": "E19 · 현지인과 인사",
+    "duration": 116.874,
+    "allVideoStart": 1916.398,
+    "allVideoEnd": 2033.273,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.472,
+        "duration": 6.472,
+        "allVideoStart": 1916.398,
+        "allVideoEnd": 1922.87
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.472,
+        "end": 20.255,
+        "duration": 13.783,
+        "allVideoStart": 1922.87,
+        "allVideoEnd": 1936.653
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 20.255,
+        "end": 91.088,
+        "duration": 70.833,
+        "allVideoStart": 1936.653,
+        "allVideoEnd": 2007.486
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 91.088,
+        "end": 103.255,
+        "duration": 12.167,
+        "allVideoStart": 2007.486,
+        "allVideoEnd": 2019.653
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 103.255,
+        "end": 116.874,
+        "duration": 13.619,
+        "allVideoStart": 2019.653,
+        "allVideoEnd": 2033.273
+      }
+    }
+  },
+  {
+    "episodeId": "E20",
+    "titleKo": "여행 이야기",
+    "locationKo": "중국 카페/공원",
+    "learningObjectiveKo": "오늘과 내일 계획 이야기",
+    "label": "E20 · 여행 이야기",
+    "duration": 102.874,
+    "allVideoStart": 2033.273,
+    "allVideoEnd": 2136.147,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.508,
+        "duration": 6.508,
+        "allVideoStart": 2033.273,
+        "allVideoEnd": 2039.781
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.508,
+        "end": 18.042,
+        "duration": 11.534,
+        "allVideoStart": 2039.781,
+        "allVideoEnd": 2051.315
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.042,
+        "end": 81.585,
+        "duration": 63.543,
+        "allVideoStart": 2051.315,
+        "allVideoEnd": 2114.858
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 81.585,
+        "end": 91.504,
+        "duration": 9.919,
+        "allVideoStart": 2114.858,
+        "allVideoEnd": 2124.776
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 91.504,
+        "end": 102.874,
+        "duration": 11.37,
+        "allVideoStart": 2124.776,
+        "allVideoEnd": 2136.147
+      }
+    }
+  },
+  {
+    "episodeId": "E21",
+    "titleKo": "사진 부탁",
+    "locationKo": "중국 관광지",
+    "learningObjectiveKo": "사진 촬영 부탁",
+    "label": "E21 · 사진 부탁",
+    "duration": 105.458,
+    "allVideoStart": 2136.147,
+    "allVideoEnd": 2241.605,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 5.92,
+        "duration": 5.92,
+        "allVideoStart": 2136.147,
+        "allVideoEnd": 2142.066
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 5.92,
+        "end": 18.034,
+        "duration": 12.114,
+        "allVideoStart": 2142.066,
+        "allVideoEnd": 2154.181
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.034,
+        "end": 83.007,
+        "duration": 64.973,
+        "allVideoStart": 2154.181,
+        "allVideoEnd": 2219.154
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 83.007,
+        "end": 93.506,
+        "duration": 10.499,
+        "allVideoStart": 2219.154,
+        "allVideoEnd": 2229.653
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 93.506,
+        "end": 105.458,
+        "duration": 11.952,
+        "allVideoStart": 2229.653,
+        "allVideoEnd": 2241.605
+      }
+    }
+  },
+  {
+    "episodeId": "E22",
+    "titleKo": "관광지 입장",
+    "locationKo": "중국 관광지 매표소",
+    "learningObjectiveKo": "운영시간과 입장료 확인",
+    "label": "E22 · 관광지 입장",
+    "duration": 105.749,
+    "allVideoStart": 2241.605,
+    "allVideoEnd": 2347.354,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.432,
+        "duration": 7.432,
+        "allVideoStart": 2241.605,
+        "allVideoEnd": 2249.036
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.432,
+        "end": 19.216,
+        "duration": 11.784,
+        "allVideoStart": 2249.036,
+        "allVideoEnd": 2260.82
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.216,
+        "end": 83.96,
+        "duration": 64.744,
+        "allVideoStart": 2260.82,
+        "allVideoEnd": 2325.564
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 83.96,
+        "end": 94.128,
+        "duration": 10.168,
+        "allVideoStart": 2325.564,
+        "allVideoEnd": 2335.733
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 94.128,
+        "end": 105.749,
+        "duration": 11.621,
+        "allVideoStart": 2335.733,
+        "allVideoEnd": 2347.354
+      }
+    }
+  },
+  {
+    "episodeId": "E23",
+    "titleKo": "휴대폰/인터넷 문제",
+    "locationKo": "중국 호텔/카페",
+    "learningObjectiveKo": "스마트폰 연결 문제 도움 요청",
+    "label": "E23 · 휴대폰/인터넷 문제",
+    "duration": 104.499,
+    "allVideoStart": 2347.354,
+    "allVideoEnd": 2451.853,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.82,
+        "duration": 7.82,
+        "allVideoStart": 2347.354,
+        "allVideoEnd": 2355.174
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.82,
+        "end": 19.437,
+        "duration": 11.617,
+        "allVideoStart": 2355.174,
+        "allVideoEnd": 2366.791
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.437,
+        "end": 83.044,
+        "duration": 63.607,
+        "allVideoStart": 2366.791,
+        "allVideoEnd": 2430.398
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 83.044,
+        "end": 93.045,
+        "duration": 10.001,
+        "allVideoStart": 2430.398,
+        "allVideoEnd": 2440.399
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 93.045,
+        "end": 104.499,
+        "duration": 11.454,
+        "allVideoStart": 2440.399,
+        "allVideoEnd": 2451.853
+      }
+    }
+  },
+  {
+    "episodeId": "E24",
+    "titleKo": "약국 가기",
+    "locationKo": "중국 약국",
+    "learningObjectiveKo": "복통과 약 문의",
+    "label": "E24 · 약국 가기",
+    "duration": 107.501,
+    "allVideoStart": 2451.853,
+    "allVideoEnd": 2559.355,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 5.537,
+        "duration": 5.537,
+        "allVideoStart": 2451.853,
+        "allVideoEnd": 2457.39
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 5.537,
+        "end": 18.193,
+        "duration": 12.656,
+        "allVideoStart": 2457.39,
+        "allVideoEnd": 2470.046
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.193,
+        "end": 83.967,
+        "duration": 65.774,
+        "allVideoStart": 2470.046,
+        "allVideoEnd": 2535.82
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 83.967,
+        "end": 95.008,
+        "duration": 11.041,
+        "allVideoStart": 2535.82,
+        "allVideoEnd": 2546.861
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 95.008,
+        "end": 107.501,
+        "duration": 12.493,
+        "allVideoStart": 2546.861,
+        "allVideoEnd": 2559.355
+      }
+    }
+  },
+  {
+    "episodeId": "E25",
+    "titleKo": "물건 분실",
+    "locationKo": "중국 역/안내소",
+    "learningObjectiveKo": "분실물 도움 요청",
+    "label": "E25 · 물건 분실",
+    "duration": 111.708,
+    "allVideoStart": 2559.355,
+    "allVideoEnd": 2671.062,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.334,
+        "duration": 6.334,
+        "allVideoStart": 2559.355,
+        "allVideoEnd": 2565.689
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.334,
+        "end": 19.159,
+        "duration": 12.825,
+        "allVideoStart": 2565.689,
+        "allVideoEnd": 2578.514
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 19.159,
+        "end": 87.835,
+        "duration": 68.676,
+        "allVideoStart": 2578.514,
+        "allVideoEnd": 2647.19
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 87.835,
+        "end": 99.045,
+        "duration": 11.21,
+        "allVideoStart": 2647.19,
+        "allVideoEnd": 2658.4
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 99.045,
+        "end": 111.708,
+        "duration": 12.663,
+        "allVideoStart": 2658.4,
+        "allVideoEnd": 2671.062
+      }
+    }
+  },
+  {
+    "episodeId": "E26",
+    "titleKo": "호텔 방 문제",
+    "locationKo": "중국 호텔",
+    "learningObjectiveKo": "에어컨 고장 신고",
+    "label": "E26 · 호텔 방 문제",
+    "duration": 102.124,
+    "allVideoStart": 2671.062,
+    "allVideoEnd": 2773.187,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 5.926,
+        "duration": 5.926,
+        "allVideoStart": 2671.062,
+        "allVideoEnd": 2676.988
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 5.926,
+        "end": 17.457,
+        "duration": 11.531,
+        "allVideoStart": 2676.988,
+        "allVideoEnd": 2688.519
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 17.457,
+        "end": 80.84,
+        "duration": 63.383,
+        "allVideoStart": 2688.519,
+        "allVideoEnd": 2751.902
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 80.84,
+        "end": 90.756,
+        "duration": 9.916,
+        "allVideoStart": 2751.902,
+        "allVideoEnd": 2761.818
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 90.756,
+        "end": 102.124,
+        "duration": 11.368,
+        "allVideoStart": 2761.818,
+        "allVideoEnd": 2773.187
+      }
+    }
+  },
+  {
+    "episodeId": "E27",
+    "titleKo": "마지막 날 추천 받기",
+    "locationKo": "중국 호텔/카페",
+    "learningObjectiveKo": "가까운 추천 장소 묻기",
+    "label": "E27 · 마지막 날 추천 받기",
+    "duration": 105.125,
+    "allVideoStart": 2773.187,
+    "allVideoEnd": 2878.311,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.162,
+        "duration": 7.162,
+        "allVideoStart": 2773.187,
+        "allVideoEnd": 2780.349
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.162,
+        "end": 18.901,
+        "duration": 11.739,
+        "allVideoStart": 2780.349,
+        "allVideoEnd": 2792.088
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.901,
+        "end": 83.425,
+        "duration": 64.524,
+        "allVideoStart": 2792.088,
+        "allVideoEnd": 2856.612
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 83.425,
+        "end": 93.549,
+        "duration": 10.124,
+        "allVideoStart": 2856.612,
+        "allVideoEnd": 2866.736
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 93.549,
+        "end": 105.125,
+        "duration": 11.576,
+        "allVideoStart": 2866.736,
+        "allVideoEnd": 2878.311
+      }
+    }
+  },
+  {
+    "episodeId": "E28",
+    "titleKo": "마지막 현지 음식",
+    "locationKo": "중국 대표 음식점",
+    "learningObjectiveKo": "추천 음식 주문",
+    "label": "E28 · 마지막 현지 음식",
+    "duration": 109.041,
+    "allVideoStart": 2878.311,
+    "allVideoEnd": 2987.352,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.567,
+        "duration": 6.567,
+        "allVideoStart": 2878.311,
+        "allVideoEnd": 2884.878
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.567,
+        "end": 18.974,
+        "duration": 12.407,
+        "allVideoStart": 2884.878,
+        "allVideoEnd": 2897.285
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 18.974,
+        "end": 86.005,
+        "duration": 67.031,
+        "allVideoStart": 2897.285,
+        "allVideoEnd": 2964.317
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 86.005,
+        "end": 96.797,
+        "duration": 10.792,
+        "allVideoStart": 2964.317,
+        "allVideoEnd": 2975.108
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 96.797,
+        "end": 109.041,
+        "duration": 12.244,
+        "allVideoStart": 2975.108,
+        "allVideoEnd": 2987.352
+      }
+    }
+  },
+  {
+    "episodeId": "E29",
+    "titleKo": "호텔 체크아웃",
+    "locationKo": "중국 호텔 프런트",
+    "learningObjectiveKo": "체크아웃과 공항 택시 요청",
+    "label": "E29 · 호텔 체크아웃",
+    "duration": 111.041,
+    "allVideoStart": 2987.352,
+    "allVideoEnd": 3098.393,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 7.254,
+        "duration": 7.254,
+        "allVideoStart": 2987.352,
+        "allVideoEnd": 2994.606
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 7.254,
+        "end": 20.08,
+        "duration": 12.826,
+        "allVideoStart": 2994.606,
+        "allVideoEnd": 3007.432
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 20.08,
+        "end": 87.169,
+        "duration": 67.089,
+        "allVideoStart": 3007.432,
+        "allVideoEnd": 3074.521
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 87.169,
+        "end": 98.379,
+        "duration": 11.21,
+        "allVideoStart": 3074.521,
+        "allVideoEnd": 3085.731
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 98.379,
+        "end": 111.041,
+        "duration": 12.662,
+        "allVideoStart": 3085.731,
+        "allVideoEnd": 3098.393
+      }
+    }
+  },
+  {
+    "episodeId": "E30",
+    "titleKo": "귀국",
+    "locationKo": "중국 공항 출국층",
+    "learningObjectiveKo": "출국장 확인과 작별",
+    "label": "E30 · 귀국",
+    "duration": 107.468,
+    "allVideoStart": 3098.393,
+    "allVideoEnd": 3205.861,
+    "sections": {
+      "intro": {
+        "label": "에피소드 소개",
+        "start": 0.0,
+        "end": 6.217,
+        "duration": 6.217,
+        "allVideoStart": 3098.393,
+        "allVideoEnd": 3104.61
+      },
+      "listen": {
+        "label": "전체 대화 · 자연 속도",
+        "start": 6.217,
+        "end": 22.635,
+        "duration": 16.418,
+        "allVideoStart": 3104.61,
+        "allVideoEnd": 3121.028
+      },
+      "teach": {
+        "label": "한 줄씩 학습",
+        "start": 22.635,
+        "end": 84.766,
+        "duration": 62.131,
+        "allVideoStart": 3121.028,
+        "allVideoEnd": 3183.159
+      },
+      "challenge": {
+        "label": "자막 없이 도전",
+        "start": 84.766,
+        "end": 95.39,
+        "duration": 10.624,
+        "allVideoStart": 3183.159,
+        "allVideoEnd": 3193.784
+      },
+      "again": {
+        "label": "자연 속도 복습",
+        "start": 95.39,
+        "end": 107.468,
+        "duration": 12.078,
+        "allVideoStart": 3193.784,
+        "allVideoEnd": 3205.861
+      }
+    }
+  }
+]

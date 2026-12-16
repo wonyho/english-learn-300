@@ -1,0 +1,38 @@
+{
+  "courseId": "vi_travel",
+  "name": "남부 베트남어 여행회화 300",
+  "lang": "vi",
+  "youtubeId": "hiERqFBEAL4",
+  "episodeCount": 30,
+  "unitCount": 120,
+  "allVideoFile": "Travel300_vi_16x9.mp4",
+  "allVideoDuration": 2954.508,
+  "segmentKeys": [
+    "teachKo",
+    "teachTarget",
+    "words",
+    "slow",
+    "repeat"
+  ],
+  "segmentGuide": {
+    "teachKo": "한국어 대사",
+    "teachTarget": "대상어 대사",
+    "words": "핵심 단어",
+    "slow": "천천히",
+    "repeat": "따라 말하기"
+  },
+  "sectionKeys": [
+    "intro",
+    "listen",
+    "teach",
+    "challenge",
+    "again"
+  ],
+  "sectionGuide": {
+    "intro": "에피소드 소개",
+    "listen": "전체 대화 · 자연 속도",
+    "teach": "한 줄씩 학습",
+    "challenge": "자막 없이",
+    "again": "자연 속도 복습"
+  }
+}

@@ -1,0 +1,512 @@
+[
+  {
+    "episodeId": "E01",
+    "titleKo": "공항 도착",
+    "locationKo": "일본 국제공항 도착층",
+    "learningObjectiveKo": "출구와 수하물 찾기",
+    "label": "E01 · 공항 도착",
+    "duration": 127.749,
+    "allVideoStart": 0.0,
+    "allVideoEnd": 127.749,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.03, "duration": 7.03, "allVideoStart": 0.0, "allVideoEnd": 7.03 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.03, "end": 22.73, "duration": 15.7, "allVideoStart": 7.03, "allVideoEnd": 22.73 },
+      "teach": { "label": "한 줄씩 학습", "start": 22.73, "end": 98.129, "duration": 75.399, "allVideoStart": 22.73, "allVideoEnd": 98.129 },
+      "challenge": { "label": "자막 없이 도전", "start": 98.129, "end": 112.213, "duration": 14.084, "allVideoStart": 98.129, "allVideoEnd": 112.213 },
+      "again": { "label": "자연 속도 복습", "start": 112.213, "end": 127.749, "duration": 15.536, "allVideoStart": 112.213, "allVideoEnd": 127.749 }
+    }
+  },
+  {
+    "episodeId": "E02",
+    "titleKo": "공항에서 유심/인터넷",
+    "locationKo": "일본 공항 통신/SIM 카운터",
+    "learningObjectiveKo": "SIM과 인터넷 구매",
+    "label": "E02 · 공항에서 유심/인터넷",
+    "duration": 121.208,
+    "allVideoStart": 127.749,
+    "allVideoEnd": 248.957,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.975, "duration": 7.975, "allVideoStart": 127.749, "allVideoEnd": 135.724 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.975, "end": 22.589, "duration": 14.614, "allVideoStart": 135.724, "allVideoEnd": 150.338 },
+      "teach": { "label": "한 줄씩 학습", "start": 22.589, "end": 93.756, "duration": 71.167, "allVideoStart": 150.338, "allVideoEnd": 221.505 },
+      "challenge": { "label": "자막 없이 도전", "start": 93.756, "end": 106.756, "duration": 13.0, "allVideoStart": 221.505, "allVideoEnd": 234.505 },
+      "again": { "label": "자연 속도 복습", "start": 106.756, "end": 121.208, "duration": 14.452, "allVideoStart": 234.505, "allVideoEnd": 248.957 }
+    }
+  },
+  {
+    "episodeId": "E03",
+    "titleKo": "택시 타기",
+    "locationKo": "일본 공항 택시 승강장",
+    "learningObjectiveKo": "호텔 목적지를 보여주고 이동",
+    "label": "E03 · 택시 타기",
+    "duration": 115.083,
+    "allVideoStart": 248.957,
+    "allVideoEnd": 364.04,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.563, "duration": 7.563, "allVideoStart": 248.957, "allVideoEnd": 256.52 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.563, "end": 21.22, "duration": 13.657, "allVideoStart": 256.52, "allVideoEnd": 270.177 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.22, "end": 89.547, "duration": 68.327, "allVideoStart": 270.177, "allVideoEnd": 338.504 },
+      "challenge": { "label": "자막 없이 도전", "start": 89.547, "end": 101.589, "duration": 12.042, "allVideoStart": 338.504, "allVideoEnd": 350.546 },
+      "again": { "label": "자연 속도 복습", "start": 101.589, "end": 115.083, "duration": 13.494, "allVideoStart": 350.546, "allVideoEnd": 364.04 }
+    }
+  },
+  {
+    "episodeId": "E04",
+    "titleKo": "택시 기사와 대화",
+    "locationKo": "일본 택시 내부",
+    "learningObjectiveKo": "소요 시간과 하차 위치 확인",
+    "label": "E04 · 택시 기사와 대화",
+    "duration": 108.041,
+    "allVideoStart": 364.04,
+    "allVideoEnd": 472.081,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.565, "duration": 7.565, "allVideoStart": 364.04, "allVideoEnd": 371.605 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.565, "end": 19.933, "duration": 12.368, "allVideoStart": 371.605, "allVideoEnd": 383.973 },
+      "teach": { "label": "한 줄씩 학습", "start": 19.933, "end": 85.084, "duration": 65.151, "allVideoStart": 383.973, "allVideoEnd": 449.124 },
+      "challenge": { "label": "자막 없이 도전", "start": 85.084, "end": 95.836, "duration": 10.752, "allVideoStart": 449.124, "allVideoEnd": 459.876 },
+      "again": { "label": "자연 속도 복습", "start": 95.836, "end": 108.041, "duration": 12.205, "allVideoStart": 459.876, "allVideoEnd": 472.081 }
+    }
+  },
+  {
+    "episodeId": "E05",
+    "titleKo": "호텔 체크인",
+    "locationKo": "일본 비즈니스호텔/호텔 프런트",
+    "learningObjectiveKo": "예약과 여권 확인",
+    "label": "E05 · 호텔 체크인",
+    "duration": 127.207,
+    "allVideoStart": 472.081,
+    "allVideoEnd": 599.288,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.461, "duration": 7.461, "allVideoStart": 472.081, "allVideoEnd": 479.542 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.461, "end": 23.162, "duration": 15.701, "allVideoStart": 479.542, "allVideoEnd": 495.243 },
+      "teach": { "label": "한 줄씩 학습", "start": 23.162, "end": 97.585, "duration": 74.423, "allVideoStart": 495.243, "allVideoEnd": 569.666 },
+      "challenge": { "label": "자막 없이 도전", "start": 97.585, "end": 111.67, "duration": 14.085, "allVideoStart": 569.666, "allVideoEnd": 583.751 },
+      "again": { "label": "자연 속도 복습", "start": 111.67, "end": 127.207, "duration": 15.537, "allVideoStart": 583.751, "allVideoEnd": 599.288 }
+    }
+  },
+  {
+    "episodeId": "E06",
+    "titleKo": "호텔 방 문의",
+    "locationKo": "일본 호텔 프런트",
+    "learningObjectiveKo": "Wi-Fi와 조식 시간 문의",
+    "label": "E06 · 호텔 방 문의",
+    "duration": 105.964,
+    "allVideoStart": 599.288,
+    "allVideoEnd": 705.252,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.903, "duration": 6.903, "allVideoStart": 599.288, "allVideoEnd": 606.191 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.903, "end": 19.058, "duration": 12.156, "allVideoStart": 606.191, "allVideoEnd": 618.347 },
+      "teach": { "label": "한 줄씩 학습", "start": 19.058, "end": 83.43, "duration": 64.371, "allVideoStart": 618.347, "allVideoEnd": 682.718 },
+      "challenge": { "label": "자막 없이 도전", "start": 83.43, "end": 93.971, "duration": 10.541, "allVideoStart": 682.718, "allVideoEnd": 693.259 },
+      "again": { "label": "자연 속도 복습", "start": 93.971, "end": 105.964, "duration": 11.993, "allVideoStart": 693.259, "allVideoEnd": 705.252 }
+    }
+  },
+  {
+    "episodeId": "E07",
+    "titleKo": "아침식사 주문",
+    "locationKo": "일본 카페/아침식당",
+    "learningObjectiveKo": "간단한 아침과 음료 주문",
+    "label": "E07 · 아침식사 주문",
+    "duration": 116.916,
+    "allVideoStart": 705.252,
+    "allVideoEnd": 822.168,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.511, "duration": 7.511, "allVideoStart": 705.252, "allVideoEnd": 712.763 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.511, "end": 21.42, "duration": 13.909, "allVideoStart": 712.763, "allVideoEnd": 726.672 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.42, "end": 90.876, "duration": 69.456, "allVideoStart": 726.672, "allVideoEnd": 796.128 },
+      "challenge": { "label": "자막 없이 도전", "start": 90.876, "end": 103.17, "duration": 12.294, "allVideoStart": 796.128, "allVideoEnd": 808.422 },
+      "again": { "label": "자연 속도 복습", "start": 103.17, "end": 116.916, "duration": 13.746, "allVideoStart": 808.422, "allVideoEnd": 822.168 }
+    }
+  },
+  {
+    "episodeId": "E08",
+    "titleKo": "현지 식당 주문",
+    "locationKo": "일본 라멘집/식당",
+    "learningObjectiveKo": "추천 메뉴를 묻고 주문",
+    "label": "E08 · 현지 식당 주문",
+    "duration": 119.291,
+    "allVideoStart": 822.168,
+    "allVideoEnd": 941.459,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.994, "duration": 6.994, "allVideoStart": 822.168, "allVideoEnd": 829.162 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.994, "end": 21.359, "duration": 14.365, "allVideoStart": 829.162, "allVideoEnd": 843.527 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.359, "end": 92.339, "duration": 70.979, "allVideoStart": 843.527, "allVideoEnd": 914.506 },
+      "challenge": { "label": "자막 없이 도전", "start": 92.339, "end": 105.089, "duration": 12.75, "allVideoStart": 914.506, "allVideoEnd": 927.256 },
+      "again": { "label": "자연 속도 복습", "start": 105.089, "end": 119.291, "duration": 14.203, "allVideoStart": 927.256, "allVideoEnd": 941.459 }
+    }
+  },
+  {
+    "episodeId": "E09",
+    "titleKo": "주문 변경",
+    "locationKo": "일본 식당",
+    "learningObjectiveKo": "맵기나 요청사항 전달",
+    "label": "E09 · 주문 변경",
+    "duration": 116.624,
+    "allVideoStart": 941.459,
+    "allVideoEnd": 1058.083,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.292, "duration": 6.292, "allVideoStart": 941.459, "allVideoEnd": 947.751 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.292, "end": 20.451, "duration": 14.159, "allVideoStart": 947.751, "allVideoEnd": 961.91 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.451, "end": 90.086, "duration": 69.635, "allVideoStart": 961.91, "allVideoEnd": 1031.545 },
+      "challenge": { "label": "자막 없이 도전", "start": 90.086, "end": 102.629, "duration": 12.543, "allVideoStart": 1031.545, "allVideoEnd": 1044.088 },
+      "again": { "label": "자연 속도 복습", "start": 102.629, "end": 116.624, "duration": 13.995, "allVideoStart": 1044.088, "allVideoEnd": 1058.083 }
+    }
+  },
+  {
+    "episodeId": "E10",
+    "titleKo": "계산하기",
+    "locationKo": "일본 식당 계산대",
+    "learningObjectiveKo": "가격과 카드 결제 확인",
+    "label": "E10 · 계산하기",
+    "duration": 102.416,
+    "allVideoStart": 1058.083,
+    "allVideoEnd": 1160.499,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.611, "duration": 6.611, "allVideoStart": 1058.083, "allVideoEnd": 1064.694 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.611, "end": 18.311, "duration": 11.701, "allVideoStart": 1064.694, "allVideoEnd": 1076.395 },
+      "teach": { "label": "한 줄씩 학습", "start": 18.311, "end": 80.794, "duration": 62.482, "allVideoStart": 1076.395, "allVideoEnd": 1138.877 },
+      "challenge": { "label": "자막 없이 도전", "start": 80.794, "end": 90.879, "duration": 10.085, "allVideoStart": 1138.877, "allVideoEnd": 1148.962 },
+      "again": { "label": "자연 속도 복습", "start": 90.879, "end": 102.416, "duration": 11.537, "allVideoStart": 1148.962, "allVideoEnd": 1160.499 }
+    }
+  },
+  {
+    "episodeId": "E11",
+    "titleKo": "길 묻기",
+    "locationKo": "일본 도심 거리",
+    "learningObjectiveKo": "시장/목적지 위치 문의",
+    "label": "E11 · 길 묻기",
+    "duration": 111.374,
+    "allVideoStart": 1160.499,
+    "allVideoEnd": 1271.873,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.216, "duration": 6.216, "allVideoStart": 1160.499, "allVideoEnd": 1166.715 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.216, "end": 19.499, "duration": 13.283, "allVideoStart": 1166.715, "allVideoEnd": 1179.998 },
+      "teach": { "label": "한 줄씩 학습", "start": 19.499, "end": 86.586, "duration": 67.088, "allVideoStart": 1179.998, "allVideoEnd": 1247.086 },
+      "challenge": { "label": "자막 없이 도전", "start": 86.586, "end": 98.254, "duration": 11.667, "allVideoStart": 1247.086, "allVideoEnd": 1258.753 },
+      "again": { "label": "자연 속도 복습", "start": 98.254, "end": 111.374, "duration": 13.12, "allVideoStart": 1258.753, "allVideoEnd": 1271.873 }
+    }
+  },
+  {
+    "episodeId": "E12",
+    "titleKo": "대중교통 이용",
+    "locationKo": "일본 버스/지하철역",
+    "learningObjectiveKo": "시내 교통편 확인",
+    "label": "E12 · 대중교통 이용",
+    "duration": 113.375,
+    "allVideoStart": 1271.873,
+    "allVideoEnd": 1385.248,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.861, "duration": 6.861, "allVideoStart": 1271.873, "allVideoEnd": 1278.734 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.861, "end": 20.31, "duration": 13.449, "allVideoStart": 1278.734, "allVideoEnd": 1292.183 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.31, "end": 88.254, "duration": 67.944, "allVideoStart": 1292.183, "allVideoEnd": 1360.127 },
+      "challenge": { "label": "자막 없이 도전", "start": 88.254, "end": 100.088, "duration": 11.834, "allVideoStart": 1360.127, "allVideoEnd": 1371.961 },
+      "again": { "label": "자연 속도 복습", "start": 100.088, "end": 113.375, "duration": 13.287, "allVideoStart": 1371.961, "allVideoEnd": 1385.248 }
+    }
+  },
+  {
+    "episodeId": "E13",
+    "titleKo": "표 사기",
+    "locationKo": "일본 역 매표소",
+    "learningObjectiveKo": "표 한 장 구매",
+    "label": "E13 · 표 사기",
+    "duration": 109.833,
+    "allVideoStart": 1385.248,
+    "allVideoEnd": 1495.081,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 5.48, "duration": 5.48, "allVideoStart": 1385.248, "allVideoEnd": 1390.728 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 5.48, "end": 18.637, "duration": 13.157, "allVideoStart": 1390.728, "allVideoEnd": 1403.885 },
+      "teach": { "label": "한 줄씩 학습", "start": 18.637, "end": 85.297, "duration": 66.66, "allVideoStart": 1403.885, "allVideoEnd": 1470.545 },
+      "challenge": { "label": "자막 없이 도전", "start": 85.297, "end": 96.839, "duration": 11.542, "allVideoStart": 1470.545, "allVideoEnd": 1482.087 },
+      "again": { "label": "자연 속도 복습", "start": 96.839, "end": 109.833, "duration": 12.994, "allVideoStart": 1482.087, "allVideoEnd": 1495.081 }
+    }
+  },
+  {
+    "episodeId": "E14",
+    "titleKo": "길을 잃음",
+    "locationKo": "일본 거리/역",
+    "learningObjectiveKo": "호텔 위치 도움 요청",
+    "label": "E14 · 길을 잃음",
+    "duration": 115.877,
+    "allVideoStart": 1495.081,
+    "allVideoEnd": 1610.958,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.051, "duration": 6.051, "allVideoStart": 1495.081, "allVideoEnd": 1501.132 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.051, "end": 20.041, "duration": 13.989, "allVideoStart": 1501.132, "allVideoEnd": 1515.121 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.041, "end": 89.677, "duration": 69.637, "allVideoStart": 1515.121, "allVideoEnd": 1584.758 },
+      "challenge": { "label": "자막 없이 도전", "start": 89.677, "end": 102.051, "duration": 12.374, "allVideoStart": 1584.758, "allVideoEnd": 1597.132 },
+      "again": { "label": "자연 속도 복습", "start": 102.051, "end": 115.877, "duration": 13.826, "allVideoStart": 1597.132, "allVideoEnd": 1610.958 }
+    }
+  },
+  {
+    "episodeId": "E15",
+    "titleKo": "가격 묻기",
+    "locationKo": "일본 시장/상점",
+    "learningObjectiveKo": "가격 비교",
+    "label": "E15 · 가격 묻기",
+    "duration": 104.666,
+    "allVideoStart": 1610.958,
+    "allVideoEnd": 1715.624,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 5.533, "duration": 5.533, "allVideoStart": 1610.958, "allVideoEnd": 1616.491 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 5.533, "end": 17.774, "duration": 12.241, "allVideoStart": 1616.491, "allVideoEnd": 1628.732 },
+      "teach": { "label": "한 줄씩 학습", "start": 17.774, "end": 81.963, "duration": 64.189, "allVideoStart": 1628.732, "allVideoEnd": 1692.921 },
+      "challenge": { "label": "자막 없이 도전", "start": 81.963, "end": 92.588, "duration": 10.626, "allVideoStart": 1692.921, "allVideoEnd": 1703.547 },
+      "again": { "label": "자연 속도 복습", "start": 92.588, "end": 104.666, "duration": 12.077, "allVideoStart": 1703.547, "allVideoEnd": 1715.624 }
+    }
+  },
+  {
+    "episodeId": "E16",
+    "titleKo": "크기/색상 바꾸기",
+    "locationKo": "일본 의류점",
+    "learningObjectiveKo": "다른 크기로 교환",
+    "label": "E16 · 크기/색상 바꾸기",
+    "duration": 123.3,
+    "allVideoStart": 1715.624,
+    "allVideoEnd": 1838.924,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.55, "duration": 6.55, "allVideoStart": 1715.624, "allVideoEnd": 1722.174 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.55, "end": 21.789, "duration": 15.239, "allVideoStart": 1722.174, "allVideoEnd": 1737.413 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.789, "end": 94.598, "duration": 72.81, "allVideoStart": 1737.413, "allVideoEnd": 1810.223 },
+      "challenge": { "label": "자막 없이 도전", "start": 94.598, "end": 108.223, "duration": 13.624, "allVideoStart": 1810.223, "allVideoEnd": 1823.847 },
+      "again": { "label": "자연 속도 복습", "start": 108.223, "end": 123.3, "duration": 15.077, "allVideoStart": 1823.847, "allVideoEnd": 1838.924 }
+    }
+  },
+  {
+    "episodeId": "E17",
+    "titleKo": "기념품 사기",
+    "locationKo": "일본 기념품점",
+    "learningObjectiveKo": "선물용 물건 구매",
+    "label": "E17 · 기념품 사기",
+    "duration": 119.832,
+    "allVideoStart": 1838.924,
+    "allVideoEnd": 1958.756,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.429, "duration": 6.429, "allVideoStart": 1838.924, "allVideoEnd": 1845.353 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.429, "end": 21.17, "duration": 14.74, "allVideoStart": 1845.353, "allVideoEnd": 1860.093 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.17, "end": 92.131, "duration": 70.962, "allVideoStart": 1860.093, "allVideoEnd": 1931.055 },
+      "challenge": { "label": "자막 없이 도전", "start": 92.131, "end": 105.256, "duration": 13.124, "allVideoStart": 1931.055, "allVideoEnd": 1944.179 },
+      "again": { "label": "자연 속도 복습", "start": 105.256, "end": 119.832, "duration": 14.577, "allVideoStart": 1944.179, "allVideoEnd": 1958.756 }
+    }
+  },
+  {
+    "episodeId": "E18",
+    "titleKo": "현금/카드 결제",
+    "locationKo": "일본 상점 계산대",
+    "learningObjectiveKo": "결제수단 확인",
+    "label": "E18 · 현금/카드 결제",
+    "duration": 122.208,
+    "allVideoStart": 1958.756,
+    "allVideoEnd": 2080.964,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.693, "duration": 6.693, "allVideoStart": 1958.756, "allVideoEnd": 1965.449 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.693, "end": 21.977, "duration": 15.285, "allVideoStart": 1965.449, "allVideoEnd": 1980.734 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.977, "end": 93.417, "duration": 71.44, "allVideoStart": 1980.734, "allVideoEnd": 2052.174 },
+      "challenge": { "label": "자막 없이 도전", "start": 93.417, "end": 107.086, "duration": 13.668, "allVideoStart": 2052.174, "allVideoEnd": 2065.842 },
+      "again": { "label": "자연 속도 복습", "start": 107.086, "end": 122.208, "duration": 15.122, "allVideoStart": 2065.842, "allVideoEnd": 2080.964 }
+    }
+  },
+  {
+    "episodeId": "E19",
+    "titleKo": "현지인과 인사",
+    "locationKo": "일본 카페/공원",
+    "learningObjectiveKo": "이름과 출신 소개",
+    "label": "E19 · 현지인과 인사",
+    "duration": 128.344,
+    "allVideoStart": 2080.964,
+    "allVideoEnd": 2209.308,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.541, "duration": 6.541, "allVideoStart": 2080.964, "allVideoEnd": 2087.505 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.541, "end": 22.49, "duration": 15.949, "allVideoStart": 2087.505, "allVideoEnd": 2103.454 },
+      "teach": { "label": "한 줄씩 학습", "start": 22.49, "end": 98.224, "duration": 75.734, "allVideoStart": 2103.454, "allVideoEnd": 2179.188 },
+      "challenge": { "label": "자막 없이 도전", "start": 98.224, "end": 112.558, "duration": 14.334, "allVideoStart": 2179.188, "allVideoEnd": 2193.522 },
+      "again": { "label": "자연 속도 복습", "start": 112.558, "end": 128.344, "duration": 15.786, "allVideoStart": 2193.522, "allVideoEnd": 2209.308 }
+    }
+  },
+  {
+    "episodeId": "E20",
+    "titleKo": "여행 이야기",
+    "locationKo": "일본 카페/공원",
+    "learningObjectiveKo": "오늘과 내일 계획 이야기",
+    "label": "E20 · 여행 이야기",
+    "duration": 110.833,
+    "allVideoStart": 2209.308,
+    "allVideoEnd": 2320.141,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.656, "duration": 6.656, "allVideoStart": 2209.308, "allVideoEnd": 2215.964 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.656, "end": 19.691, "duration": 13.035, "allVideoStart": 2215.964, "allVideoEnd": 2228.999 },
+      "teach": { "label": "한 줄씩 학습", "start": 19.691, "end": 86.542, "duration": 66.851, "allVideoStart": 2228.999, "allVideoEnd": 2295.85 },
+      "challenge": { "label": "자막 없이 도전", "start": 86.542, "end": 97.961, "duration": 11.419, "allVideoStart": 2295.85, "allVideoEnd": 2307.269 },
+      "again": { "label": "자연 속도 복습", "start": 97.961, "end": 110.833, "duration": 12.872, "allVideoStart": 2307.269, "allVideoEnd": 2320.141 }
+    }
+  },
+  {
+    "episodeId": "E21",
+    "titleKo": "사진 부탁",
+    "locationKo": "일본 관광지",
+    "learningObjectiveKo": "사진 촬영 부탁",
+    "label": "E21 · 사진 부탁",
+    "duration": 112.666,
+    "allVideoStart": 2320.141,
+    "allVideoEnd": 2432.807,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 5.948, "duration": 5.948, "allVideoStart": 2320.141, "allVideoEnd": 2326.089 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 5.948, "end": 19.44, "duration": 13.491, "allVideoStart": 2326.089, "allVideoEnd": 2339.58 },
+      "teach": { "label": "한 줄씩 학습", "start": 19.44, "end": 87.462, "duration": 68.022, "allVideoStart": 2339.58, "allVideoEnd": 2407.602 },
+      "challenge": { "label": "자막 없이 도전", "start": 87.462, "end": 99.338, "duration": 11.876, "allVideoStart": 2407.602, "allVideoEnd": 2419.478 },
+      "again": { "label": "자연 속도 복습", "start": 99.338, "end": 112.666, "duration": 13.329, "allVideoStart": 2419.478, "allVideoEnd": 2432.807 }
+    }
+  },
+  {
+    "episodeId": "E22",
+    "titleKo": "관광지 입장",
+    "locationKo": "일본 관광지 매표소",
+    "learningObjectiveKo": "운영시간과 입장료 확인",
+    "label": "E22 · 관광지 입장",
+    "duration": 113.124,
+    "allVideoStart": 2432.807,
+    "allVideoEnd": 2545.931,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.44, "duration": 7.44, "allVideoStart": 2432.807, "allVideoEnd": 2440.247 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.44, "end": 20.68, "duration": 13.24, "allVideoStart": 2440.247, "allVideoEnd": 2453.487 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.68, "end": 88.423, "duration": 67.743, "allVideoStart": 2453.487, "allVideoEnd": 2521.23 },
+      "challenge": { "label": "자막 없이 도전", "start": 88.423, "end": 100.048, "duration": 11.624, "allVideoStart": 2521.23, "allVideoEnd": 2532.854 },
+      "again": { "label": "자연 속도 복습", "start": 100.048, "end": 113.124, "duration": 13.077, "allVideoStart": 2532.854, "allVideoEnd": 2545.931 }
+    }
+  },
+  {
+    "episodeId": "E23",
+    "titleKo": "휴대폰/인터넷 문제",
+    "locationKo": "일본 호텔/카페",
+    "learningObjectiveKo": "스마트폰 연결 문제 도움 요청",
+    "label": "E23 · 휴대폰/인터넷 문제",
+    "duration": 117.416,
+    "allVideoStart": 2545.931,
+    "allVideoEnd": 2663.347,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.949, "duration": 7.949, "allVideoStart": 2545.931, "allVideoEnd": 2553.88 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.949, "end": 22.024, "duration": 14.075, "allVideoStart": 2553.88, "allVideoEnd": 2567.955 },
+      "teach": { "label": "한 줄씩 학습", "start": 22.024, "end": 91.045, "duration": 69.021, "allVideoStart": 2567.955, "allVideoEnd": 2636.976 },
+      "challenge": { "label": "자막 없이 도전", "start": 91.045, "end": 103.504, "duration": 12.459, "allVideoStart": 2636.976, "allVideoEnd": 2649.435 },
+      "again": { "label": "자연 속도 복습", "start": 103.504, "end": 117.416, "duration": 13.912, "allVideoStart": 2649.435, "allVideoEnd": 2663.347 }
+    }
+  },
+  {
+    "episodeId": "E24",
+    "titleKo": "약국 가기",
+    "locationKo": "일본 약국",
+    "learningObjectiveKo": "복통과 약 문의",
+    "label": "E24 · 약국 가기",
+    "duration": 120.875,
+    "allVideoStart": 2663.347,
+    "allVideoEnd": 2784.222,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 5.618, "duration": 5.618, "allVideoStart": 2663.347, "allVideoEnd": 2668.965 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 5.618, "end": 20.816, "duration": 15.198, "allVideoStart": 2668.965, "allVideoEnd": 2684.163 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.816, "end": 92.256, "duration": 71.44, "allVideoStart": 2684.163, "allVideoEnd": 2755.603 },
+      "challenge": { "label": "자막 없이 도전", "start": 92.256, "end": 105.839, "duration": 13.583, "allVideoStart": 2755.603, "allVideoEnd": 2769.186 },
+      "again": { "label": "자연 속도 복습", "start": 105.839, "end": 120.875, "duration": 15.036, "allVideoStart": 2769.186, "allVideoEnd": 2784.222 }
+    }
+  },
+  {
+    "episodeId": "E25",
+    "titleKo": "물건 분실",
+    "locationKo": "일본 역/안내소",
+    "learningObjectiveKo": "분실물 도움 요청",
+    "label": "E25 · 물건 분실",
+    "duration": 123.624,
+    "allVideoStart": 2784.222,
+    "allVideoEnd": 2907.846,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.378, "duration": 6.378, "allVideoStart": 2784.222, "allVideoEnd": 2790.6 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.378, "end": 21.496, "duration": 15.117, "allVideoStart": 2790.6, "allVideoEnd": 2805.717 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.496, "end": 95.169, "duration": 73.673, "allVideoStart": 2805.717, "allVideoEnd": 2879.39 },
+      "challenge": { "label": "자막 없이 도전", "start": 95.169, "end": 108.67, "duration": 13.502, "allVideoStart": 2879.39, "allVideoEnd": 2892.892 },
+      "again": { "label": "자연 속도 복습", "start": 108.67, "end": 123.624, "duration": 14.954, "allVideoStart": 2892.892, "allVideoEnd": 2907.846 }
+    }
+  },
+  {
+    "episodeId": "E26",
+    "titleKo": "호텔 방 문제",
+    "locationKo": "일본 호텔",
+    "learningObjectiveKo": "에어컨 고장 신고",
+    "label": "E26 · 호텔 방 문제",
+    "duration": 109.754,
+    "allVideoStart": 2907.846,
+    "allVideoEnd": 3017.6,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 5.984, "duration": 5.984, "allVideoStart": 2907.846, "allVideoEnd": 2913.83 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 5.984, "end": 18.974, "duration": 12.99, "allVideoStart": 2913.83, "allVideoEnd": 2926.82 },
+      "teach": { "label": "한 줄씩 학습", "start": 18.974, "end": 85.553, "duration": 66.579, "allVideoStart": 2926.82, "allVideoEnd": 2993.399 },
+      "challenge": { "label": "자막 없이 도전", "start": 85.553, "end": 96.928, "duration": 11.375, "allVideoStart": 2993.399, "allVideoEnd": 3004.774 },
+      "again": { "label": "자연 속도 복습", "start": 96.928, "end": 109.754, "duration": 12.826, "allVideoStart": 3004.774, "allVideoEnd": 3017.6 }
+    }
+  },
+  {
+    "episodeId": "E27",
+    "titleKo": "마지막 날 추천 받기",
+    "locationKo": "일본 호텔/카페",
+    "learningObjectiveKo": "가까운 추천 장소 묻기",
+    "label": "E27 · 마지막 날 추천 받기",
+    "duration": 115.874,
+    "allVideoStart": 3017.6,
+    "allVideoEnd": 3133.474,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.223, "duration": 7.223, "allVideoStart": 3017.6, "allVideoEnd": 3024.823 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.223, "end": 21.006, "duration": 13.783, "allVideoStart": 3024.823, "allVideoEnd": 3038.606 },
+      "teach": { "label": "한 줄씩 학습", "start": 21.006, "end": 90.087, "duration": 69.081, "allVideoStart": 3038.606, "allVideoEnd": 3107.687 },
+      "challenge": { "label": "자막 없이 도전", "start": 90.087, "end": 102.254, "duration": 12.167, "allVideoStart": 3107.687, "allVideoEnd": 3119.854 },
+      "again": { "label": "자연 속도 복습", "start": 102.254, "end": 115.874, "duration": 13.62, "allVideoStart": 3119.854, "allVideoEnd": 3133.474 }
+    }
+  },
+  {
+    "episodeId": "E28",
+    "titleKo": "마지막 현지 음식",
+    "locationKo": "일본 대표 음식점",
+    "learningObjectiveKo": "추천 음식 주문",
+    "label": "E28 · 마지막 현지 음식",
+    "duration": 115.791,
+    "allVideoStart": 3133.474,
+    "allVideoEnd": 3249.265,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.598, "duration": 6.598, "allVideoStart": 3133.474, "allVideoEnd": 3140.072 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.598, "end": 20.295, "duration": 13.697, "allVideoStart": 3140.072, "allVideoEnd": 3153.769 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.295, "end": 90.174, "duration": 69.879, "allVideoStart": 3153.769, "allVideoEnd": 3223.648 },
+      "challenge": { "label": "자막 없이 도전", "start": 90.174, "end": 102.257, "duration": 12.083, "allVideoStart": 3223.648, "allVideoEnd": 3235.731 },
+      "again": { "label": "자연 속도 복습", "start": 102.257, "end": 115.791, "duration": 13.534, "allVideoStart": 3235.731, "allVideoEnd": 3249.265 }
+    }
+  },
+  {
+    "episodeId": "E29",
+    "titleKo": "호텔 체크아웃",
+    "locationKo": "일본 호텔 프런트",
+    "learningObjectiveKo": "체크아웃과 공항 택시 요청",
+    "label": "E29 · 호텔 체크아웃",
+    "duration": 122.083,
+    "allVideoStart": 3249.265,
+    "allVideoEnd": 3371.348,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 7.309, "duration": 7.309, "allVideoStart": 3249.265, "allVideoEnd": 3256.574 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 7.309, "end": 22.26, "duration": 14.951, "allVideoStart": 3256.574, "allVideoEnd": 3271.525 },
+      "teach": { "label": "한 줄씩 학습", "start": 22.26, "end": 93.959, "duration": 71.699, "allVideoStart": 3271.525, "allVideoEnd": 3343.224 },
+      "challenge": { "label": "자막 없이 도전", "start": 93.959, "end": 107.295, "duration": 13.336, "allVideoStart": 3343.224, "allVideoEnd": 3356.56 },
+      "again": { "label": "자연 속도 복습", "start": 107.295, "end": 122.083, "duration": 14.788, "allVideoStart": 3356.56, "allVideoEnd": 3371.348 }
+    }
+  },
+  {
+    "episodeId": "E30",
+    "titleKo": "귀국",
+    "locationKo": "일본 공항 출국층",
+    "learningObjectiveKo": "출국장 확인과 작별",
+    "label": "E30 · 귀국",
+    "duration": 119.758,
+    "allVideoStart": 3371.348,
+    "allVideoEnd": 3491.106,
+    "sections": {
+      "intro": { "label": "에피소드 소개", "start": 0.0, "end": 6.383, "duration": 6.383, "allVideoStart": 3371.348, "allVideoEnd": 3377.731 },
+      "listen": { "label": "전체 대화 · 자연 속도", "start": 6.383, "end": 20.957, "duration": 14.574, "allVideoStart": 3377.731, "allVideoEnd": 3392.305 },
+      "teach": { "label": "한 줄씩 학습", "start": 20.957, "end": 92.39, "duration": 71.433, "allVideoStart": 3392.305, "allVideoEnd": 3463.738 },
+      "challenge": { "label": "자막 없이 도전", "start": 92.39, "end": 105.348, "duration": 12.958, "allVideoStart": 3463.738, "allVideoEnd": 3476.696 },
+      "again": { "label": "자연 속도 복습", "start": 105.348, "end": 119.758, "duration": 14.41, "allVideoStart": 3476.696, "allVideoEnd": 3491.106 }
+    }
+  }
+]

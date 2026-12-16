@@ -1,0 +1,8 @@
+{
+  "name": "영어 배우기",
+  "description": "English repetition learning player for 5 learner languages (ko, vi, ja, es, zh). 300 core words with 1 universal native English YouTube video + realtime learner TTS, plus 30 travel dialogue episodes per language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

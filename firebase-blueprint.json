@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "User": {
+      "id": "string",
+      "name": "string",
+      "email": "string",
+      "avatar": "string",
+      "provider": "string",
+      "createdAt": "string",
+      "lastLoginAt": "string",
+      "lastCourseId": "string",
+      "lastUnitIndexMap": "object"
+    },
+    "UserProgress": {
+      "courseId": "string",
+      "progressMap": "object"
+    }
+  }
+}

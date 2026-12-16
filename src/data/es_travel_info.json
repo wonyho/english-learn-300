@@ -1,0 +1,38 @@
+{
+  "courseId": "es_travel",
+  "name": "스페인어 여행회화 300",
+  "lang": "es",
+  "youtubeId": "p3kJCMzRnL0",
+  "episodeCount": 30,
+  "unitCount": 120,
+  "allVideoFile": "Travel300_es_16x9.mp4",
+  "allVideoDuration": 3440.711,
+  "segmentKeys": [
+    "teachKo",
+    "teachTarget",
+    "words",
+    "slow",
+    "repeat"
+  ],
+  "segmentGuide": {
+    "teachKo": "한국어 대사 (의미 파악)",
+    "teachTarget": "스페인어 원어민 발음",
+    "words": "핵심 단어 분석 & 뜻",
+    "slow": "천천히 따라하기 (발음/강세)",
+    "repeat": "실전 속도 쉐도잉 반복"
+  },
+  "sectionKeys": [
+    "intro",
+    "listen",
+    "teach",
+    "challenge",
+    "again"
+  ],
+  "sectionGuide": {
+    "intro": "에피소드 소개",
+    "listen": "전체 대화 · 자연 속도",
+    "teach": "한 줄씩 학습",
+    "challenge": "자막 없이 도전",
+    "again": "자연 속도 복습"
+  }
+}

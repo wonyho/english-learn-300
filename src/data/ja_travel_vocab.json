@@ -1,0 +1,4202 @@
+[
+  {
+    "word_id": 1,
+    "korean": "나/저",
+    "target": "私 / 僕 / 俺",
+    "japanese": "私 / 僕 / 俺",
+    "pronunciation": "와타시 / 보쿠 / 오레",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "僕はさっき到着したよ。",
+      "ja": "僕はさっき到着したよ。",
+      "kr": "나 방금 도착했어."
+    }
+  },
+  {
+    "word_id": 2,
+    "korean": "너/당신",
+    "target": "あなた / 君 / お前",
+    "japanese": "あなた / 君 / お前",
+    "pronunciation": "아나타 / 키미 / 오마에",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "君、どこに行くの？",
+      "ja": "君、どこに行くの？",
+      "kr": "너 어디 가?"
+    }
+  },
+  {
+    "word_id": 3,
+    "korean": "우리",
+    "target": "私たち / 僕たち / 俺たち",
+    "japanese": "私たち / 僕たち / 俺たち",
+    "pronunciation": "와타시타치 / 보쿠타치 / 오레타치",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "私たち、遊びに行こう！",
+      "ja": "私たち、遊びに行こう！",
+      "kr": "우리 놀러 가자!"
+    }
+  },
+  {
+    "word_id": 4,
+    "korean": "그/그녀",
+    "target": "彼 / 彼女",
+    "japanese": "彼 / 彼女",
+    "pronunciation": "카레 / 카노죠",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "彼はとても優しい人だよ。",
+      "ja": "彼はとても優しい人だよ。",
+      "kr": "걔 엄청 순한 사람이야."
+    }
+  },
+  {
+    "word_id": 5,
+    "korean": "형/오빠",
+    "target": "お兄さん / 兄",
+    "japanese": "お兄さん / 兄",
+    "pronunciation": "오니산 / 아니",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "お兄さん、コーヒー飲む？",
+      "ja": "お兄さん、コーヒー飲む？",
+      "kr": "오빠, 커피 마실래?"
+    }
+  },
+  {
+    "word_id": 6,
+    "korean": "누나/언니",
+    "target": "お姉さん / 姉",
+    "japanese": "お姉さん / 姉",
+    "pronunciation": "오네산 / 아네",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "お姉さんはどこへそんなに早く行くの？",
+      "ja": "お姉さんはどこへそんなに早く行くの？",
+      "kr": "언니 어디를 그렇게 빨리 가?"
+    }
+  },
+  {
+    "word_id": 7,
+    "korean": "동생",
+    "target": "妹 / 弟 / 下の子",
+    "japanese": "妹 / 弟 / 下の子",
+    "pronunciation": "이모우토 / 오토우토 / 시타노코",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "これちょっと食べてみて。",
+      "ja": "これちょっと食べてみて。",
+      "kr": "동생아, 이것 좀 먹어봐."
+    }
+  },
+  {
+    "word_id": 8,
+    "korean": "아저씨/삼촌",
+    "target": "おじさん / おじ",
+    "japanese": "おじさん / おじ",
+    "pronunciation": "오지산 / 오지",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "おじさん、お元気ですか？",
+      "ja": "おじさん、お元気ですか？",
+      "kr": "아저씨, 잘 지내세요?"
+    }
+  },
+  {
+    "word_id": 9,
+    "korean": "아줌마/이모",
+    "target": "おばさん / おば",
+    "japanese": "おばさん / おば",
+    "pronunciation": "오바산 / 오바",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "おばさん、私に抹茶パフェを一つ売ってください。",
+      "ja": "おばさん、私に抹茶パフェを一つ売ってください。",
+      "kr": "막내 이모, 저한테 말차 파페 한 잔만 파세요."
+    }
+  },
+  {
+    "word_id": 10,
+    "korean": "할아버지",
+    "target": "おじいさん / 祖父",
+    "japanese": "おじいさん / 祖父",
+    "pronunciation": "오지이산 / 소후",
+    "category_id": 1,
+    "episodeId": "E01",
+    "ex": {
+      "target": "祖父は座ってお茶を飲んでいます。",
+      "ja": "祖父は座ってお茶を飲んでいます。",
+      "kr": "할아버지는 앉아서 차를 드시고 계셔."
+    }
+  },
+  {
+    "word_id": 11,
+    "korean": "할머니",
+    "target": "おばあさん / 祖母",
+    "japanese": "おばあさん / 祖母",
+    "pronunciation": "오바아산 / 소보",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "祖母の話す話は本当に面白い。",
+      "ja": "祖母の話す話は本当に面白い。",
+      "kr": "할머니가 이야기해 주시는 건 진짜 재밌어."
+    }
+  },
+  {
+    "word_id": 12,
+    "korean": "부모님",
+    "target": "両親 / 親",
+    "japanese": "両親 / 親",
+    "pronunciation": "료우신 / 오야",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "私の両親は田舎にいます。",
+      "ja": "私の両親は田舎にいます。",
+      "kr": "우리 부모님은 시골에 계셔."
+    }
+  },
+  {
+    "word_id": 13,
+    "korean": "선생님",
+    "target": "先生",
+    "japanese": "先生",
+    "pronunciation": "센세이",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "先生、こんにちは！",
+      "ja": "先生、こんにちは！",
+      "kr": "선생님(남) 안녕하세요!"
+    }
+  },
+  {
+    "word_id": 14,
+    "korean": "그들",
+    "target": "彼ら / あいつら",
+    "japanese": "彼ら / あいつら",
+    "pronunciation": "카레라 / 아이츠라",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "あいつらはみんな海に泳ぎに行ったよ。",
+      "ja": "あいつらはみんな海に泳ぎに行ったよ。",
+      "kr": "걔네들 전부 바다에 수영하러 갔어."
+    }
+  },
+  {
+    "word_id": 15,
+    "korean": "누구",
+    "target": "誰 / どなた",
+    "japanese": "誰 / どなた",
+    "pronunciation": "다레 / 도나타",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "誰が私を呼んだの？",
+      "ja": "誰が私を呼んだの？",
+      "kr": "누가 나 불렀어?"
+    }
+  },
+  {
+    "word_id": 16,
+    "korean": "모두",
+    "target": "みんな / 全部 / すべて",
+    "japanese": "みんな / 全部 / すべて",
+    "pronunciation": "민나 / 젠부 / 스베테",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "私は料理を全部食べてしまったよ。",
+      "ja": "私は料理を全部食べてしまったよ。",
+      "kr": "나 음식 싹 다 먹어버렸어."
+    }
+  },
+  {
+    "word_id": 17,
+    "korean": "이 사람",
+    "target": "この人 / こちらの方",
+    "japanese": "この人 / こちらの方",
+    "pronunciation": "코노히토 / 코치라노카타",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "この人は本当に親切だよ、知ってる？",
+      "ja": "この人は本当に親切だよ、知ってる？",
+      "kr": "이 사람 진짜 마음씨가 좋아, 알았지?"
+    }
+  },
+  {
+    "word_id": 18,
+    "korean": "저 사람",
+    "target": "あの人 / あの方",
+    "japanese": "あの人 / あの方",
+    "pronunciation": "아노히토 / 아노카타",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "あの人は見ると本当にマナーがないね。",
+      "ja": "あの人は見ると本当にマナーがないね。",
+      "kr": "저 사람 보면 참 예의가 없네."
+    }
+  },
+  {
+    "word_id": 19,
+    "korean": "이름",
+    "target": "名前 / お名前",
+    "japanese": "名前 / お名前",
+    "pronunciation": "나마에 / 오나마에",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "あなたの名前が何だか私に言ってみて？",
+      "ja": "あなたの名前が何だか私に言ってみて？",
+      "kr": "너 이름이 뭔지 나한테 말해봐."
+    }
+  },
+  {
+    "word_id": 20,
+    "korean": "성",
+    "target": "苗字 / 姓",
+    "japanese": "苗字 / 姓",
+    "pronunciation": "묘우지 / 세이",
+    "category_id": 1,
+    "episodeId": "E02",
+    "ex": {
+      "target": "あなたの苗字は佐藤さんですか？",
+      "ja": "あなたの苗字は佐藤さんですか？",
+      "kr": "너 성이 사토 씨야?"
+    }
+  },
+  {
+    "word_id": 21,
+    "korean": "하다",
+    "target": "する / やる",
+    "japanese": "する / やる",
+    "pronunciation": "스루 / 야루",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "今日あなたは何をするの？",
+      "ja": "今日あなたは何をするの？",
+      "kr": "너 오늘 뭐 해?"
+    }
+  },
+  {
+    "word_id": 22,
+    "korean": "가다",
+    "target": "行く / 向かう",
+    "japanese": "行く / 向かう",
+    "pronunciation": "이쿠 / 무카우",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "早く行こう、今遅れちゃうよ！",
+      "ja": "早く行こう、今遅れちゃうよ！",
+      "kr": "빨리 가자, 지금 늦겠어!"
+    }
+  },
+  {
+    "word_id": 23,
+    "korean": "오다",
+    "target": "来る / 到着する",
+    "japanese": "来る / 到着する",
+    "pronunciation": "쿠루 / 토우챠쿠스루",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "私の家に遊びに来てね。",
+      "ja": "私の家に遊びに来てね。",
+      "kr": "우리 집에 놀러 와."
+    }
+  },
+  {
+    "word_id": 24,
+    "korean": "먹다",
+    "target": "食べる / 食う",
+    "japanese": "食べる / 食う",
+    "pronunciation": "타베루 / 쿠우",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "友達よ、ご飯を食べよう！",
+      "ja": "友達よ、ご飯を食べよう！",
+      "kr": "친구야 밥 먹자!"
+    }
+  },
+  {
+    "word_id": 25,
+    "korean": "마시다",
+    "target": "飲む",
+    "japanese": "飲む",
+    "pronunciation": "노무",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "緑茶飲む？私が奢るよ。",
+      "ja": "緑茶飲む？私が奢るよ。",
+      "kr": "녹차 마실래? 내가 쏠게."
+    }
+  },
+  {
+    "word_id": 26,
+    "korean": "말하다",
+    "target": "話す / 言う",
+    "japanese": "話す / 言う",
+    "pronunciation": "하나스 / 이우",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "嘘ばかり言っているね、信じないよ。",
+      "ja": "嘘ばかり言っているね、信じないよ。",
+      "kr": "거짓말만 하네, 안 믿어."
+    }
+  },
+  {
+    "word_id": 27,
+    "korean": "듣다",
+    "target": "聞く / 聴く",
+    "japanese": "聞く / 聴く",
+    "pronunciation": "키쿠 / 키쿠",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "三味線の演歌を聴く？",
+      "ja": "三味線の演歌を聴く？",
+      "kr": "샤미센 엔카 들을래?"
+    }
+  },
+  {
+    "word_id": 28,
+    "korean": "보다",
+    "target": "見る / 観る",
+    "japanese": "見る / 観る",
+    "pronunciation": "미루 / 미루",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "この映画を見たら本当に面白いよ、いい？",
+      "ja": "この映画を見たら本当に面白いよ、いい？",
+      "kr": "이 영화 보면 엄청 재밌어, 알았지?"
+    }
+  },
+  {
+    "word_id": 29,
+    "korean": "읽다",
+    "target": "読む",
+    "japanese": "読む",
+    "pronunciation": "요무",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "この本を読むのは完全に朝飯前だよ。",
+      "ja": "この本を読むのは完全に朝飯前だよ。",
+      "kr": "이 책 읽는 건 완전 식은 죽 먹기야."
+    }
+  },
+  {
+    "word_id": 30,
+    "korean": "쓰다",
+    "target": "書く / 記入する",
+    "japanese": "書く / 記入する",
+    "pronunciation": "카쿠 / 키뉴우스루",
+    "category_id": 1,
+    "episodeId": "E03",
+    "ex": {
+      "target": "ここに名前を書いてね、いい？",
+      "ja": "ここに名前を書いてね、いい？",
+      "kr": "여기 이름 좀 써줘, 알았지?"
+    }
+  },
+  {
+    "word_id": 31,
+    "korean": "배우다",
+    "target": "学ぶ / 習う",
+    "japanese": "学ぶ / 習う",
+    "pronunciation": "마나부 / 나라우",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私は今、日本語を学んでいるよ。",
+      "ja": "私は今、日本語を学んでいるよ。",
+      "kr": "나 지금 일본어 배우고 있어."
+    }
+  },
+  {
+    "word_id": 32,
+    "korean": "알다",
+    "target": "知る / 分かる",
+    "japanese": "知る / 分かる",
+    "pronunciation": "시루 / 와카루",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私はそのことをもう知っているよ。",
+      "ja": "私はそのことをもう知っているよ。",
+      "kr": "나 그 일 벌써 알고 있어."
+    }
+  },
+  {
+    "word_id": 33,
+    "korean": "모르다",
+    "target": "知らない / 分からない",
+    "japanese": "知らない / 分からない",
+    "pronunciation": "시라나이 / 와카라나이",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私は本当に何も全く知らない。",
+      "ja": "私は本当に何も全く知らない。",
+      "kr": "나 진짜 아무것도 전혀 몰라."
+    }
+  },
+  {
+    "word_id": 34,
+    "korean": "원하다",
+    "target": "欲しい / 望む",
+    "japanese": "欲しい / 望む",
+    "pronunciation": "호시이 / 노조무",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私は豚骨ラーメンが本当に食べたいな。",
+      "ja": "私は豚骨ラーメンが本当に食べたいな。",
+      "kr": "나 돈코츠 라멘 진짜 먹고 싶다."
+    }
+  },
+  {
+    "word_id": 35,
+    "korean": "사랑하다",
+    "target": "愛する / 大切にする",
+    "japanese": "愛する / 大切にする",
+    "pronunciation": "아이스루 / 타이세츠니스루",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私はあなたを本当にめちゃくちゃ愛しているよ。",
+      "ja": "私はあなたを本当にめちゃくちゃ愛しているよ。",
+      "kr": "나 너 진짜 엄청나게 사랑해."
+    }
+  },
+  {
+    "word_id": 36,
+    "korean": "좋아하다",
+    "target": "好きだ / 好む",
+    "japanese": "好きだ / 好む",
+    "pronunciation": "스키다 / 코노무",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私は和歌山の果物を食べるのが本当に好きだよ。",
+      "ja": "私は和歌山の果物を食べるのが本当に好きだよ。",
+      "kr": "나 일본 과일 먹는 거 정말 좋아해."
+    }
+  },
+  {
+    "word_id": 37,
+    "korean": "살다",
+    "target": "生きる / 住む",
+    "japanese": "生きる / 住む",
+    "pronunciation": "이키루 / 스무",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "私は京都に住んで長いよ。",
+      "ja": "私は京都に住んで長いよ。",
+      "kr": "나 교토에 산 지 오래됐어."
+    }
+  },
+  {
+    "word_id": 38,
+    "korean": "있다 (존재)",
+    "target": "ある / いる",
+    "japanese": "ある / いる",
+    "pronunciation": "아루 / 이루",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "ここにラムネは売っていますか？",
+      "ja": "ここにラムネは売っていますか？",
+      "kr": "여기 라무네 팔아요?"
+    }
+  },
+  {
+    "word_id": 39,
+    "korean": "없다",
+    "target": "ない / いない",
+    "japanese": "ない / いない",
+    "pronunciation": "ナイ / 이나이",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "大したことないよ、友達よ。",
+      "ja": "大したことないよ、友達よ。",
+      "kr": "별거 아냐 친구야."
+    }
+  },
+  {
+    "word_id": 40,
+    "korean": "자다",
+    "target": "寝る / 眠る",
+    "japanese": "寝る / 眠る",
+    "pronunciation": "네루 / 네무루",
+    "category_id": 2,
+    "episodeId": "E04",
+    "ex": {
+      "target": "もう寝よう、本当に遅い夜だ。",
+      "ja": "もう寝よう、本当に遅い夜だ。",
+      "kr": "잠이나 자자, 진짜 늦은 밤이다."
+    }
+  },
+  {
+    "word_id": 41,
+    "korean": "일어나다",
+    "target": "起きる / 起床する",
+    "japanese": "起きる / 起床する",
+    "pronunciation": "오키루 / 키쇼우스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "早く起きて、太陽が昇ったよ！",
+      "ja": "早く起きて、太陽が昇ったよ！",
+      "kr": "얼른 일어나, 해 떴다!"
+    }
+  },
+  {
+    "word_id": 42,
+    "korean": "일하다",
+    "target": "働く / 用事をする",
+    "japanese": "働く / 用事をする",
+    "pronunciation": "하타라쿠 / 요우지오스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "私は今、家事をするので忙しいよ。",
+      "ja": "私は今、家事をするので忙しいよ。",
+      "kr": "나 지금 집안일 하느라 바빠."
+    }
+  },
+  {
+    "word_id": 43,
+    "korean": "사다",
+    "target": "買う / 購入하는",
+    "japanese": "買う / 購入하는",
+    "pronunciation": "카우 / 코우뉴우스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "私の代わりにこのパンを買ってね、いい？",
+      "ja": "私の代わりにこのパンを買ってね、いい？",
+      "kr": "나 대신 이 빵 좀 사줘, 알았지?"
+    }
+  },
+  {
+    "word_id": 44,
+    "korean": "팔다",
+    "target": "売る / 販売する",
+    "japanese": "売る / 販売する",
+    "pronunciation": "우루 / 한바이스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "このお店は料理を結構美味しく売っているね。",
+      "ja": "このお店は料理を結構美味しく売っているね。",
+      "kr": "이 가게 음식 꽤 맛있게 파네."
+    }
+  },
+  {
+    "word_id": 45,
+    "korean": "묻다",
+    "target": "尋ねる / 質問する",
+    "japanese": "尋ねる / 質問する",
+    "pronunciation": "타즈네루 / 시츠몬스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "これ一つだけちょっと聞いてみるね、いい？",
+      "ja": "これ一つだけちょっと聞いてみるね、いい？",
+      "kr": "나 이거 하나만 잠깐 물어볼게, 응?"
+    }
+  },
+  {
+    "word_id": 46,
+    "korean": "대답하다",
+    "target": "答える / 返事をする",
+    "japanese": "答える / 返事をする",
+    "pronunciation": "코타에루 / 헨지오스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "どうして私の言葉に返事をしないの？",
+      "ja": "どうして私の言葉に返事をしないの？",
+      "kr": "너 왜 내 말에 대답을 안 해?"
+    }
+  },
+  {
+    "word_id": 47,
+    "korean": "걷다",
+    "target": "歩く / 歩行する",
+    "japanese": "歩く / 歩行する",
+    "pronunciation": "아루쿠 / 호코우스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "私たち一緒に市場まで歩いて行こう、いい？",
+      "ja": "私たち一緒に市場まで歩いて行こう、いい？",
+      "kr": "우리 같이 시장까지 걸어가자, 오케이?"
+    }
+  },
+  {
+    "word_id": 48,
+    "korean": "뛰다",
+    "target": "走る / 運転する",
+    "japanese": "走る / 運転する",
+    "pronunciation": "하시루 / 운텐스루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "早く走って、もうすぐ雨が降るよ！",
+      "ja": "早く走って、もうすぐ雨が降るよ！",
+      "kr": "야 빨리 뛰어, 곧 비 오겠다!"
+    }
+  },
+  {
+    "word_id": 49,
+    "korean": "기다리다",
+    "target": "待つ",
+    "japanese": "待つ",
+    "pronunciation": "마츠",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "本当に少しだけ私を待ってね、いい？",
+      "ja": "本当に少しだけ私を待ってね、いい？",
+      "kr": "나 진짜 조금만 기다려줘, 알았지?"
+    }
+  },
+  {
+    "word_id": 50,
+    "korean": "주다",
+    "target": "与える / くれる",
+    "japanese": "与える / くれる",
+    "pronunciation": "아타에루 / 쿠레루",
+    "category_id": 2,
+    "episodeId": "E05",
+    "ex": {
+      "target": "私に氷水を一杯だけください。",
+      "ja": "私に氷水を一杯だけください。",
+      "kr": "나 얼음물 한 잔만 좀 주세요."
+    }
+  },
+  {
+    "word_id": 51,
+    "korean": "받다",
+    "target": "受け取る / もらう",
+    "japanese": "受け取る / もらう",
+    "pronunciation": "우케토루 / 모라우",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "あなたは私が送ったプレゼントを受け取った？",
+      "ja": "あなたは私が送ったプレゼントを受け取った？",
+      "kr": "너 내가 보낸 선물 받았어?"
+    }
+  },
+  {
+    "word_id": 52,
+    "korean": "오르다",
+    "target": "乗る / 上がる",
+    "japanese": "乗る / 上がる",
+    "pronunciation": "노루 / 아가루",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "車に乗って、私たち京都へ行こう。",
+      "ja": "車に乗って、私たち京都へ行こう。",
+      "kr": "차에 타, 우리 교토 가게."
+    }
+  },
+  {
+    "word_id": 53,
+    "korean": "내려오다",
+    "target": "降りる / 下る",
+    "japanese": "降りる / 下る",
+    "pronunciation": "오리루 / 쿠다루",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "屋形船に降りてみて、私を信じて。",
+      "ja": "屋形船に降りてみて、私を信じて。",
+      "kr": "나룻배로 내려와 봐, 내가 젓는 거 보여줄게."
+    }
+  },
+  {
+    "word_id": 54,
+    "korean": "씻다",
+    "target": "洗う",
+    "japanese": "洗う",
+    "pronunciation": "아라우",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "手を綺麗に洗ってからご飯を食べよう。",
+      "ja": "手を綺麗に洗ってからご飯を食べよう。",
+      "kr": "손 깨끗이 씻고 밥 먹자."
+    }
+  },
+  {
+    "word_id": 55,
+    "korean": "입다/신다",
+    "target": "着る / 履く",
+    "japanese": "着る / 履く",
+    "pronunciation": "키루 / 하쿠",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "浴衣を着て写真を撮ると本当に綺麗だよ。",
+      "ja": "浴衣を着て写真を撮ると本当に綺麗だよ。",
+      "kr": "유카타 전통의상 입고 사진 찍으면 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 56,
+    "korean": "열다",
+    "target": "開ける / 開く",
+    "japanese": "開ける / 開く",
+    "pronunciation": "아케루 / 히라쿠",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "ドアを開けてみて、暑くて死にそうだよ。",
+      "ja": "ドアを開けてみて、暑くて死にそうだよ。",
+      "kr": "문 좀 열어봐, 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 57,
+    "korean": "닫다",
+    "target": "閉める / 閉じる",
+    "japanese": "閉める / 閉じる",
+    "pronunciation": "시메루 / 토지루",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "ドアを閉めて、風が本当に凄いわ。",
+      "ja": "ドアを閉めて、風が本当に凄いわ。",
+      "kr": "문 좀 닫아줘, 바람 장난 아니다."
+    }
+  },
+  {
+    "word_id": 58,
+    "korean": "시작하다",
+    "target": "始まる / 始める",
+    "japanese": "始まる / 始める",
+    "pronunciation": "하지마루 / 하지메루",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "もう勉強を始めよう、妹よ。",
+      "ja": "もう勉強を始めよう、妹よ。",
+      "kr": "동생아 이제 공부 시작하자."
+    }
+  },
+  {
+    "word_id": 59,
+    "korean": "끝나다",
+    "target": "終わる",
+    "japanese": "終わる",
+    "pronunciation": "오와루",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "この件はここで終わらせるんだよ、いい？",
+      "ja": "この件はここで終わらせるんだよ、いい？",
+      "kr": "이 일은 여기서 끝내는 거다, 알았지?"
+    }
+  },
+  {
+    "word_id": 60,
+    "korean": "쉬다",
+    "target": "休む / 休憩する",
+    "japanese": "休む / 休憩する",
+    "pronunciation": "야스무 / 큐우케이스루",
+    "category_id": 2,
+    "episodeId": "E06",
+    "ex": {
+      "target": "とても疲れた、座って少し休もう。",
+      "ja": "とても疲れた、座って少し休もう。",
+      "kr": "너무 피곤해, 앉아서 잠깐 쉬자."
+    }
+  },
+  {
+    "word_id": 61,
+    "korean": "운전하다",
+    "target": "運転する",
+    "japanese": "運転する",
+    "pronunciation": "운텐스루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "あの兄さんは自動車を本当に速く運転するね。",
+      "ja": "あの兄さんは自動車を本当に速く運転するね。",
+      "kr": "그 형 자동차를 정말 빨리 모네."
+    }
+  },
+  {
+    "word_id": 62,
+    "korean": "요리하다",
+    "target": "料理する",
+    "japanese": "料理する",
+    "pronunciation": "료우리스루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私のお母さんは料理が本当にとても上手だよ。",
+      "ja": "私のお母さんは料理が本当にとても上手だよ。",
+      "kr": "우리 엄마 요리 진짜 완전 잘하셔."
+    }
+  },
+  {
+    "word_id": 63,
+    "korean": "방문하다",
+    "target": "訪ねる / 訪問する",
+    "japanese": "訪ねる / 訪問する",
+    "pronunciation": "타즈네루 / 호우몬스루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私は田舎に下りて祖父母にお会いするつもりだ。",
+      "ja": "私は田舎に下りて祖父母にお会いするつもりだ。",
+      "kr": "나 시골 내려가서 조부모님 뵈려고."
+    }
+  },
+  {
+    "word_id": 64,
+    "korean": "잊다",
+    "target": "忘れる",
+    "japanese": "忘れる",
+    "pronunciation": "와스레루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私は名前をすっかり忘れてしまったよ。",
+      "ja": "私は名前をすっかり忘れてしまったよ。",
+      "kr": "나 이름을 까맣게 잊어버렸어."
+    }
+  },
+  {
+    "word_id": 65,
+    "korean": "기억하다",
+    "target": "覚えている",
+    "japanese": "覚えている",
+    "pronunciation": "오보에테이루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私は病院がここから本当にすぐ近くにあるのを覚えているよ。",
+      "ja": "私は病院がここから本当にすぐ近くにあるのを覚えているよ。",
+      "kr": "나 병원이 여기 바로 가까이에 있는 거 기억해."
+    }
+  },
+  {
+    "word_id": 66,
+    "korean": "찾다",
+    "target": "探す / 見つける",
+    "japanese": "探す / 見つける",
+    "pronunciation": "사가스 / 미츠케루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私は今、家の鍵を探しているよ。",
+      "ja": "私は今、家の鍵を探しているよ。",
+      "kr": "나 지금 집 열쇠 찾고 있어."
+    }
+  },
+  {
+    "word_id": 67,
+    "korean": "필요하다",
+    "target": "必要だ / 要る",
+    "japanese": "必要だ / 要る",
+    "pronunciation": "히츠요우다 / 이루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私は市場に行くためのお金が少しだけ必要だよ。",
+      "ja": "私は市場に行くためのお金が少しだけ必要だよ。",
+      "kr": "나 시장 가게 돈 조금만 필요해."
+    }
+  },
+  {
+    "word_id": 68,
+    "korean": "사용할 수 있다",
+    "target": "使える",
+    "japanese": "使える",
+    "pronunciation": "츠카에루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "これは使うのにとても悪くないね。",
+      "ja": "これは使うのにとても悪くないね。",
+      "kr": "이거 쓰기 아주 괜찮네."
+    }
+  },
+  {
+    "word_id": 69,
+    "korean": "~해야 한다",
+    "target": "〜しなければならない",
+    "japanese": "〜しなければならない",
+    "pronunciation": "〜시나케레바나라나이",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "私は今すぐ田舎に行かなければならない。",
+      "ja": "私は今すぐ田舎に行かなければならない。",
+      "kr": "나 지금 당장 시골 가야 해."
+    }
+  },
+  {
+    "word_id": 70,
+    "korean": "초대하다",
+    "target": "招待する",
+    "japanese": "招待する",
+    "pronunciation": "쇼우타이스루",
+    "category_id": 3,
+    "episodeId": "E07",
+    "ex": {
+      "target": "兄さん、お姉さん、緑茶をどうぞ。",
+      "ja": "兄さん、お姉さん、緑茶をどうぞ。",
+      "kr": "형, 누나, 녹차 드세요."
+    }
+  },
+  {
+    "word_id": 71,
+    "korean": "가져오다",
+    "target": "持って来る",
+    "japanese": "持って来る",
+    "pronunciation": "모테쿠루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "ここにアイスミルクコーヒーを一杯だけ持ってきてください。",
+      "ja": "ここにアイスミルクコーヒーを一杯だけ持ってきてください。",
+      "kr": "여기 아이스 밀크커피 한 잔만 가져다주세요."
+    }
+  },
+  {
+    "word_id": 72,
+    "korean": "가져가다",
+    "target": "持って行く",
+    "japanese": "持って行く",
+    "pronunciation": "모테이쿠",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "これ、どこに持って行くの、妹よ？",
+      "ja": "これ、どこに持って行くの、妹よ？",
+      "kr": "동생아 이거 어디로 가져가는 거야?"
+    }
+  },
+  {
+    "word_id": 73,
+    "korean": "바꾸다",
+    "target": "変える / 交換する",
+    "japanese": "変える / 交換する",
+    "pronunciation": "카에루 / 코우칸스루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "この服をちょっと交換させてね、いい？",
+      "ja": "この服をちょっと交換させてね、いい？",
+      "kr": "나 이 옷 좀 바꾸게 해줘, 응?"
+    }
+  },
+  {
+    "word_id": 74,
+    "korean": "빌리다",
+    "target": "借りる",
+    "japanese": "借りる",
+    "pronunciation": "카리루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "お小遣いをちょっと少しだけ貸してみて。",
+      "ja": "お小遣いをちょっと少しだけ貸してみて。",
+      "kr": "쓸 돈 좀 잠깐만 빌려줘봐."
+    }
+  },
+  {
+    "word_id": 75,
+    "korean": "돌려주다",
+    "target": "返す",
+    "japanese": "返す",
+    "pronunciation": "카에스",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "後でお金を必ず返すからね、いい？",
+      "ja": "後でお金を必ず返すからね、いい？",
+      "kr": "나중에 돈 꼭 돌려줄게, 알았지?"
+    }
+  },
+  {
+    "word_id": 76,
+    "korean": "머무르다",
+    "target": "泊まる / 残る",
+    "japanese": "泊まる / 残る",
+    "pronunciation": "토마루 / 노코루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "友達よ、泊まっていきなよ、ご飯も食べて。",
+      "ja": "友達よ、泊まっていきなよ、ご飯も食べて。",
+      "kr": "친구야 자고 가라, 밥도 먹고."
+    }
+  },
+  {
+    "word_id": 77,
+    "korean": "싸우다",
+    "target": "喧嘩する",
+    "japanese": "喧嘩する",
+    "pronunciation": "켄카스루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "あいつらは騒がしく大きく喧嘩しているね。",
+      "ja": "あいつらは騒がしく大きく喧嘩しているね。",
+      "kr": "걔네들 시끄럽게 크게 싸우고 있네."
+    }
+  },
+  {
+    "word_id": 78,
+    "korean": "돕다",
+    "target": "手伝う / 助ける",
+    "japanese": "手伝う / 助ける",
+    "pronunciation": "테츠다우 / 타스케루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "私が猫を探すのをちょっと手伝ってください。",
+      "ja": "私が猫を探すのをちょっと手伝ってください。",
+      "kr": "나 고양이 찾는 것 좀 도와줘요."
+    }
+  },
+  {
+    "word_id": 79,
+    "korean": "축하하다",
+    "target": "祝う / お祝いする",
+    "japanese": "祝う / お祝いする",
+    "pronunciation": "いわう / 오이와이스루",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "兄さん、お姉さん、ご結婚おめでとう！",
+      "ja": "兄さん、お姉さん、ご結婚おめでとう！",
+      "kr": "형, 누나 결혼 축하해!"
+    }
+  },
+  {
+    "word_id": 80,
+    "korean": "감사하다",
+    "target": "感謝する / ありがとう",
+    "japanese": "感謝する / ありがとう",
+    "pronunciation": "칸샤스루 / 감사합니다",
+    "category_id": 3,
+    "episodeId": "E08",
+    "ex": {
+      "target": "友達よ、本当にもの凄くありがとう、知ってる？",
+      "ja": "友達よ、本当にもの凄くありがとう、知ってる？",
+      "kr": "친구야 진짜 엄청 고마워, 알지?"
+    }
+  },
+  {
+    "word_id": 81,
+    "korean": "웃다",
+    "target": "笑う / 微笑む",
+    "japanese": "笑う / 微笑む",
+    "pronunciation": "와라우 / 호호에무",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "ちょっと笑ってみて、写真がとてもよく撮れているよ。",
+      "ja": "ちょっと笑ってみて、写真がとてもよく撮れているよ。",
+      "kr": "좀 웃어봐, 사진 되게 잘 나온다."
+    }
+  },
+  {
+    "word_id": 82,
+    "korean": "울다",
+    "target": "泣く",
+    "japanese": "泣く",
+    "pronunciation": "나쿠",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "あなたはどうしてそんなに寂しそうに泣いているの？",
+      "ja": "あなたはどうしてそんなに寂しそうに泣いているの？",
+      "kr": "너 왜 그렇게 쓸쓸하게 울고 있어?"
+    }
+  },
+  {
+    "word_id": 83,
+    "korean": "생각하다",
+    "target": "思う / 考える",
+    "japanese": "思う / 考える",
+    "pronunciation": "오모우 / 칸가에루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "私の考えではこの件は合っていると思うよ。",
+      "ja": "私の考えではこの件は合っていると思うよ。",
+      "kr": "내 생각에 이 일은 맞는 것 같아."
+    }
+  },
+  {
+    "word_id": 84,
+    "korean": "믿다",
+    "target": "信じる",
+    "japanese": "信じる",
+    "pronunciation": "신지루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "私はあなたが良いことを成し遂げると信じているよ。",
+      "ja": "私はあなたが良いことを成し遂げると信じているよ。",
+      "kr": "난 네가 좋은 일 해낼 거라 믿어."
+    }
+  },
+  {
+    "word_id": 85,
+    "korean": "꿈꾸다",
+    "target": "夢を見る",
+    "japanese": "夢を見る",
+    "pronunciation": "유메오미루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "昨日の夜にもの凄く大きな夢を見たよ。",
+      "ja": "昨日の夜にもの凄く大きな夢を見たよ。",
+      "kr": "어젯밤에 엄청 큰 꿈을 꿨어."
+    }
+  },
+  {
+    "word_id": 86,
+    "korean": "걱정하다",
+    "target": "心配する",
+    "japanese": "心配する",
+    "pronunciation": "신파이스루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "あまり心配しないで、私がいいるじゃない。",
+      "ja": "あまり心配しないで、私がいいるじゃない。",
+      "kr": "너무 걱정하지 마, 내가 있잖아."
+    }
+  },
+  {
+    "word_id": 87,
+    "korean": "약속하다",
+    "target": "約束する",
+    "japanese": "約束する",
+    "pronunciation": "야쿠소쿠스루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "約束したなら今すぐ守らなければならないよ、いい？",
+      "ja": "約束したなら今すぐ守らなければならないよ、いい？",
+      "kr": "약속했으면 당장 지켜야 한다, 알았지?"
+    }
+  },
+  {
+    "word_id": 88,
+    "korean": "후회하다",
+    "target": "後悔する",
+    "japanese": "後悔する",
+    "pronunciation": "코우카이스루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "私は昨日のことを本当にとても後悔しているよ。",
+      "ja": "私は昨日のことを本当にとても後悔しているよ。",
+      "kr": "나 어제 일 진짜 많이 후회해."
+    }
+  },
+  {
+    "word_id": 89,
+    "korean": "놀라다",
+    "target": "驚く / びっくりする",
+    "japanese": "驚く / びっくりする",
+    "pronunciation": "오도러쿠 / 빗쿠리스루",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "私を本当にびっくりさせたね、これは一体何事なの？",
+      "ja": "私を本当にびっくりさせたね、これは一体何事なの？",
+      "kr": "나 깜짝 놀랐잖아, 이게 대체 무슨 일이야?"
+    }
+  },
+  {
+    "word_id": 90,
+    "korean": "행복하다",
+    "target": "幸せだ",
+    "japanese": "幸せだ",
+    "pronunciation": "시아와세다",
+    "category_id": 3,
+    "episodeId": "E09",
+    "ex": {
+      "target": "私たちの家族は本当に幸せに暮らしているよ。",
+      "ja": "私たちの家族は本当に幸せに暮らしているよ。",
+      "kr": "우리 가족은 진짜 행복하게 잘 살아."
+    }
+  },
+  {
+    "word_id": 91,
+    "korean": "피곤하다",
+    "target": "疲れる / 疲弊する",
+    "japanese": "疲れる / 疲弊する",
+    "pronunciation": "츠카레루 / 히헤이스루",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "私は今日、体に力が全く入らないほど疲れているよ。",
+      "ja": "私は今日、体に力が全く入らないほど疲れているよ。",
+      "kr": "나 오늘 온몸이 너무 피곤해."
+    }
+  },
+  {
+    "word_id": 92,
+    "korean": "아프다",
+    "target": "痛い",
+    "japanese": "痛い",
+    "pronunciation": "이타이",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "私はお腹が空いてお腹が全部痛いよ。",
+      "ja": "私はお腹が空いてお腹が全部痛いよ。",
+      "kr": "나 배고파서 배가 다 아프네."
+    }
+  },
+  {
+    "word_id": 93,
+    "korean": "결혼하다",
+    "target": "結婚する",
+    "japanese": "結婚する",
+    "pronunciation": "켓콘스루",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "私たちは来月、結婚するよ。",
+      "ja": "私たちは来月、結婚するよ。",
+      "kr": "우리 다음 달에 결혼해."
+    }
+  },
+  {
+    "word_id": 94,
+    "korean": "이혼하다",
+    "target": "離婚する",
+    "japanese": "離婚する",
+    "pronunciation": "리콘스루",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "あの二人が離婚したのは本当に悲しいことだ。",
+      "ja": "あの二人が離婚したのは本当に悲しいことだ。",
+      "kr": "그 두 사람 갈라선 건 참 슬픈 일이야."
+    }
+  },
+  {
+    "word_id": 95,
+    "korean": "태어나다",
+    "target": "生まれる",
+    "japanese": "生まれる",
+    "pronunciation": "우마레루",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "私は京都で生まれたよ。",
+      "ja": "私は京都で生まれたよ。",
+      "kr": "나 교토에서 태어났어."
+    }
+  },
+  {
+    "word_id": 96,
+    "korean": "죽다",
+    "target": "死ぬ",
+    "japanese": "死ぬ",
+    "pronunciation": "시누",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "隣の家の犬が死んでいたよ。",
+      "ja": "隣の家の犬が死んでいたよ。",
+      "kr": "옆집 개 죽었더라."
+    }
+  },
+  {
+    "word_id": 97,
+    "korean": "잃어버리다",
+    "target": "無くす",
+    "japanese": "無くす",
+    "pronunciation": "나쿠스",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "私はバッグを無くしてしまったよ。",
+      "ja": "私はバッグを無くしてしまったよ。",
+      "kr": "나 가방 잃어버렸어."
+    }
+  },
+  {
+    "word_id": 98,
+    "korean": "이기다",
+    "target": "勝つ",
+    "japanese": "勝つ",
+    "pronunciation": "카츠",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "今回の試合は私たちのチームが確実に勝つよ！",
+      "ja": "今回の試合は私たちのチームが確実に勝つよ！",
+      "kr": "이번 경기는 우리 팀이 확실히 이겨!"
+    }
+  },
+  {
+    "word_id": 99,
+    "korean": "지다",
+    "target": "負ける",
+    "japanese": "負ける",
+    "pronunciation": "마케루",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "カードをしてお金をすべて失ってしまったよ。",
+      "ja": "カードをしてお金をすべて失ってしまったよ。",
+      "kr": "카드 치다가 돈을 싹 다 잃었어."
+    }
+  },
+  {
+    "word_id": 100,
+    "korean": "미안하다",
+    "target": "ごめんなさい / すみません",
+    "japanese": "ごめんなさい / すみません",
+    "pronunciation": "고멘나사이 / 스미마센",
+    "category_id": 4,
+    "episodeId": "E10",
+    "ex": {
+      "target": "ごめんね友達よ、私が遅れたね。",
+      "ja": "ごめんね友達よ、私が遅れたね。",
+      "kr": "미안해 친구야, 내가 늦었네."
+    }
+  },
+  {
+    "word_id": 101,
+    "korean": "집",
+    "target": "家",
+    "japanese": "家",
+    "pronunciation": "이에",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "私たちの家は川の近くだから完全に涼しいよ。",
+      "ja": "私たちの家は川の近くだから完全に涼しいよ。",
+      "kr": "우리 집은 강 근처라 완전 시원해."
+    }
+  },
+  {
+    "word_id": 102,
+    "korean": "학교",
+    "target": "学校",
+    "japanese": "学校",
+    "pronunciation": "가코우",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "君たちの学校は本当にものすごく大きいね。",
+      "ja": "君たちの学校は本当にものすごく大きいね。",
+      "kr": "너네 학교 진짜 엄청나게 크다."
+    }
+  },
+  {
+    "word_id": 103,
+    "korean": "시장",
+    "target": "市場",
+    "japanese": "市場",
+    "pronunciation": "이치바",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "祇園の古い町並みに行くと本当にとても面白いよ。",
+      "ja": "祇園の古い町並みに行くと本当にとても面白いよ。",
+      "kr": "기온 옛 거리 가면 진짜 아주 재밌어."
+    }
+  },
+  {
+    "word_id": 104,
+    "korean": "식당",
+    "target": "食堂 / 店",
+    "japanese": "食堂 / 店",
+    "pronunciation": "쇼쿠도우 / 미세",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "この食堂はラーメンを結構美味しく売っているね。",
+      "ja": "この食堂はラーメンを結構美味しく売っているね。",
+      "kr": "이 식당 라멘 꽤 맛있게 파네."
+    }
+  },
+  {
+    "word_id": 105,
+    "korean": "음식",
+    "target": "料理 / 食べ物",
+    "japanese": "料理 / 食べ物",
+    "pronunciation": "료우리 / 타베모노",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "関西の料理は出汁が利いていて食べやすいよ。",
+      "ja": "関西の料理は出汁が利いていて食べやすいよ。",
+      "kr": "간사이 음식은 다시가 잘 우러나서 먹기 좋아."
+    }
+  },
+  {
+    "word_id": 106,
+    "korean": "물",
+    "target": "水",
+    "japanese": "水",
+    "pronunciation": "미즈",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "冷たい氷水を一杯ちょうだい。",
+      "ja": "冷たい氷水を一杯ちょうだい。",
+      "kr": "시원한 얼음물 한 잔 줘봐."
+    }
+  },
+  {
+    "word_id": 107,
+    "korean": "돈",
+    "target": "お金",
+    "japanese": "お金",
+    "pronunciation": "오카네",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "私はお小遣いが本当に全部なくなって一銭もないよ。",
+      "ja": "私はお小遣いが本当に全部なくなって一銭もないよ。",
+      "kr": "나 용돈 진짜 다 떨어지고 한 푼도 없어."
+    }
+  },
+  {
+    "word_id": 108,
+    "korean": "시간",
+    "target": "時間",
+    "japanese": "時間",
+    "pronunciation": "지칸",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "だらだらと時間を過ごしている暇はないよ。",
+      "ja": "だらだらと時間を過ごしている暇はないよ。",
+      "kr": "빈둥거리며 시간 보낼 틈 없어."
+    }
+  },
+  {
+    "word_id": 109,
+    "korean": "나라",
+    "target": "国",
+    "japanese": "国",
+    "pronunciation": "쿠니",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "日本は本当にとても美しいね、知ってる？",
+      "ja": "日本は本当にとても美しいね、知ってる？",
+      "kr": "일본 진짜 엄청 아름답다, 알지?"
+    }
+  },
+  {
+    "word_id": 110,
+    "korean": "도시",
+    "target": "都市",
+    "japanese": "都市",
+    "pronunciation": "토시",
+    "category_id": 4,
+    "episodeId": "E11",
+    "ex": {
+      "target": "京都市は本当にとても面白いよ。",
+      "ja": "京都市は本当にとても面白いよ。",
+      "kr": "교토시 진짜 엄청 재밌어."
+    }
+  },
+  {
+    "word_id": 111,
+    "korean": "방",
+    "target": "部屋",
+    "japanese": "部屋",
+    "pronunciation": "헤야",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "私の部屋は本当にものすごく綺麗で涼しいよ。",
+      "ja": "私の部屋は本当にものすごく綺麗で涼しいよ。",
+      "kr": "내 방 진짜 엄청 깨끗하고 시원해."
+    }
+  },
+  {
+    "word_id": 112,
+    "korean": "테이블",
+    "target": "机 / テーブル",
+    "japanese": "机 / テーブル",
+    "pronunciation": "츠쿠에 / 테에부루",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "このテーブルをちょっと綺麗に拭いてください。",
+      "ja": "このテーブルをちょっと綺麗に拭いてください。",
+      "kr": "이 테이블 좀 깨끗하게 닦아줘요."
+    }
+  },
+  {
+    "word_id": 113,
+    "korean": "의자",
+    "target": "椅子",
+    "japanese": "椅子",
+    "pronunciation": "이스",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "五番目のおじさんが座れるように大きな椅子を持ってきて。",
+      "ja": "五番目のおじさんが座れるように大きな椅子を持ってきて。",
+      "kr": "다섯째 삼촌 앉으시게 큰 의자 좀 가져와."
+    }
+  },
+  {
+    "word_id": 114,
+    "korean": "책",
+    "target": "本",
+    "japanese": "本",
+    "pronunciation": "혼",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "この本が日本語を教えてくれるのは完全に簡単だよ。",
+      "ja": "この本が日本語を教えてくれるのは完全に簡単だよ。",
+      "kr": "이 책 일본어 가르쳐주는 거 완전 쉬워."
+    }
+  },
+  {
+    "word_id": 115,
+    "korean": "공책",
+    "target": "ノート",
+    "japanese": "ノート",
+    "pronunciation": "노오토",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "ノートにちゃんと文字を書きなさい、分かった？",
+      "ja": "ノートにちゃんと文字を書きなさい、分かった？",
+      "kr": "공책에다 똑바로 글 써라, 알았지?"
+    }
+  },
+  {
+    "word_id": 116,
+    "korean": "전화",
+    "target": "電話 / 携帯",
+    "japanese": "電話 / 携帯",
+    "pronunciation": "덴와 / 케이타이",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "携帯を開いて笑顔の写真を見てみてよ。",
+      "ja": "携帯を開いて笑顔の写真を見てみてよ。",
+      "kr": "폰 열어서 웃는 사진 좀 봐봐."
+    }
+  },
+  {
+    "word_id": 117,
+    "korean": "길/도로",
+    "target": "道",
+    "japanese": "道",
+    "pronunciation": "미치",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "この道を行くと金閣寺に出ますか？",
+      "ja": "この道を行くと金閣寺に出ますか？",
+      "kr": "이 길로 가면 금각사 나와요?"
+    }
+  },
+  {
+    "word_id": 118,
+    "korean": "공항",
+    "target": "空港",
+    "japanese": "空港",
+    "pronunciation": "쿠우코우",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "私は知人を迎えに空港に行くよ。",
+      "ja": "私は知人を迎えに空港に行くよ。",
+      "kr": "나 아는 사람 마중하러 공항 나가."
+    }
+  },
+  {
+    "word_id": 119,
+    "korean": "커피",
+    "target": "コーヒー",
+    "japanese": "コーヒー",
+    "pronunciation": "코오히이",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "アイスミルクコーヒーを早く入れてみてよ。",
+      "ja": "アイスミルクコーヒーを早く入れてみてよ。",
+      "kr": "아이스 밀크커피 얼른 타봐라."
+    }
+  },
+  {
+    "word_id": 120,
+    "korean": "맥주",
+    "target": "ビール",
+    "japanese": "ビール",
+    "pronunciation": "비이루",
+    "category_id": 4,
+    "episodeId": "E12",
+    "ex": {
+      "target": "ビールを数本、冷たくして飲もう、オーケー？",
+      "ja": "ビールを数本、冷たくして飲もう、オーケー？",
+      "kr": "맥주 몇 병 시원하게 마시자, 오케이?"
+    }
+  },
+  {
+    "word_id": 121,
+    "korean": "술",
+    "target": "お酒",
+    "japanese": "お酒",
+    "pronunciation": "오사케",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "伝統の日本酒は飲むと体がカッと熱くなるよ。",
+      "ja": "伝統の日本酒は飲むと体がカッと熱くなるよ。",
+      "kr": "전통 사케는 마시면 몸이 확 달아올라."
+    }
+  },
+  {
+    "word_id": 122,
+    "korean": "쌀/밥",
+    "target": "米 / ご飯",
+    "japanese": "米 / ご飯",
+    "pronunciation": "코메 / 고한",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "日本の水田は本当に果てしなく遠いね。",
+      "ja": "日本の水田は本当に果てしなく遠いね。",
+      "kr": "일본 논밭은 진짜 끝도 없이 머네."
+    }
+  },
+  {
+    "word_id": 123,
+    "korean": "국수",
+    "target": "麺 / うどん",
+    "japanese": "麺 / うどん",
+    "pronunciation": "멘 / 우돈",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "関西風のうどんを食べたら完全に好みにぴったり合うね。",
+      "ja": "関西風のうどんを食べたら完全に好みにぴったり合うね。",
+      "kr": "간사이식 우동 먹으니까 제대로 입맛에 맞네."
+    }
+  },
+  {
+    "word_id": 124,
+    "korean": "고기",
+    "target": "肉",
+    "japanese": "肉",
+    "pronunciation": "니쿠",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "醤油の汁を入れた豚肉の角煮は本当に完全に美味しいよ。",
+      "ja": "醤油の汁を入れた豚肉の角煮は本当に完全に美味しいよ。",
+      "kr": "간장 국물 넣은 돼지고기 각니 진짜 완전 맛있어."
+    }
+  },
+  {
+    "word_id": 125,
+    "korean": "채소",
+    "target": "野菜",
+    "japanese": "野菜",
+    "pronunciation": "야사이",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "茹でた野菜をごまソースにつけて食べると本当に美味しいよ。",
+      "ja": "茹でた野菜をごまソースにつけて食べると本当に美味しいよ。",
+      "kr": "데친 야채를 소스에 찍어 먹으면 진짜 맛있어."
+    }
+  },
+  {
+    "word_id": 126,
+    "korean": "과일",
+    "target": "果物",
+    "japanese": "果物",
+    "pronunciation": "쿠다모노",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "ここの果物は本当に一箱分あって、とても甘いよ。",
+      "ja": "ここの果物は本当に一箱分あって、とても甘いよ。",
+      "kr": "여기 과일은 진짜 한가득이고 아주 달콤해."
+    }
+  },
+  {
+    "word_id": 127,
+    "korean": "옷",
+    "target": "服",
+    "japanese": "服",
+    "pronunciation": "후쿠",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "今日着た服は本当に可愛いね、そうでしょ？",
+      "ja": "今日着た服は本当に可愛いね、そうでしょ？",
+      "kr": "오늘 입은 옷 정말 예쁘다, 그치?"
+    }
+  },
+  {
+    "word_id": 128,
+    "korean": "신발",
+    "target": "靴",
+    "japanese": "靴",
+    "pronunciation": "쿠츠",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "靴を履いて市場まで歩いて行こう。",
+      "ja": "靴を履いて市場まで歩いて行こう。",
+      "kr": "신발 신고 시장까지 걸어가자."
+    }
+  },
+  {
+    "word_id": 129,
+    "korean": "차 (자동차)",
+    "target": "車 / 自動車",
+    "japanese": "車 / 自動車",
+    "pronunciation": "쿠루마 / 지도우샤",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "あの兄さんは格好良くてものすごく大きな自動車を運転しているよ。",
+      "ja": "あの兄さんは格好良くてものすごく大きな自動車を運転しているよ。",
+      "kr": "그 형 멋지고 엄청 큰 자동차 몰아."
+    }
+  },
+  {
+    "word_id": 130,
+    "korean": "오토바이",
+    "target": "バイク",
+    "japanese": "バイク",
+    "pronunciation": "바이크",
+    "category_id": 5,
+    "episodeId": "E13",
+    "ex": {
+      "target": "バイクのガソリンが切れてノロノロと進んでいるね。",
+      "ja": "バイクのガソリンが切れてノロノロと進んでいるね。",
+      "kr": "오토바이 기름 떨어져서 기어 가네."
+    }
+  },
+  {
+    "word_id": 131,
+    "korean": "버스",
+    "target": "バス",
+    "japanese": "バス",
+    "pronunciation": "바스",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "バスに乗って行くのがお金も節約できて早いよ。",
+      "ja": "バスに乗って行くのがお金も節約できて早いよ。",
+      "kr": "버스 타고 가는 게 돈도 아끼고 빨라."
+    }
+  },
+  {
+    "word_id": 132,
+    "korean": "기차",
+    "target": "電車 / 列車",
+    "japanese": "電車 / 列車",
+    "pronunciation": "덴샤 / 렛샤",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "列車に乗って山や川を眺めると結構面白いよ。",
+      "ja": "列車に乗って山や川を眺めると結構面白いよ。",
+      "kr": "기차 타고 산이랑 강 구경하면 꽤 재밌어."
+    }
+  },
+  {
+    "word_id": 133,
+    "korean": "비행기",
+    "target": "飛行機",
+    "japanese": "飛行機",
+    "pronunciation": "히코우키",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "空を飛ぶ飛行機が本当にものすごく大きいよ。",
+      "ja": "空を飛ぶ飛行機が本当にものすごく大きいよ。",
+      "kr": "하늘 나는 비행기가 진짜 엄청나게 크다."
+    }
+  },
+  {
+    "word_id": 134,
+    "korean": "병원",
+    "target": "病院",
+    "japanese": "病院",
+    "pronunciation": "뵤우인",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "あの兄さんはお腹が痛くて病院に行ってしまったよ。",
+      "ja": "あの兄さんはお腹が痛くて病院に行ってしまったよ。",
+      "kr": "그 형 배 아파서 병원 가버렸어."
+    }
+  },
+  {
+    "word_id": 135,
+    "korean": "약국",
+    "target": "薬局",
+    "japanese": "薬局",
+    "pronunciation": "약쿄쿠",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "薬局に行って消化剤をちょっと買ってきて。",
+      "ja": "薬局に行って消化剤をちょっと買ってきて。",
+      "kr": "약국 가서 소화제 좀 사다 줘."
+    }
+  },
+  {
+    "word_id": 136,
+    "korean": "경찰",
+    "target": "警察 / 公安",
+    "japanese": "警察 / 公安",
+    "pronunciation": "케이사츠 / 코우안",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "警察を見たら礼儀正しくきちんと挨拶しなさい。",
+      "ja": "警察を見たら礼儀正しくきちんと挨拶しなさい。",
+      "kr": "경찰 보면 공손하게 똑바로 인사해라."
+    }
+  },
+  {
+    "word_id": 137,
+    "korean": "의사",
+    "target": "医者 / 医師",
+    "japanese": "医者 / 医師",
+    "pronunciation": "이샤 / 이시",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "お医者先生は診察をかなり親切によく見てくださるわ。",
+      "ja": "お医者先生は診察をかなり親切によく見てくださるわ。",
+      "kr": "의사 선생님 진료 되게 친절하게 잘 보셔."
+    }
+  },
+  {
+    "word_id": 138,
+    "korean": "가게",
+    "target": "店",
+    "japanese": "店",
+    "pronunciation": "미세",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "このお店は服を本当に早く早く売っているね。",
+      "ja": "このお店は服を本当に早く早く売っているね。",
+      "kr": "이 가게 옷 진짜 빨리빨리 파네."
+    }
+  },
+  {
+    "word_id": 139,
+    "korean": "공원",
+    "target": "公園",
+    "japanese": "公園",
+    "pronunciation": "코우엔",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "公園に出て歩くからとても涼しいよ。",
+      "ja": "公園に出て歩くからとても涼しいよ。",
+      "kr": "공원 나가서 걸으니까 아주 시원해."
+    }
+  },
+  {
+    "word_id": 140,
+    "korean": "호텔",
+    "target": "ホテル",
+    "japanese": "ホテル",
+    "pronunciation": "호테루",
+    "category_id": 5,
+    "episodeId": "E14",
+    "ex": {
+      "target": "このホテルは本当に静かで生き返るほど綺麗だよ。",
+      "ja": "このホテルは本当に静かで生き返るほど綺麗だよ。",
+      "kr": "이 호텔 진짜 조용하고 엄청 깨끗해."
+    }
+  },
+  {
+    "word_id": 141,
+    "korean": "아침",
+    "target": "朝",
+    "japanese": "朝",
+    "pronunciation": "아사",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "朝に起きてコーヒーを一杯飲んでね。",
+      "ja": "朝に起きてコーヒーを一杯飲んでね。",
+      "kr": "아침에 일어나서 커피 한잔해."
+    }
+  },
+  {
+    "word_id": 142,
+    "korean": "점심",
+    "target": "昼 / 昼間",
+    "japanese": "昼 / 昼間",
+    "pronunciation": "히루 / 히루마",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "昼の時間のは本当に暑くて死にそうだ。",
+      "ja": "昼の時間のは本当に暑くて死にそうだ。",
+      "kr": "낮 시간은 진짜 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 143,
+    "korean": "저녁",
+    "target": "夕方 / 夜",
+    "japanese": "夕方 / 夜",
+    "pronunciation": "유우가타 / 요루",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "夕方に公園を散歩するからかなり涼しいよ。",
+      "ja": "夕方に公園を散歩するからかなり涼しいよ。",
+      "kr": "저녁에 공원 산책하니까 되게 시원해."
+    }
+  },
+  {
+    "word_id": 144,
+    "korean": "밤",
+    "target": "夜 / 夜中",
+    "japanese": "夜 / 夜中",
+    "pronunciation": "요루 / 요나카",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "昨日の夜の夢で本当に不思議な夢を見たよ、本当に。",
+      "ja": "昨日の夜の夢で本当に不思議な夢を見たよ、本当に。",
+      "kr": "어젯밤 꿈에 진짜 신기한 꿈 꿨어 정말."
+    }
+  },
+  {
+    "word_id": 145,
+    "korean": "오늘",
+    "target": "今日",
+    "japanese": "今日",
+    "pronunciation": "쿄우",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "あなた、今日は何の用事をするの？",
+      "ja": "あなた、今日は何の用事をするの？",
+      "kr": "너 오늘 무슨 일 해?"
+    }
+  },
+  {
+    "word_id": 146,
+    "korean": "어제",
+    "target": "昨日",
+    "japanese": "昨日",
+    "pronunciation": "키노우",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "昨日カードに負けてお小遣いを全部なくして運が悪かったよ。",
+      "ja": "昨日カードに負けてお小遣いを全部なくして運が悪かったよ。",
+      "kr": "어제 카드 져서 용돈 다 날리고 운이 없었어."
+    }
+  },
+  {
+    "word_id": 147,
+    "korean": "내일",
+    "target": "明日",
+    "japanese": "明日",
+    "pronunciation": "아시타",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "私たち、明日は京都へ行くよ、いい？",
+      "ja": "私たち、明日は京都へ行くよ、いい？",
+      "kr": "우리 내일 교토 간다, 알았지?"
+    }
+  },
+  {
+    "word_id": 148,
+    "korean": "주(Week)",
+    "target": "週",
+    "japanese": "週",
+    "pronunciation": "슈우",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "私は来週、旅行に行くよ。",
+      "ja": "私は来週、旅行に行くよ。",
+      "kr": "나 다음 주에 여행 가."
+    }
+  },
+  {
+    "word_id": 149,
+    "korean": "월(Month)",
+    "target": "月",
+    "japanese": "月",
+    "pronunciation": "츠키",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "今月は本当にものすごく暑いね、そうでしょ？",
+      "ja": "今月は本当にものすごく暑いね、そうでしょ？",
+      "kr": "이번 달 진짜 엄청나게 덥다, 그치?"
+    }
+  },
+  {
+    "word_id": 150,
+    "korean": "년(Year)",
+    "target": "年",
+    "japanese": "年",
+    "pronunciation": "トシ",
+    "category_id": 5,
+    "episodeId": "E15",
+    "ex": {
+      "target": "今年は米の収穫が豊作で気分が最高だよ。",
+      "ja": "今年は米の収穫が豊作で気分が最高だよ。",
+      "kr": "올해 벼농사 대박 나서 기분 최고야."
+    }
+  },
+  {
+    "word_id": 151,
+    "korean": "날짜",
+    "target": "日 / 日にち",
+    "japanese": "日 / 日にち",
+    "pronunciation": "히 / 히니치",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "ここ数日、雨が休みなくずっと降っているね。",
+      "ja": "ここ数日、雨が休みなくずっと降っているね。",
+      "kr": "요 며칠 비가 쉬지도 않고 계속 오네."
+    }
+  },
+  {
+    "word_id": 152,
+    "korean": "문제",
+    "target": "用事 / 問題 / 事",
+    "japanese": "用事 / 問題 / 事",
+    "pronunciation": "요우지 / 몬다이 / 코토",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "この用事は完全に簡単に終わるのだけど、何を心配しているの？",
+      "ja": "この用事は完全に簡単に終わるのだけど、何を心配しているの？",
+      "kr": "이 일 완전 식은 죽 먹기인데 뭘 걱정해."
+    }
+  },
+  {
+    "word_id": 153,
+    "korean": "아이디어",
+    "target": "意見 / 考え",
+    "japanese": "意見 / 考え",
+    "pronunciation": "이켄 / 칸가에",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "この考えは私の心の中に本当に完全にぴったり入るわ。",
+      "ja": "この考えは私の心の中に本当に完全にぴったり入るわ。",
+      "kr": "이 생각 내 마음에 진짜 완전 쏙 든다."
+    }
+  },
+  {
+    "word_id": 154,
+    "korean": "이유",
+    "target": "理由",
+    "japanese": "理由",
+    "pronunciation": "리유우",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "どうして私の言葉に返事をしないのか、その理由は何なの？",
+      "ja": "どうして私の言葉に返事をしないのか、その理由は何なの？",
+      "kr": "너 왜 내 말에 대답 안 하는 이유가 뭐야?"
+    }
+  },
+  {
+    "word_id": 155,
+    "korean": "결과",
+    "target": "結果",
+    "japanese": "結果",
+    "pronunciation": "켓카",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "成績が出たのが本当にすごくよく出たよ。",
+      "ja": "成績が出たのが本当にすごくよく出たよ。",
+      "kr": "성적 나온 거 진짜 아주 잘 나왔다."
+    }
+  },
+  {
+    "word_id": 156,
+    "korean": "행복",
+    "target": "幸せ / 幸福",
+    "japanese": "幸せ / 幸福",
+    "pronunciation": "시아와세 / 코우후쿠",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "私たちの家族は本当にものすごく幸せだよ。",
+      "ja": "私たちの家族は本当にものすごく幸せだよ。",
+      "kr": "우리 가족 진짜 엄청나게 행복해."
+    }
+  },
+  {
+    "word_id": 157,
+    "korean": "슬픔",
+    "target": "悲しみ / 寂しさ",
+    "japanese": "悲しみ / 寂しさ",
+    "pronunciation": "카나시미 / 사비시사",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "心が寂しくてじっと川の水を眺めているね。",
+      "ja": "心が寂しくてじっと川の水を眺めているね。",
+      "kr": "마음이 쓸쓸해서 가만히 강물 구경하네."
+    }
+  },
+  {
+    "word_id": 158,
+    "korean": "웃음",
+    "target": "笑顔 / 微笑み",
+    "japanese": "笑顔 / 微笑み",
+    "pronunciation": "에가오 / 호호에미",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "あの彼女の笑う笑顔は本当にとても可愛いよ。",
+      "ja": "あの彼女の笑う笑顔は本当にとても可愛いよ。",
+      "kr": "그 그녀 웃는 미소 진짜 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 159,
+    "korean": "눈물",
+    "target": "涙",
+    "japanese": "涙",
+    "pronunciation": "나미다",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "涙がとめどなくポロポロと流れて胸が痛いね。",
+      "ja": "涙がとめどなくポロポロと流れて胸が痛いね。",
+      "kr": "눈물이 하염없이 뚝뚝 흘러서 가슴 아프네."
+    }
+  },
+  {
+    "word_id": 160,
+    "korean": "꿈",
+    "target": "夢",
+    "japanese": "夢",
+    "pronunciation": "유메",
+    "category_id": 6,
+    "episodeId": "E16",
+    "ex": {
+      "target": "昨日の夜の夢は本当にものすごく巨大な夢だったよ。",
+      "ja": "昨日の夜の夢は本当にものすごく巨大な夢だったよ。",
+      "kr": "어젯밤 꿈 진짜 엄청나게 커다란 꿈이었어."
+    }
+  },
+  {
+    "word_id": 161,
+    "korean": "휴가",
+    "target": "休み / 休暇",
+    "japanese": "休み / 休暇",
+    "pronunciation": "야스미 / 큐우카",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "今回の連休の間に私は京都に遊びに行くよ。",
+      "ja": "今回の連休の間に私は京都に遊びに行くよ。",
+      "kr": "이번 연휴 동안 나 교토로 놀러 가."
+    }
+  },
+  {
+    "word_id": 162,
+    "korean": "기념일",
+    "target": "記念日 / 思い出",
+    "japanese": "記念日 / 思い出",
+    "pronunciation": "키넨비 / 오모이데",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "結婚記念日を幸せによく過ごしてね。",
+      "ja": "結婚記念日を幸せによく過ごしてね。",
+      "kr": "결혼기념일 행복하게 잘 보내."
+    }
+  },
+  {
+    "word_id": 163,
+    "korean": "선물",
+    "target": "贈り物 / プレゼント",
+    "japanese": "贈り物 / プレゼント",
+    "pronunciation": "오쿠리모노 / 푸레젠토",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "私があなたにあげようと小さなプレゼントを用意したよ。",
+      "ja": "私があなたにあげようと小さなプレゼントを用意したよ。",
+      "kr": "내가 너 주려고 조그마한 선물 준비했어."
+    }
+  },
+  {
+    "word_id": 164,
+    "korean": "편지",
+    "target": "手紙",
+    "japanese": "手紙",
+    "pronunciation": "테가미",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "手書きの手紙を一通、本当にロマンチックに書いたね。",
+      "ja": "手書きの手紙を一通、本当にロマンチックに書いたね。",
+      "kr": "손편지 한 장 정말 로맨틱하게 썼네."
+    }
+  },
+  {
+    "word_id": 165,
+    "korean": "사진",
+    "target": "写真",
+    "japanese": "写真",
+    "pronunciation": "샤신",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "私たちが一緒に撮った写真は本当にとてもよく撮れているね。",
+      "ja": "私たちが一緒に撮った写真は本当にとてもよく撮れているね。",
+      "kr": "우리 같이 찍은 사진 진짜 아주 잘 나왔다."
+    }
+  },
+  {
+    "word_id": 166,
+    "korean": "컴퓨터",
+    "target": "パソコン",
+    "japanese": "パソコン",
+    "pronunciation": "파소콘",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "パソコンで仕事をするので完全に忙しいね。",
+      "ja": "パソコンで仕事をするので完全に忙しいね。",
+      "kr": "컴퓨터로 일하느라 완전 정신없네."
+    }
+  },
+  {
+    "word_id": 167,
+    "korean": "인터넷",
+    "target": "インターネット / ネット",
+    "japanese": "インターネット / ネット",
+    "pronunciation": "인타아네토 / 네토",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "このお店のインターネットの速度は本当にもの凄いよ。",
+      "ja": "このお店のインターネットの速度は本当にもの凄いよ。",
+      "kr": "이 가게 인터넷 속도 진짜 엄청나다."
+    }
+  },
+  {
+    "word_id": 168,
+    "korean": "이메일",
+    "target": "メール / Eメール",
+    "japanese": "メール / Eメール",
+    "pronunciation": "메에루 / 이이메에루",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "先生へメールを送った、妹よ？",
+      "ja": "先生へメールを送った、妹よ？",
+      "kr": "동생아 선생님께 메일 보냈어?"
+    }
+  },
+  {
+    "word_id": 169,
+    "korean": "뉴스",
+    "target": "ニュース",
+    "japanese": "ニュース",
+    "pronunciation": "뉴우스",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "今日のニュースを見たら、何か面白いニュースはあるって？",
+      "ja": "今日のニュースを見たら、何か面白いニュースはあるって？",
+      "kr": "오늘 뉴스 보니까 뭐 재밌는 소식 있대?"
+    }
+  },
+  {
+    "word_id": 170,
+    "korean": "날씨",
+    "target": "天気 / 気候",
+    "japanese": "天気 / 気候",
+    "pronunciation": "텐키 / 키코우",
+    "category_id": 6,
+    "episodeId": "E17",
+    "ex": {
+      "target": "今日の天気は本当に暑くて死にそうだ。",
+      "ja": "今日の天気は本当に暑くて死にそうだ。",
+      "kr": "오늘 날씨는 진짜 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 171,
+    "korean": "바람",
+    "target": "風",
+    "japanese": "風",
+    "pronunciation": "카제",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "風が吹いてくるから涼しくて生き返る気分だわ。",
+      "ja": "風が吹いてくるから涼しくて生き返る気分だわ。",
+      "kr": "바람 불어오니까 시원해서 살 맛 난다."
+    }
+  },
+  {
+    "word_id": 172,
+    "korean": "비",
+    "target": "雨",
+    "japanese": "雨",
+    "pronunciation": "아메",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "雨が降って泥道を踏んだからベタベタに汚れてしまったよ。",
+      "ja": "雨が降って泥道を踏んだからベタベタに汚れてしまったよ。",
+      "kr": "비 와서 진흙밭 밟으니 꼬질꼬질 다 버렸네."
+    }
+  },
+  {
+    "word_id": 173,
+    "korean": "태양",
+    "target": "太陽 / お天道様",
+    "japanese": "太陽 / お天道様",
+    "pronunciation": "タイ요우 / 오텐토우사마",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "太陽が中天に昇って本当にとても暑いよ。",
+      "ja": "太陽が中天に昇って本当にとても暑いよ。",
+      "kr": "해가 중천에 떠서 진짜 너무 덥다."
+    }
+  },
+  {
+    "word_id": 174,
+    "korean": "달",
+    "target": "月",
+    "japanese": "月",
+    "pronunciation": "츠키",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "満月が空にとても明るく浮かんでいて綺麗だね。",
+      "ja": "満月が空にとても明るく浮かんでいて綺麗だね。",
+      "kr": "보름달이 하늘에 아주 환하게 떠서 예쁘다."
+    }
+  },
+  {
+    "word_id": 175,
+    "korean": "별",
+    "target": "星",
+    "japanese": "星",
+    "pronunciation": "호시",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "夜空に星が祭りみたいにたくさんあって本当に綺麗だよ。",
+      "ja": "夜空に星が祭りみたいにたくさんあって本当に綺麗だよ。",
+      "kr": "밤하늘에 별이 축제처럼 많아서 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 176,
+    "korean": "나무",
+    "target": "木",
+    "japanese": "木",
+    "pronunciation": "키",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "日本の竹の木は本当にものすごく美しいね。",
+      "ja": "日本の竹の木は本当にものすごく美しいね。",
+      "kr": "일본 대나무 나무 진짜 엄청 아름답네."
+    }
+  },
+  {
+    "word_id": 177,
+    "korean": "꽃",
+    "target": "花",
+    "japanese": "花",
+    "pronunciation": "하나",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "桜の花が満開に咲くから本当に本当に綺麗だね。",
+      "ja": "桜の花が満開に咲くから本当に本当に綺麗だね。",
+      "kr": "벚꽃이 만개해서 피니까 진짜 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 178,
+    "korean": "동물",
+    "target": "動物",
+    "japanese": "動物",
+    "pronunciation": "도우부츠",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "私は公園に行って動物を眺めるのがとても好きだよ。",
+      "ja": "私は公園に行って動物を眺めるのがとても好きだよ。",
+      "kr": "나 공원 가서 동물 구경하는 거 아주 좋아해."
+    }
+  },
+  {
+    "word_id": 179,
+    "korean": "강아지",
+    "target": "犬",
+    "japanese": "犬",
+    "pronunciation": "이누",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "大きな犬がとても近所に響くようにうるさく吠えているね。",
+      "ja": "大きな犬がとても近所に響くようにうるさく吠えているね。",
+      "kr": "커다란 개가 아주 동네 떠나가라 시끄럽게 짖네."
+    }
+  },
+  {
+    "word_id": 180,
+    "korean": "고양이",
+    "target": "猫",
+    "japanese": "猫",
+    "pronunciation": "네코",
+    "category_id": 6,
+    "episodeId": "E18",
+    "ex": {
+      "target": "赤ちゃん猫がじっと静かに眠っているよ。",
+      "ja": "赤ちゃん猫がじっと静かに眠っているよ。",
+      "kr": "아기 고양이가 가만히 조용히 자고 있어."
+    }
+  },
+  {
+    "word_id": 181,
+    "korean": "바다",
+    "target": "海",
+    "japanese": "海",
+    "pronunciation": "우미",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "沖縄の海水浴場に行くと本当にものすごく面白いよ。",
+      "ja": "沖縄の海水浴場に行くと本当にものすごく面白いよ。",
+      "kr": "오키나와 해수욕장 가면 진짜 엄청 재밌어."
+    }
+  },
+  {
+    "word_id": 182,
+    "korean": "강",
+    "target": "川",
+    "japanese": "川",
+    "pronunciation": "카와",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "淀川は本当にものすごく広くて涼しいよ。",
+      "ja": "淀川は本当にものすごく広くて涼しいよ。",
+      "kr": "요도가와 진짜 엄청나게 넓고 시원해."
+    }
+  },
+  {
+    "word_id": 183,
+    "korean": "산",
+    "target": "山",
+    "japanese": "山",
+    "pronunciation": "야마",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "富士山へ遊びに行くと本当にものスゴく面白いよ。",
+      "ja": "富士山へ遊びに行くと本当にものスゴく面白いよ。",
+      "kr": "후지산 놀러 가면 진짜 엄청 재밌어."
+    }
+  },
+  {
+    "word_id": 184,
+    "korean": "표",
+    "target": "切符 / チケット",
+    "japanese": "切符 / チケット",
+    "pronunciation": "키프 / 치케토",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "飛行機のチケットを予約するのは本当にお金がとてもたくさんかかるわ。",
+      "ja": "飛行機のチケットを予約するのは本当にお金がとてもたくさんかかるわ。",
+      "kr": "비행기 표 끊는 거 돈 너무 많이 든다."
+    }
+  },
+  {
+    "word_id": 185,
+    "korean": "여권",
+    "target": "パスポート",
+    "japanese": "パスポート",
+    "pronunciation": "파스포오토",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "海外旅行に行こうとパスポートを新しく作ったよ。",
+      "ja": "海外旅行に行こうとパスポートを新しく作ったよ。",
+      "kr": "해외여행 가려고 여권 새로 만들었어."
+    }
+  },
+  {
+    "word_id": 186,
+    "korean": "가방",
+    "target": "バッグ / カバン",
+    "japanese": "バッグ / カバン",
+    "pronunciation": "바구 / 카반",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "新しく買ったハンドバッグ、本当に可愛いね、そうでしょ？",
+      "ja": "新しく買ったハンドバッグ、本当に可愛いね、そうでしょ？",
+      "kr": "새로 산 핸드백 정말 예쁘다, 그치?"
+    }
+  },
+  {
+    "word_id": 187,
+    "korean": "열쇠",
+    "target": "鍵",
+    "japanese": "鍵",
+    "pronunciation": "카기",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "家の鍵がなくなってしまって本当にびっくりしたじゃない。",
+      "ja": "家の鍵がなくなってしまって本当にびっくりしたじゃない。",
+      "kr": "집 열쇠 없어져서 깜짝 놀랐잖아."
+    }
+  },
+  {
+    "word_id": 188,
+    "korean": "장소",
+    "target": "場所 / 所",
+    "japanese": "場所 / 所",
+    "pronunciation": "바쇼 / 토코로",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "ここはおもしろいね、食べるものも完全にたくさんあるよ。",
+      "ja": "ここはおもしろいね、食べるものも完全にたくさんあるよ。",
+      "kr": "여기 엄청 재밌다, 먹을 것도 완전 한가득이야."
+    }
+  },
+  {
+    "word_id": 189,
+    "korean": "공기",
+    "target": "空気",
+    "japanese": "空気",
+    "pronunciation": "쿠우키",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "ここの空気は本当に新鮮で爽やかだよ。",
+      "ja": "ここの空気は本当に新鮮で爽やかだよ。",
+      "kr": "여기 공기는 진짜 신선하고 상쾌해."
+    }
+  },
+  {
+    "word_id": 190,
+    "korean": "음악",
+    "target": "音楽 / 曲",
+    "japanese": "音楽 / 曲",
+    "pronunciation": "온가쿠 / 쿄쿠",
+    "category_id": 7,
+    "episodeId": "E19",
+    "ex": {
+      "target": "三味線の伝統芸能を聴くから耳がとても楽しいね。",
+      "ja": "三味線の伝統芸能を聴くから耳がとても楽しいね。",
+      "kr": "샤미센 전통 연주 들으니까 귀가 아주 즐겁네."
+    }
+  },
+  {
+    "word_id": 191,
+    "korean": "영화",
+    "target": "映画",
+    "japanese": "映画",
+    "pronunciation": "에이가",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "この映画のストーリーは退屈だから観る価値がないわ。",
+      "ja": "この映画のストーリーは退屈だから観る価値がないわ。",
+      "kr": "이 영화 스토리가 지루해서 볼 가치 없어."
+    }
+  },
+  {
+    "word_id": 192,
+    "korean": "스포츠",
+    "target": "スポーツ / 運動",
+    "japanese": "スポーツ / 運動",
+    "pronunciation": "스포오츠 / 운도우",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "運動を熱心にするから健康的で体格も大きくなるね。",
+      "ja": "運動を熱心にするから健康的で体格も大きくなるね。",
+      "kr": "운동 열심히 하니까 건강하고 덩치도 커지네."
+    }
+  },
+  {
+    "word_id": 193,
+    "korean": "취미",
+    "target": "趣味",
+    "japanese": "趣味",
+    "pronunciation": "슈미",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "私の趣味は川下りでボートに乗ることだよ。",
+      "ja": "私の趣味は川下りでボートに乗ることだよ。",
+      "kr": "내 취미는 강에서 보트 타는 거야."
+    }
+  },
+  {
+    "word_id": 194,
+    "korean": "문화",
+    "target": "文化",
+    "japanese": "文化",
+    "pronunciation": "분카",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "ここの京都の伝統文化は本当に独特だね。",
+      "ja": "ここの京都の伝統文化は本当に独特だね。",
+      "kr": "여기 교토 전통 문화는 진짜 독특해."
+    }
+  },
+  {
+    "word_id": 195,
+    "korean": "역사",
+    "target": "歴史",
+    "japanese": "歴史",
+    "pronunciation": "레키시",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "我が国の歴史は本当にとても深いよ。",
+      "ja": "我が国の歴史は本当にとても深いよ。",
+      "kr": "우리나라 역사는 진짜 정말 깊어."
+    }
+  },
+  {
+    "word_id": 196,
+    "korean": "수학",
+    "target": "数学 / 計算",
+    "japanese": "数学 / 計算",
+    "pronunciation": "스우가쿠 / 케이산",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "お金の計算が合っていたか間違っていたか早く数えてみて。",
+      "ja": "お金の計算が合っていたか間違っていたか早く数えてみて。",
+      "kr": "돈 계산 맞았나 틀렸나 빨리 셈해봐."
+    }
+  },
+  {
+    "word_id": 197,
+    "korean": "언어",
+    "target": "言葉 / 言語",
+    "japanese": "言葉 / 言語",
+    "pronunciation": "코토바 / 겐고",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "京都の方言は話し言葉が本当に甘みがあるね。",
+      "ja": "京都の方言は話し言葉が本当に甘みがあるね。",
+      "kr": "교토 사투리는 말소리가 참 달달하네."
+    }
+  },
+  {
+    "word_id": 198,
+    "korean": "전쟁",
+    "target": "喧嘩 / 戦い",
+    "japanese": "喧嘩 / 戦い",
+    "pronunciation": "켄카 / 타타카이",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "大きく喧嘩が起きたのを見るから本当にひどいね。",
+      "ja": "大きく喧嘩が起きたのを見るから本当にひどいね。",
+      "kr": "크게 싸움 난 거 보니까 진짜 끔찍하네."
+    }
+  },
+  {
+    "word_id": 199,
+    "korean": "평화",
+    "target": "平和",
+    "japanese": "平和",
+    "pronunciation": "헤이와",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "世の中が平和だから本当に人生を生きる味が出るよ。",
+      "ja": "世の中が平和だから本当に人生を生きる味が出るよ。",
+      "kr": "세상이 평화로우니까 진짜 인생 살맛 난다."
+    }
+  },
+  {
+    "word_id": 200,
+    "korean": "미래",
+    "target": "未来 / 将来",
+    "japanese": "未来 / 将来",
+    "pronunciation": "미라이 / 쇼우라이",
+    "category_id": 7,
+    "episodeId": "E20",
+    "ex": {
+      "target": "これからはスマートなコンピューターをものすごくたくさん使うだろうね。",
+      "ja": "これからはスマートなコンピューターをものすごくたくさん使うだろうね。",
+      "kr": "앞으로는 스마트 컴퓨터를 엄청 많이 쓰겠지."
+    }
+  },
+  {
+    "word_id": 201,
+    "korean": "좋다",
+    "target": "美味しい / 良い",
+    "japanese": "美味しい / 良い",
+    "pronunciation": "오이시이 / 요이",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "このラーメンは一皿、本当に美味しいね、そうでしょ？",
+      "ja": "このラーメンは一皿、本当に美味しいね、そうでしょ？",
+      "kr": "이 국수 한 그릇 정말 맛있다, 그치?"
+    }
+  },
+  {
+    "word_id": 202,
+    "korean": "나쁘다",
+    "target": "良くない / 下手だ",
+    "japanese": "良くない / 下手だ",
+    "pronunciation": "요쿠나이 / 헤타다",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "このお店の料理の腕前は本当に完全に良くないわ。",
+      "ja": "このお店の料理の腕前は本当に完全に良くないわ。",
+      "kr": "이 집 음식 솜씨 진짜 완전 별로야."
+    }
+  },
+  {
+    "word_id": 203,
+    "korean": "크다",
+    "target": "大きい / 巨大だ",
+    "japanese": "大きい / 巨大だ",
+    "pronunciation": "오오키이 / 쿄다이다",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "君たちの家の犬は本当にものすごく大きいね、恐ろしい。",
+      "ja": "君たちの家の犬は本当にものすごく大きいね、恐ろしい。",
+      "kr": "너네 집 개 진짜 엄청나게 크다 무섭게."
+    }
+  },
+  {
+    "word_id": 204,
+    "korean": "작다",
+    "target": "小さい / わずかだ",
+    "japanese": "小さい / わずかだ",
+    "pronunciation": "치이사이 / 와즈카다",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "赤ちゃん猫は本当にちっちゃくて本当に可愛いよ。",
+      "ja": "赤ちゃん猫は本当にちっちゃくて本当に可愛いよ。",
+      "kr": "아기 고양이 진짜 쪼끄만 게 정말 귀여워."
+    }
+  },
+  {
+    "word_id": 205,
+    "korean": "덥다",
+    "target": "暑い",
+    "japanese": "暑い",
+    "pronunciation": "아츠이",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "昼には汗がダラダラ出て暑くて死にそうだよ。",
+      "ja": "昼には汗がダラダラ出て暑くて死にそうだよ。",
+      "kr": "낮에는 땀 뻘뻘 나고 더워 죽겠다."
+    }
+  },
+  {
+    "word_id": 206,
+    "korean": "춥다",
+    "target": "冷たい / 寒い",
+    "japanese": "冷たい / 寒い",
+    "pronunciation": "츠메타이 / 사무이",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "水を冷たくして飲むから中がすっかり涼しいわ。",
+      "ja": "水を冷たくして飲むから中がすっかり涼しいわ。",
+      "kr": "물 차갑게 해서 마시니 속이 다 시원하다."
+    }
+  },
+  {
+    "word_id": 207,
+    "korean": "아름답다",
+    "target": "美しい / 綺麗だ",
+    "japanese": "美しい / 綺麗だ",
+    "pronunciation": "우츠쿠시이 / 키레이다",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "あの彼女が着物を着たのは本当に本当に綺麗だよ。",
+      "ja": "あの彼女が着物を着たのは本当に本当に綺麗だよ。",
+      "kr": "걔가 기모노 입은 거 진짜 정말 예뻐."
+    }
+  },
+  {
+    "word_id": 208,
+    "korean": "못생기다",
+    "target": "不細工だ / 良くない",
+    "japanese": "不細工だ / 良くない",
+    "pronunciation": "부사이쿠다 / 요쿠나이",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "写真のタイミングが合わずに撮れて本当に変に写ってしまったわ。",
+      "ja": "写真のタイミングが合わずに撮れて本当に変に写ってしまったわ。",
+      "kr": "사진 타이밍 안 맞게 찍혀서 진짜 이상하게 나왔다."
+    }
+  },
+  {
+    "word_id": 209,
+    "korean": "빠르다",
+    "target": "早い / 速い",
+    "japanese": "早い / 速い",
+    "pronunciation": "하야이 / 하야이",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "良い友達よ、早く早くちょっと早く動こうよ。",
+      "ja": "良い友達よ、早く早くちょっと早く動こうよ。",
+      "kr": "좋은 친구야, 얼른얼른 좀 빨리 움직이자."
+    }
+  },
+  {
+    "word_id": 210,
+    "korean": "느리다",
+    "target": "のろのろ / 遅い",
+    "japanese": "のろのろ / 遅い",
+    "pronunciation": "노로노ろ / 오소이",
+    "category_id": 7,
+    "episodeId": "E21",
+    "ex": {
+      "target": "用事をそんなにカメのようにしていると遅れちゃうよ。",
+      "ja": "用事をそんなにカメのようにしていると遅れちゃうよ。",
+      "kr": "일 그렇게 거북이처럼 하다가 늦겠다."
+    }
+  },
+  {
+    "word_id": 211,
+    "korean": "비싸다",
+    "target": "高い / 高価だ",
+    "japanese": "高い / 高価だ",
+    "pronunciation": "타카이 / 코우카다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "このお店の果物は過度に高いね、買わないわ。",
+      "ja": "このお店の果物は過度に高いね、買わないわ。",
+      "kr": "이 집 과일 과하게 비싸네 안 사."
+    }
+  },
+  {
+    "word_id": 212,
+    "korean": "싸다",
+    "target": "安い / 格安だ",
+    "japanese": "安い / 格安だ",
+    "pronunciation": "야스이 / 카쿠야스다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "市場のご飯が値段も安くて食べやすいよ。",
+      "ja": "市場のご飯が値段も安くて食べやすいよ。",
+      "kr": "시장 밥이 값도 싸고 먹기도 좋아."
+    }
+  },
+  {
+    "word_id": 213,
+    "korean": "쉽다",
+    "target": "簡単だ / 容易だ",
+    "japanese": "簡単だ / 容易だ",
+    "pronunciation": "칸탄다 / 요우이다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "日本語を勉強するのは本当に完全に朝飯前だよ。",
+      "ja": "日本語を勉強するのは本当に完全に朝飯前だよ。",
+      "kr": "일본어 공부하는 거 진짜 완전 누워서 떡 먹기야."
+    }
+  },
+  {
+    "word_id": 214,
+    "korean": "어려움/어렵다",
+    "target": "大変だ / 難しい",
+    "japanese": "大変だ / 難しい",
+    "pronunciation": "타이헨다 / 무즈카시이",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "この数学の問題は本当にとても頭が痛い、ものすごく難しいよ。",
+      "ja": "この数学の問題は本当にとても頭が痛い、ものすごく難しいよ。",
+      "kr": "이 수학 문제 진짜 너무 머리 아프야 엄청 어려워."
+    }
+  },
+  {
+    "word_id": 215,
+    "korean": "똑똑하다",
+    "target": "賢い / 利口だ",
+    "japanese": "賢い / 利口だ",
+    "pronunciation": "카시코이 / 리코우다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "この子供は機転が利いて本当に賢いね。",
+      "ja": "この子供は機転が利いて本当に賢いね。",
+      "kr": "이 아이 눈치 빠르고 정말 똑똑하네."
+    }
+  },
+  {
+    "word_id": 216,
+    "korean": "바보 같은",
+    "target": "愚かだ / お人好しだ",
+    "japanese": "愚かだ / お人好しだ",
+    "pronunciation": "오로카다 / 오히토요시다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "あの人はお人好しだから騙すのにぴったりだよ、知ってる？",
+      "ja": "あの人はお人好しだから騙すのにぴったりだよ、知ってる？",
+      "kr": "그 아저씨 어수룩해서 속이기 딱 좋아, 알지?"
+    }
+  },
+  {
+    "word_id": 217,
+    "korean": "깨끗한",
+    "target": "綺麗だ / 清潔だ",
+    "japanese": "綺麗だ / 清潔だ",
+    "pronunciation": "키레이다 / 세이케츠다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "家の中の掃除をすっかりしておいたから涼しくて良いね。",
+      "ja": "家の中の掃除をすっかりしておいたから涼しくて良いね。",
+      "kr": "집안 청소 싹 해두니까시원하고 좋네."
+    }
+  },
+  {
+    "word_id": 218,
+    "korean": "더러운",
+    "target": "汚い / 不潔だ",
+    "japanese": "汚い / 不潔だ",
+    "pronunciation": "키타나이 / 부케츠다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "雨が降って道端が泥だらけになっていてめちゃくちゃだわ。",
+      "ja": "雨が降って道端が泥だらけになっていてめちゃくちゃだわ。",
+      "kr": "비 와서 길바닥 진흙투성이 엉망이다."
+    }
+  },
+  {
+    "word_id": 219,
+    "korean": "새로운",
+    "target": "新しい / 最新だ",
+    "japanese": "新しい / 最新だ",
+    "pronunciation": "아타라시이 / 사이신다",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "私は最新の携帯に変えたけれど速度が半端じゃないよ。",
+      "ja": "私は最新の携帯に変えたけれど速度が半端じゃないよ。",
+      "kr": "나 신상 폰 바꿨는데 속도 장난 아니다."
+    }
+  },
+  {
+    "word_id": 220,
+    "korean": "오래된",
+    "target": "古い / 経年した",
+    "japanese": "古い / 経年した",
+    "pronunciation": "ふるい / 케이넨시타",
+    "category_id": 8,
+    "episodeId": "E22",
+    "ex": {
+      "target": "和傘がすっかり古くなって、すっかり破れてしまったね。",
+      "ja": "和傘がすっかり古くなって、すっかり破れてしまったね。",
+      "kr": "화우산이 다 낡아서 다 찢어졌네."
+    }
+  },
+  {
+    "word_id": 221,
+    "korean": "짧은",
+    "target": "短い",
+    "japanese": "短い",
+    "pronunciation": "미지카이",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "ズボンの丈があまりに短くて本当に面白いね。",
+      "ja": "ズボンの丈があまりに短くて本当に面白いね。",
+      "kr": "바지 기장이 너무 짧아서 정말 웃기네."
+    }
+  },
+  {
+    "word_id": 222,
+    "korean": "긴",
+    "target": "長い",
+    "japanese": "長い",
+    "pronunciation": "나가이",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "川の筋が長く伸びていて終わりが見えないね。",
+      "ja": "川の筋が長く伸びていて終わりが見えないね。",
+      "kr": "강줄기가 길게 뻗어 끝이 안 보이네."
+    }
+  },
+  {
+    "word_id": 223,
+    "korean": "가까운",
+    "target": "近い / すぐそこ",
+    "japanese": "近い / すぐそこ",
+    "pronunciation": "치카이 / 스구소코",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "病院がターミナルのすぐ近くにあるよ。",
+      "ja": "病院がターミナルのすぐ近くにあるよ。",
+      "kr": "병원이 터미널 바로 코앞이네."
+    }
+  },
+  {
+    "word_id": 224,
+    "korean": "먼",
+    "target": "遠い",
+    "japanese": "遠い",
+    "pronunciation": "토오이",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "故郷に下りて行く道は本当に遥か遠いよ、遠い。",
+      "ja": "故郷に下りて行く道は本当に遥か遠いよ、遠い。",
+      "kr": "고향 내려가는 길 진짜 아득히 멀다 멀어."
+    }
+  },
+  {
+    "word_id": 225,
+    "korean": "높은",
+    "target": "高い / 高度な",
+    "japanese": "高い / 高度な",
+    "pronunciation": "타카이 / 코우도나",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "大きな兄さん、身長が本当にものすごく高いね。",
+      "ja": "大きな兄さん、身長が本当にものすごく高いね。",
+      "kr": "형, 키 진짜 엄청 크다!"
+    }
+  },
+  {
+    "word_id": 226,
+    "korean": "낮은",
+    "target": "低い",
+    "japanese": "低い",
+    "pronunciation": "히쿠이",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "テーブルがあまりに低いから足が痛いよ。",
+      "ja": "テーブルがあまりに低いから足が痛いよ。",
+      "kr": "테이블이 너무 낮아서 다리 아프다."
+    }
+  },
+  {
+    "word_id": 227,
+    "korean": "많은",
+    "target": "たくさん / 多い",
+    "japanese": "たくさん / 多い",
+    "pronunciation": "타쿠산 / 오오이",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "ここの果樹園の果物は本当にたくさんあるよ、美味しいわ。",
+      "ja": "ここの果樹園の果物は本当にたくさんあるよ、美味しいわ。",
+      "kr": "여기 과수원 과일은 진짜 널려있어 꿀맛이야."
+    }
+  },
+  {
+    "word_id": 228,
+    "korean": "적은",
+    "target": "少ない / わずかな",
+    "japanese": "少ない / わずかな",
+    "pronunciation": "스쿠나이 / 와즈카나",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "おかずをこれっぽっちしかくれないのかい。",
+      "ja": "おかずをこれっぽっちしかくれないのかい。",
+      "kr": "반찬 간에 기별도 안 가게 이것밖에 안 주냐."
+    }
+  },
+  {
+    "word_id": 229,
+    "korean": "옳은/맞는",
+    "target": "合っている / 正しい",
+    "japanese": "合っている / 正しい",
+    "pronunciation": "아테이루 / 타다しい",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "あなたの言葉は私の考えとぴったり合っていて正解だよ。",
+      "ja": "あなたの言葉は私の考えとぴったり合っていて正解だよ。",
+      "kr": "네 말이 내 생각과 딱 맞아 정답이야."
+    }
+  },
+  {
+    "word_id": 230,
+    "korean": "틀린/잘못된",
+    "target": "間違っている",
+    "japanese": "間違っている",
+    "pronunciation": "마치가에테이루",
+    "category_id": 8,
+    "episodeId": "E23",
+    "ex": {
+      "target": "完全に間違って捉えて台無しにしてしまったね、本当にごめん。",
+      "ja": "完全に間違って捉えて台無しにしてしまったね、本当にごめん。",
+      "kr": "완전 잘못 짚고 망쳐놨네, 진짜 미안."
+    }
+  },
+  {
+    "word_id": 231,
+    "korean": "배고픈",
+    "target": "空腹だ / お腹が空いた",
+    "japanese": "空腹だ / お腹が空いた",
+    "pronunciation": "쿠우후쿠다 / 오나카가스이타",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "お腹が空いた、お腹가空いた、うどんを食べに行こう。",
+      "ja": "お腹が空いた、お腹가空いた、うどんを食べに行こう。",
+      "kr": "배고프다 배고파, 국수 먹으러 가자."
+    }
+  },
+  {
+    "word_id": 232,
+    "korean": "배부른",
+    "target": "満腹だ / お腹いっぱいだ",
+    "japanese": "満腹だ / お腹いっぱいだ",
+    "pronunciation": "만푸쿠다 / 오나카이っぱい다",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "お腹いっぱい食べてぐっすり眠るから最高に良いね。",
+      "ja": "お腹いっぱい食べてぐっすり眠るから最高に良いね。",
+      "kr": "배 터지게 먹고 푹 자니까 세상 좋다."
+    }
+  },
+  {
+    "word_id": 233,
+    "korean": "목마른",
+    "target": "喉が渇いた",
+    "japanese": "喉が渇いた",
+    "pronunciation": "노도가카와이타",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "喉が渇いた、ラムネを早く飲もう。",
+      "ja": "喉が渇いた、ラムネを早く飲もう。",
+      "kr": "목 타들어 간다, 라무네 빨리 마시자."
+    }
+  },
+  {
+    "word_id": 234,
+    "korean": "시끄러운",
+    "target": "うるさい / 騒がしい",
+    "japanese": "うるさい / 騒がしい",
+    "pronunciation": "우루사이 / 사와가시이",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "あいつらは騒ぎを起こして不穏にうるさいね。",
+      "ja": "あいつらは騒ぎを起こして不穏にうるさいね。",
+      "kr": "걔네들 소란 피우며 어수선하게 시끄럽네 웅성웅성."
+    }
+  },
+  {
+    "word_id": 235,
+    "korean": "조용한",
+    "target": "静かだ / 静穏だ",
+    "japanese": "静かだ / 静穏だ",
+    "pronunciation": "시즈카다 / 세이온다",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "田舎の夜風が穏やかで、とても静かだね。",
+      "ja": "田舎の夜風が穏やかで、とても静かだね。",
+      "kr": "시골 밤바람 고요하니 아주 조용하네."
+    }
+  },
+  {
+    "word_id": 236,
+    "korean": "재미있는",
+    "target": "面白い / 楽しい",
+    "japanese": "面白い / 楽しい",
+    "pronunciation": "오모시로이 / 타노시이",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "京都の町並み見学ツアーは本当にとても面白いよ、行ってみて。",
+      "ja": "京都の町並み見学ツアーは本当にとても面白いよ、行ってみて。",
+      "kr": "교토 거리 구경 투어 엄청 재밌어, 가봐."
+    }
+  },
+  {
+    "word_id": 237,
+    "korean": "지루한",
+    "target": "退屈だ / つまらない",
+    "japanese": "退屈だ / つまらない",
+    "pronunciation": "타いくつだ / 츠마라나이",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "映画のストーリーが退屈だから時間を無駄にしたね。",
+      "ja": "映画のストーリーが退屈だから時間を無駄にしたね。",
+      "kr": "영화 스토리 지루해서 아까운 시간 버렸네."
+    }
+  },
+  {
+    "word_id": 238,
+    "korean": "강한",
+    "target": "強い / 強固な",
+    "japanese": "強い / 強固な",
+    "pronunciation": "츠요이 / 키오코나",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "大きな兄さんは体格が半端じゃなくて力が本当に強いよ。",
+      "ja": "大きな兄さんは体格が半端じゃなくて力が本当に強いよ。",
+      "kr": "형 체격이 장난 아니고 힘 정말 세."
+    }
+  },
+  {
+    "word_id": 239,
+    "korean": "약한",
+    "target": "弱い / 微弱な",
+    "japanese": "弱い / 微弱な",
+    "pronunciation": "요와이 / 비쟈쿠나",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "体調を崩して寝込んでいるから体を支えるのも大変だね。",
+      "ja": "体調を崩して寝込んでいるから体を支えるのも大変だね。",
+      "kr": "골골대고 앓아누워서 몸가누기도 힘드네 골골."
+    }
+  },
+  {
+    "word_id": 240,
+    "korean": "부유한",
+    "target": "金持ちだ / 富裕だ",
+    "japanese": "金持ちだ / 富裕だ",
+    "pronunciation": "카네모치다 / 후유우다",
+    "category_id": 8,
+    "episodeId": "E24",
+    "ex": {
+      "target": "あの人の家はお金持ちだから大御殿のように大きくて高級感があるよ。",
+      "ja": "あの人の家はお金持ちだから大御殿のように大きくて高級感があるよ。",
+      "kr": "저 양반 집 부자라 대궐 같이 크고 고급스러워."
+    }
+  },
+  {
+    "word_id": 241,
+    "korean": "가난한",
+    "target": "貧しい / 貧困な",
+    "japanese": "貧しい / 貧困な",
+    "pronunciation": "마즈시이 / 힌콘나",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "ひどく貧しくて本当に財布が薄くて破産だわ。",
+      "ja": "ひどく貧しくて本当に財布が薄くて破産だわ。",
+      "kr": "찢어지게 가난해서 진짜 지갑 얄팍하다 파산이야."
+    }
+  },
+  {
+    "word_id": 242,
+    "korean": "친절한",
+    "target": "親切だ / 優しい",
+    "japanese": "親切だ / 優しい",
+    "pronunciation": "신세츠다 / 야사시이",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "ここの田舎の町の人たちは本当に情が深くて親切だよ。",
+      "ja": "ここの田舎の町の人たちは本当に情が深くて親切だよ。",
+      "kr": "여기 시골 동네 분들 진짜 인정 넘치고 싹싹해."
+    }
+  },
+  {
+    "word_id": 243,
+    "korean": "무례한",
+    "target": "礼儀がない / 無作法だ",
+    "japanese": "礼儀がない / 無作法だ",
+    "pronunciation": "레이기가나이 / 부사호우다",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "言葉を本当に礼儀なく嫌な風に選んで話すね、友達よ。",
+      "ja": "言葉を本当に礼儀なく嫌な風に選んで話すね、友達よ。",
+      "kr": "말 진짜 싸가지 없게 밉상으로 골라 하네 친구야."
+    }
+  },
+  {
+    "word_id": 244,
+    "korean": "행복한",
+    "target": "幸せだ / 心地よい",
+    "japanese": "幸せだ / 心地よい",
+    "pronunciation": "시아와세다 / 코코로요이",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "よく食べてよく眠るから本当に人生を生きる味が出るよ、たくさんね。",
+      "ja": "よく食べてよく眠るから本当に人生を生きる味が出るよ、たくさんね。",
+      "kr": "잘 먹고 잘 자니 진짜 살맛 난다 많이."
+    }
+  },
+  {
+    "word_id": 245,
+    "korean": "슬픈",
+    "target": "悲しい / 寂しい",
+    "japanese": "悲しい / 寂しい",
+    "pronunciation": "카나시이 / 사비시이",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "一人でぼんやりと寂しくただ座っているね。",
+      "ja": "一人でぼんやりと寂しくただ座っているね。",
+      "kr": "혼자 멍하니 쓸쓸하게 가만히 앉아 있네."
+    }
+  },
+  {
+    "word_id": 246,
+    "korean": "건강한",
+    "target": "健康だ / 元気だ",
+    "japanese": "健康だ / 元気だ",
+    "pronunciation": "켄코우다 / 겐키다",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "祖父母、病気なく長生きして健康でいてください、分かった？",
+      "ja": "祖父母、病気なく長生きして健康でいてください、分かった？",
+      "kr": "조부모님 무병장수하시고 건강하세요 알았죠?"
+    }
+  },
+  {
+    "word_id": 247,
+    "korean": "위험한",
+    "target": "危険だ / 恐ろしい",
+    "japanese": "危険だ / 恐ろしい",
+    "pronunciation": "키켄다 / 오소로시이",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "速度をもの凄く踏み込んでいるけれど、本当に恐ろしいわ。",
+      "ja": "速度をもの凄く踏み込んでいるけれど、本当に恐ろしいわ。",
+      "kr": "속도 엄청 밟아대는데 진짜 오싹하다 소름 끼치게."
+    }
+  },
+  {
+    "word_id": 248,
+    "korean": "안전한",
+    "target": "安全だ / 無事だ",
+    "japanese": "安全だ / 無事だ",
+    "pronunciation": "안젠다 / 부지다",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "頭の痛い件がトラブルなく無事にすっきりと解決したよ。",
+      "ja": "頭の痛い件がトラブルなく無事にすっきりと解決したよ。",
+      "kr": "골치 아픈 일 잡음 없이 무사히 싹 풀렸어."
+    }
+  },
+  {
+    "word_id": 249,
+    "korean": "부끄러운",
+    "target": "恥ずかしい / 照れる",
+    "japanese": "恥ずかしい / 照れる",
+    "pronunciation": "하즈카시이 / 테레루",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "あの彼女に出会うやいなや、私はバカみたいに人見知りして照れてしまったわ。",
+      "ja": "あの彼女に出会うやいなや、私はバカみたいに人見知りして照れてしまったわ。",
+      "kr": "그 그녀 마주치자마자 나 바보같이 낯가리고 수줍어했네."
+    }
+  },
+  {
+    "word_id": 250,
+    "korean": "기쁜",
+    "target": "嬉しい / 喜ばしい",
+    "japanese": "嬉しい / 喜ばしい",
+    "pronunciation": "우레시이 / 요로코바시이",
+    "category_id": 9,
+    "episodeId": "E25",
+    "ex": {
+      "target": "宝くじの当選の知らせに本当に興奮するよ、最高だわ。",
+      "ja": "宝くじの当選の知らせに本当に興奮するよ、最高だわ。",
+      "kr": "복권 당첨 소식에 정말 흥분돼 최고야."
+    }
+  },
+  {
+    "word_id": 251,
+    "korean": "안녕하세요",
+    "target": "こんにちは",
+    "japanese": "こんにちは",
+    "pronunciation": "콘니치와",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "大きな兄さん、新しくいらっしゃいましたね、お会いできて嬉しいです、分かった？",
+      "ja": "大きな兄さん、新しくいらっしゃいましたね、お会いできて嬉しいです、分かった？",
+      "kr": "형, 새로 오셨네요, 만나서 반가워요, 알았죠?"
+    }
+  },
+  {
+    "word_id": 252,
+    "korean": "안녕히 계세요",
+    "target": "さようなら / 失礼します",
+    "japanese": "さようなら / 失礼します",
+    "pronunciation": "사요우나라 / 시츠레이시마스",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "時間が遅くなったから私は先に失礼するね、バイバイ、明日会おう。",
+      "ja": "時間が遅くなったから私は先に失礼するね、バイバイ、明日会おう。",
+      "kr": "시간 늦었으니 나 먼저 갈게 안녕, 내일 봐."
+    }
+  },
+  {
+    "word_id": 253,
+    "korean": "네/예",
+    "target": "はい",
+    "japanese": "はい",
+    "pronunciation": "하이",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "はい、先生の言葉を聞いていますよ、ここですよ。",
+      "ja": "はい、先生の言葉を聞いていますよ、ここですよ。",
+      "kr": "네, 선생님 말씀 듣고 있어요 여기요."
+    }
+  },
+  {
+    "word_id": 254,
+    "korean": "아니요",
+    "target": "いいえ",
+    "japanese": "いいえ",
+    "pronunciation": "이이에",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "絶対に違うから、私は本当に真剣だよ、分かった？",
+      "ja": "絶対に違うから、私は本当に真剣だよ、分かった？",
+      "kr": "진짜 절대 아니라니까, 나 진짜 진지해 알았지?"
+    }
+  },
+  {
+    "word_id": 255,
+    "korean": "감사합니다",
+    "target": "ありがとうございます",
+    "japanese": "ありがとうございます",
+    "pronunciation": "아리가토우고자이마스",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "ありがとう、プレゼントは本当に本当に可愛いよ、分かった？",
+      "ja": "ありがとう、プレゼントは本当に本当に可愛いよ、分かった？",
+      "kr": "고마워, 선물 진짜 정말 예쁘다 알았지?"
+    }
+  },
+  {
+    "word_id": 256,
+    "korean": "죄송합니다",
+    "target": "すみません / 申し訳ありません",
+    "japanese": "すみません / 申し訳ありません",
+    "pronunciation": "스미마센 / 모우시와케아리마센",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "道を間違えて入ってめちゃくちゃにしてしまった、本当にごめん、分かった？",
+      "ja": "道を間違えて入ってめちゃくちゃにしてしまった、本当にごめん、分かった？",
+      "kr": "길 잘못 들어서 엉망 쳐놨네, 진짜 미안 알았지?"
+    }
+  },
+  {
+    "word_id": 257,
+    "korean": "괜찮아요",
+    "target": "大丈夫です / どういたしまして",
+    "japanese": "大丈夫です / どういたしまして",
+    "pronunciation": "다이죠우부데스 / 도우이타시마스떼",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "些細なことだから気にしないで、大丈夫だよ。",
+      "ja": "些細なことだから気にしないで、大丈夫だよ。",
+      "kr": "사소한 일인데 신경 꺼 괜찮아."
+    }
+  },
+  {
+    "word_id": 258,
+    "korean": "무엇",
+    "target": "何",
+    "japanese": "何",
+    "pronunciation": "나니",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "一体何事なの、うるさくて死にそうだよ？",
+      "ja": "一体何事なの、うるさくて死にそうだよ？",
+      "kr": "대체 무슨 일이야 시끄러워 죽겠네?"
+    }
+  },
+  {
+    "word_id": 259,
+    "korean": "어디",
+    "target": "どこ",
+    "japanese": "どこ",
+    "pronunciation": "도코",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "おじさん、京都の病院は正確にはどこの場所にありますか？",
+      "ja": "おじさん、京都の病院は正確にはどこの場所にありますか？",
+      "kr": "아저씨, 교토 병원이 정확히 어디에 있어요?"
+    }
+  },
+  {
+    "word_id": 260,
+    "korean": "언제",
+    "target": "いつ",
+    "japanese": "いつ",
+    "pronunciation": "이츠",
+    "category_id": 9,
+    "episodeId": "E26",
+    "ex": {
+      "target": "あなたはいつ到着したの？私は全く知らなかったよ？",
+      "ja": "あなたはいつ到着したの？私は全く知らなかったよ？",
+      "kr": "너 언제 도착했냐? 나 전혀 몰랐네?"
+    }
+  },
+  {
+    "word_id": 261,
+    "korean": "왜",
+    "target": "なぜ / どうして",
+    "japanese": "なぜ / どうして",
+    "pronunciation": "나제 / 도우시테",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "どうしたの、何の用事なの、友達よ、お腹を壊したの？",
+      "ja": "どうしたの、何の用事なの、友達よ、お腹を壊したの？",
+      "kr": "왜 그래 무슨 일이야 친구야, 배탈 났어?"
+    }
+  },
+  {
+    "word_id": 262,
+    "korean": "어떻게",
+    "target": "どのように / どうやって",
+    "japanese": "どのように / どうやって",
+    "pronunciation": "도노요우니 / 도우야테",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "件はどのように締めくくりの段階になりましたか、兄さん？",
+      "ja": "件はどのように締めくくりの段階になりましたか、兄さん？",
+      "kr": "일이 어떻게 마무리 되었나요 형?"
+    }
+  },
+  {
+    "word_id": 263,
+    "korean": "얼마",
+    "target": "いくら",
+    "japanese": "いくら",
+    "pronunciation": "이쿠라",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "おばさん、このアイスミルクコーヒーはいくらですか？",
+      "ja": "おばさん、このアイスミルクコーヒーはいくらですか？",
+      "kr": "이모, 아이스 밀크커피 이거 얼마예요?"
+    }
+  },
+  {
+    "word_id": 264,
+    "korean": "1",
+    "target": "一 / ひとつ",
+    "japanese": "一 / ひとつ",
+    "pronunciation": "이치 / 히토츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "ラムネをアイスでぴったり一杯だけください、分かった？",
+      "ja": "ラムネをアイスでぴったり一杯だけください、分かった？",
+      "kr": "라무네 아이스로 딱 한 잔만 주세요, 알았죠?"
+    }
+  },
+  {
+    "word_id": 265,
+    "korean": "2",
+    "target": "二 / ふたつ",
+    "japanese": "二 / ふたつ",
+    "pronunciation": "니 / 두타츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "完全に新しい和傘を二つ買おう、分かった？",
+      "ja": "完全に新しい和傘を二つ買おう、分かった？",
+      "kr": "완전 새 화우산 두 개 사자, 알았지?"
+    }
+  },
+  {
+    "word_id": 266,
+    "korean": "3",
+    "target": "三 / みっつ",
+    "japanese": "三 / みっつ",
+    "pronunciation": "산 / 밋츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "麺を立て続けに三杯、綺麗に平らげたからお腹が破裂しそうだわ。",
+      "ja": "麺を立て続けに三杯、綺麗に平らげたからお腹が破裂しそうだわ。",
+      "kr": "국수 연거푸 세 그릇 뚝딱 비우니 배 터지겠다."
+    }
+  },
+  {
+    "word_id": 267,
+    "korean": "4",
+    "target": "四 / よっつ",
+    "japanese": "四 / よっつ",
+    "pronunciation": "시 / 욧츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "猫がちっちゃな赤ちゃんを4匹、たった今無事に産んだよ。",
+      "ja": "猫がちっちゃな赤ちゃんを4匹、たった今無事に産んだよ。",
+      "kr": "고양이가 조그만 새끼 네 마리 방금 낳았어."
+    }
+  },
+  {
+    "word_id": 268,
+    "korean": "5",
+    "target": "五 / いつつ",
+    "japanese": "五 / いつつ",
+    "pronunciation": "고 / 이츠츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "美味しい田舎の果物を五つだけ買おう。",
+      "ja": "美味しい田舎の果物を五つだけ買おう。",
+      "kr": "맛있는 시골 과일 다섯 개만 사자."
+    }
+  },
+  {
+    "word_id": 269,
+    "korean": "6",
+    "target": "六 / むっつ",
+    "japanese": "六 / むっつ",
+    "pronunciation": "로쿠 / 뭇츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "早朝の朝、六時に目を開けると空気が涼しくて良い。",
+      "ja": "早朝の朝、六時に目を開けると空気が涼しくて良い。",
+      "kr": "새벽 아침 여섯 시 눈 뜨니 공기 선선하고 좋다."
+    }
+  },
+  {
+    "word_id": 270,
+    "korean": "7",
+    "target": "七 / ななつ",
+    "japanese": "七 / ななつ",
+    "pronunciation": "ナナ / 나나츠",
+    "category_id": 9,
+    "episodeId": "E27",
+    "ex": {
+      "target": "一週間ずっと、七日間の間、日本語を勉強中だよ。",
+      "ja": "一週間ずっと、七日間の間、日本語を勉強中だよ。",
+      "kr": "일주일 내내 일곱 날을 일본어 열공 중이야."
+    }
+  },
+  {
+    "word_id": 271,
+    "korean": "8",
+    "target": "八 / やっつ",
+    "japanese": "八 / やっつ",
+    "pronunciation": "하치 / 얏츠",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "麺を八杯も一人でどうやって全部平らげるっていうの？",
+      "ja": "麺を八杯も一人でどうやって全部平らげるっていうの？",
+      "kr": "국수 여덟 그릇을 혼자 무슨 수로 다 먹냐?"
+    }
+  },
+  {
+    "word_id": 272,
+    "korean": "9",
+    "target": "九 / ここのつ",
+    "japanese": "九 / ここのつ",
+    "pronunciation": "キュウ / 코코노츠",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "宝くじで大きな金額が当選したから、人生が本当に生きる味が出るよ。",
+      "ja": "宝くじで大きな金額が当選したから、人生が本当に生きる味が出るよ。",
+      "kr": "복권 큰 금액 당첨되니 인생 진짜 살맛 난다."
+    }
+  },
+  {
+    "word_id": 273,
+    "korean": "10",
+    "target": "十 / とお",
+    "japanese": "十 / とお",
+    "pronunciation": "쥬우 / 토오",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "簡単な問題で百点を貰ったから、本当にとても嬉しいよ。",
+      "ja": "簡単な問題で百点を貰ったから、本当にとても嬉しいよ。",
+      "kr": "쉬운 문제 백 점 맞으니 정말 신난다."
+    }
+  },
+  {
+    "word_id": 274,
+    "korean": "100",
+    "target": "百",
+    "japanese": "百",
+    "pronunciation": "ヒャク",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "コーヒー一杯に千円は本当に高いわ。",
+      "ja": "コーヒー一杯に千円は本当に高いわ。",
+      "kr": "커피 한 잔에 천 엔은 진짜 너무 비싸."
+    }
+  },
+  {
+    "word_id": 275,
+    "korean": "1000",
+    "target": "千",
+    "japanese": "千",
+    "pronunciation": "セン",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "わずかなお金の百円だけちょうだい、間食するから。",
+      "ja": "わずかなお金の百円だけちょうだい、間食するから。",
+      "kr": "얼마 안 되는 돈 백 엔만 줘, 간식 사 먹게."
+    }
+  },
+  {
+    "word_id": 276,
+    "korean": "10000",
+    "target": "万",
+    "japanese": "万",
+    "pronunciation": "マン",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "五百円のラムネは値段も安くて本当に美味しいわ。",
+      "ja": "五百円のラムネは値段も安くて本当に美味しいわ。",
+      "kr": "오백 엔짜리 라무네 값도 싸고 정말 맛나."
+    }
+  },
+  {
+    "word_id": 277,
+    "korean": "그리고",
+    "target": "その上 / それに",
+    "japanese": "その上 / それに",
+    "pronunciation": "소노우에 / 소레니",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "私は麺を買って、その上ラムネも一緒に買うつもりだ。",
+      "ja": "私は麺を買って、その上ラムネも一緒に買うつもりだ。",
+      "kr": "나 국수 사고 게다가 라무네도 같이 살래."
+    }
+  },
+  {
+    "word_id": 278,
+    "korean": "그러나",
+    "target": "けれど / しかし",
+    "japanese": "けれど / しかし",
+    "pronunciation": "케레도 / 시카시",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "料理の味は悪くないけれど、価格がものすごく高いね、買わないわ。",
+      "ja": "料理の味は悪くないけれど、価格がものすごく高いね、買わないわ。",
+      "kr": "음식 맛은 괜찮은데 가격 엄청나게 비싸네 안 사."
+    }
+  },
+  {
+    "word_id": 279,
+    "korean": "또는",
+    "target": "あるいは / それとも",
+    "japanese": "あるいは / それとも",
+    "pronunciation": "아루이와 / 소레토모",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "コーヒーを飲む？それともラムネを飲む？",
+      "ja": "コーヒーを飲む？それともラムネを飲む？",
+      "kr": "커피 마실래, 아니면 라무네 마실래?"
+    }
+  },
+  {
+    "word_id": 280,
+    "korean": "~에/~에서",
+    "target": "〜に / 〜で",
+    "japanese": "〜に / 〜で",
+    "pronunciation": "〜니 / 〜데",
+    "category_id": 10,
+    "episodeId": "E28",
+    "ex": {
+      "target": "私は今、京都の病院にいるじゃないか。",
+      "ja": "私は今、京都の病院にいるじゃないか。",
+      "kr": "나 지금 교토 병원에 있잖아."
+    }
+  },
+  {
+    "word_id": 281,
+    "korean": "~와/과",
+    "target": "〜と / 〜と一緒に",
+    "japanese": "〜と / 〜と一緒に",
+    "pronunciation": "〜토 / 〜토잇쇼니",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "私と一緒に川辺へ遊びに行かない、友達よ？",
+      "ja": "私と一緒に川辺へ遊びに行かない、友達よ？",
+      "kr": "나랑 같이 강가 놀러 갈래 친구야?"
+    }
+  },
+  {
+    "word_id": 282,
+    "korean": "~부터",
+    "target": "〜から",
+    "japanese": "〜から",
+    "pronunciation": "〜카라",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "家から京都の古い街並みまで歩いて行けば本当に目と鼻の先だよ。",
+      "ja": "家から京都の古い街並みまで歩いて行けば本当に目と鼻の先だよ。",
+      "kr": "집에서 교토 옛 거리까지 걸어가면 바로 코앞이야."
+    }
+  },
+  {
+    "word_id": 283,
+    "korean": "~까지",
+    "target": "〜まで",
+    "japanese": "〜まで",
+    "pronunciation": "〜마데",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "ターミナルまでちょっと早く早く行ってください。",
+      "ja": "ターミナルまでちょっと早く早く行ってください。",
+      "kr": "터미널까지 좀 빨리빨리 가주세요."
+    }
+  },
+  {
+    "word_id": 284,
+    "korean": "~전에",
+    "target": "以前 / 昔",
+    "japanese": "以前 / 昔",
+    "pronunciation": "이젠 / 무카시",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "以前、私たちの家は川のすぐ隣の家だったよ、すぐ近くにね。",
+      "ja": "以前、私たちの家は川のすぐ隣の家だったよ、すぐ近くにね。",
+      "kr": "예전에 우리 집 강 바로 옆집이었어 코앞에."
+    }
+  },
+  {
+    "word_id": 285,
+    "korean": "~후에",
+    "target": "少し後 / のちほど",
+    "japanese": "少し後 / のちほど",
+    "pronunciation": "스코시아토 / 노치호도",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "ほんの少しの後に、雨が本当にたくさん降るね。",
+      "ja": "ほんの少しの後に、雨が本当にたくさん降るね。",
+      "kr": "잠시 잠깐 뒤에 비 진짜 엄청나게 퍼붓네."
+    }
+  },
+  {
+    "word_id": 286,
+    "korean": "지금",
+    "target": "今 / 現在",
+    "japanese": "今 / 現在",
+    "pronunciation": "이마 / 겐자이",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "今、京都の町並みを散策しに行くのがちょうど良いよ、オーケー？",
+      "ja": "今、京都の町並みを散策しに行くのがちょうど良いよ、オーケー？",
+      "kr": "지금 교토 거리 산책하러 가기 딱 좋은 타이밍이야, 알았지?"
+    }
+  },
+  {
+    "word_id": 287,
+    "korean": "나중에",
+    "target": "後で / 将来",
+    "japanese": "後で / 将来",
+    "pronunciation": "아토데 / 쇼우라이",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "将来、お金をたくさん稼いだら立派な車を手に入れるぞ。",
+      "ja": "将来、お金をたくさん稼いだら立派な車を手に入れるぞ。",
+      "kr": "나중에 돈 많이 벌면 으리으리한 차 뽑는다."
+    }
+  },
+  {
+    "word_id": 288,
+    "korean": "항상",
+    "target": "毎日 / いつも",
+    "japanese": "毎日 / いつも",
+    "pronunciation": "마이니치 / 이츠모",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "毎日嘘ばかりついているから、誰も信じないよ。",
+      "ja": "毎日嘘ばかりついているから、誰も信じないよ。",
+      "kr": "맨날 거짓말만 하니까 아무도 안 믿어."
+    }
+  },
+  {
+    "word_id": 289,
+    "korean": "자주",
+    "target": "頻繁に / 定期的に",
+    "japanese": "頻繁に / 定期的に",
+    "pronunciation": "힌판니 / 테이키테키니",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "私は定期的に病院に行って祖父母の看病をして差し上げるよ。",
+      "ja": "私は定期的に病院に行って祖父母の看病をして差し上げるよ。",
+      "kr": "나 주기적으로 병원 가서 조부모님 간호해드려."
+    }
+  },
+  {
+    "word_id": 290,
+    "korean": "때때로",
+    "target": "たまに / 時々",
+    "japanese": "たまに / 時々",
+    "pronunciation": "타마니 / 토키도키",
+    "category_id": 10,
+    "episodeId": "E29",
+    "ex": {
+      "target": "たまに、一回かそこらたまに麺を茹でて食べると本当に面白いよ。",
+      "ja": "たまに、一回かそこらたまに麺を茹でて食べると本当に面白いよ。",
+      "kr": "어쩌다 한 번 가끔 국수 삶아 먹으면 정말 재밌어."
+    }
+  },
+  {
+    "word_id": 291,
+    "korean": "전혀",
+    "target": "絶対に / まったく",
+    "japanese": "絶対に / まったく",
+    "pronunciation": "ぜったいに / 마타쿠",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "私はあなたの目の前で嘘なんか絶対にしないよ、親友よ。",
+      "ja": "私はあなたの目の前で嘘なんか絶対にしないよ、親友よ。",
+      "kr": "나 네 면전에 대고 거짓말 절대 안 해 베프야."
+    }
+  },
+  {
+    "word_id": 292,
+    "korean": "매우",
+    "target": "本当に / 非常に",
+    "japanese": "本当に / 非常に",
+    "pronunciation": "혼토우니 / 히죠우니",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "この件は本当に完全に簡単だから心配しないで。",
+      "ja": "この件は本当に完全に簡単だから心配しないで。",
+      "kr": "이 일 진짜 완전 쉬우니까 걱정 마."
+    }
+  },
+  {
+    "word_id": 293,
+    "korean": "조금",
+    "target": "少し / ちょっと",
+    "japanese": "少し / ちょっと",
+    "pronunciation": "스코시 / 쵸토",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "私はお金が少し不足しているから、ちょっとだけ貸してみてよ。",
+      "ja": "私はお金が少し不足しているから、ちょっとだけ貸してみてよ。",
+      "kr": "나 돈이 좀 부족하니 조금만 빌려줘봐라."
+    }
+  },
+  {
+    "word_id": 294,
+    "korean": "너무",
+    "target": "非常に / とても",
+    "japanese": "非常に / とても",
+    "pronunciation": "히죠우니 / 토테모",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "今日、雨が本当にものすごくたくさん降るね。",
+      "ja": "今日、雨が本当にものすごくたくさん降るね。",
+      "kr": "오늘 비 진짜 엄청나게 많이 오네."
+    }
+  },
+  {
+    "word_id": 295,
+    "korean": "~처럼",
+    "target": "〜とそっくりだ / 〜と同じように",
+    "japanese": "〜とそっくりだ / 〜と同じように",
+    "pronunciation": "〜토솟쿠리다 / 〜토오나지요우니",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "あなたは本当に私の考えと全く同じように行動するね。",
+      "ja": "あなたは本当に私の考えと全く同じように行動するね。",
+      "kr": "너 진짜 내 생각과 똑같이 행동하네."
+    }
+  },
+  {
+    "word_id": 296,
+    "korean": "~보다 더",
+    "target": "〜より / 〜よりもっと",
+    "japanese": "〜より / 〜よりもっと",
+    "pronunciation": "〜요리 / 〜요리못토",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "このお店のアイスミルクコーヒーがはるかに美味しいよ、分かった？",
+      "ja": "このお店のアイスミルクコーヒーがはるかに美味しいよ、分かった？",
+      "kr": "이 집 아이스 밀크커피가 훨씬 더 맛있어 알았지?"
+    }
+  },
+  {
+    "word_id": 297,
+    "korean": "~이다 (be 동사 역할)",
+    "target": "〜だ / 〜である",
+    "japanese": "〜だ / 〜である",
+    "pronunciation": "〜다 / 〜데아루",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "私がまさにあなたの良い友達じゃないか。",
+      "ja": "私がまさにあなたの良い友達じゃないか。",
+      "kr": "내가 바로 네 좋은 친구잖아."
+    }
+  },
+  {
+    "word_id": 298,
+    "korean": "~가 아니다",
+    "target": "〜ではない / 〜じゃない",
+    "japanese": "〜ではない / 〜じゃない",
+    "pronunciation": "〜데와나이 / 〜쟈나이",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "私は簡単に騙されるバカみたいな人ではないよ。",
+      "ja": "私は簡単に騙されるバカみたいな人ではないよ。",
+      "kr": "나 쉽게 속는 바보 같은 사람 아니야."
+    }
+  },
+  {
+    "word_id": 299,
+    "korean": "~에게",
+    "target": "〜のために / 〜に",
+    "japanese": "〜のために / 〜に",
+    "pronunciation": "〜노타메니 / 〜니",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "両親の気分が良くなるように、これを心を込めて用意しよう、オーケー？",
+      "ja": "両親の気分が良くなるように、これを心を込めて用意しよう、オーケー？",
+      "kr": "부모님 기분 좋으시게 이거 정성껏 준비하자, 오케이?"
+    }
+  },
+  {
+    "word_id": 300,
+    "korean": "~ 때문에",
+    "target": "〜のせいで / 〜のために",
+    "japanese": "〜のせいで / 〜のために",
+    "pronunciation": "〜노세이데 / 〜노타메니",
+    "category_id": 10,
+    "episodeId": "E30",
+    "ex": {
+      "target": "雨があまりにたくさん降ったせいでターミナルに遅れたじゃないか。",
+      "ja": "雨があまりにたくさん降ったせいでターミナルに遅れたじゃないか。",
+      "kr": "비가 너무 많이 오는 바람에 터미널에 늦었잖아 짜증 나게."
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "courseId": "vi_ko_300",
+  "name": "남부 베트남어 300단어",
+  "lang": "vi",
+  "youtubeId": "DYNcGe9zZDo",
+  "unitCount": 300,
+  "segmentKeys": [
+    "wordKo",
+    "wordTarget",
+    "exampleKo",
+    "exampleTarget",
+    "exampleTargetMan"
+  ],
+  "segmentGuide": {
+    "wordKo": "한국어 단어",
+    "wordTarget": "대상어 단어",
+    "exampleKo": "한국어 예문(번역)",
+    "exampleTarget": "대상어 예문(여)",
+    "exampleTargetMan": "대상어 예문(남)"
+  }
+}
